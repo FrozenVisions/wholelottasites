@@ -127,7 +127,7 @@ export const intentPages: IntentPage[] = [
     path: "/website-redesign",
     keyword: "website redesign",
     title: "Website Redesign for Small Businesses | £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A website redesign for a small business that has outgrown its old site. When an update is enough, and when a new build for £200 + VAT (£240 inc VAT) is the honest answer.",
+    description: "A website redesign for a small business that has outgrown its site: when an update is enough, and when a £200 + VAT (£240 inc VAT) rebuild is the honest answer.",
     eyebrow: "Old sites",
     h1: "A website redesign.",
     lead: "A website redesign is worth it when the current site is getting in the way: hard to use on a phone, unclear, or so brittle that a simple change isn’t simple.",

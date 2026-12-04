@@ -34,7 +34,7 @@ export const intentPages: IntentPage[] = [
     path: "/cheap-website-for-small-business",
     keyword: "cheap website for small business UK",
     title: "Cheap Website for a Small Business UK | £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A cheap website for a small business in the UK: £200 + VAT (£240 inc VAT), or £50 a month inc VAT for 12 months. Founding client offer. What’s included, and what isn’t.",
+    description: "A cheap website for a small business in the UK: £200 + VAT (£240 inc VAT), or £50 a month inc VAT for 12 months. Founding client offer.",
     eyebrow: "£200 + VAT (£240 inc VAT), not a teaser",
     h1: "A cheap website for a small business.",
     lead: "If you want a cheap website for a small business in the UK, this is that offer: a custom site for £200 + VAT (£240 inc VAT). Not a template with a low first month and a higher price later.",

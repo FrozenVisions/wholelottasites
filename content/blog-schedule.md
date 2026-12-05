@@ -115,3 +115,5 @@ On the day you write the 20 November post (`rated-people-checkatrade-website`), 
 ## Published outside the table
 
 On 26 November 2026: `is-bark-worth-it-mansfield` (keyword “is Bark worth it Mansfield”). The Starter Pack figures in that post were checked on bark.com that day. Do not reuse the keyword.
+
+On 5 December 2026: `website-for-a-painter-and-decorator` (keyword “website for a painter and decorator”). This is not the photographer row for that date. Leave `photographer-website-pages` for a later date. Do not reuse this keyword. mcdecoratingni.co.uk was read that day. Describe it in general terms only. Do not attach reviews, rankings or enquiry counts.

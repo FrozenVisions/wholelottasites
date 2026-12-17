@@ -4,8 +4,8 @@ import { TextLink } from "@/components/site/RichText";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
 import { seo } from "@/lib/site-data";
 
-const title = "Pay what you want for a website | WholeLottaSites";
-const description = "See your finished website first, then pay what you want from £1 + VAT. A one-month social experiment by WholeLottaSites, 15 Nov to 15 Dec 2026.";
+const title = "Pay-what-you-want experiment (closed) | WholeLottaSites";
+const description = "My pay-what-you-want website experiment ran 15 Nov to 15 Dec 2026 and is now closed. A hand-built business website is now £950, and online stores start from £1,950.";
 
 const payWhatYouWantForm = {
   subject: "Pay what you want",
@@ -57,7 +57,11 @@ function PayWhatYouWantPage() {
       <PageHero
         eyebrow="15 November to 15 December 2026"
         title="Pay what you want for a website"
-        lead="This month closed on 15 December 2026. Current prices are on the pricing page: a business website is £950, and an online store starts at £1,950. The notes below are the experiment as it ran."
+        lead={
+          <>
+            This month closed on 15 December 2026. Current prices are on the <TextLink href="/pricing/" className="font-semibold text-copper underline decoration-copper/70 underline-offset-4 hover:text-navy-foreground">pricing page</TextLink>: a business website is £950, and an online store starts at £1,950. The notes below are the experiment as it ran.
+          </>
+        }
         note="This is a social experiment."
         crumbs={[{ name: "Home", href: "/" }, { name: "Pay what you want" }]}
       />

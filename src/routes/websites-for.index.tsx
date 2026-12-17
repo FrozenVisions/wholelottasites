@@ -23,15 +23,15 @@ const groups = [
 const situations = [
   { to: "/website-built-from-scratch" as const, title: "Website built from scratch", text: "No theme. Also the route for a first website." },
   { to: "/website-redesign" as const, title: "Website redesign", text: "When the old site is in the way, including a straight update." },
-  { to: "/website-mini-fix" as const, title: "£50 + VAT mini-fix", text: "One concrete fix on a live East Midlands site. Not a rebuild." },
+  { to: "/website-mini-fix" as const, title: "Site fix, from £150", text: "A repair on a live site. A full rebuild starts from £650." },
   { to: "/mobile-friendly-website" as const, title: "Make it mobile friendly", text: "If people have to pinch and zoom to phone you." },
-  { to: "/cheap-website-for-small-business" as const, title: "Cheap website, £200 + VAT (£240 inc VAT)", text: "What the fixed price includes, and what it doesn’t." },
-  { to: "/pay-monthly-website" as const, title: "Pay monthly", text: "£50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month), or £200 + VAT one-off (£240 inc VAT)." },
+  { to: "/cheap-website-for-small-business" as const, title: "Business website, £950", text: "What the price includes, and what it doesn’t." },
+  { to: "/pay-monthly-website" as const, title: "Pay monthly", text: "£95 a month for 12 months (£1,140 total), or £950 once." },
 ];
 
 export const Route = createFileRoute("/websites-for/")({
   head: () => ({
-    ...seo("/websites-for", "Websites for Small Businesses by Trade | WholeLottaSites", "Websites for trades, restaurants, salons, gyms, shops, consultants, freelancers, startups and individuals. Built from scratch for £200 + VAT (£240 inc VAT)."),
+    ...seo("/websites-for", "Websites for Small Businesses by Trade | WholeLottaSites", "Hand-built websites for trades, restaurants, salons, gyms, shops, consultants and freelancers. A business website is £950. An online store starts from £1,950."),
     scripts: [
       jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Websites", path: "/websites-for" }])),
       jsonLd(faqJsonLd(hubFaqs)),
@@ -46,7 +46,7 @@ function Hub() {
       <PageHero
         eyebrow="Websites by type of business"
         title="Websites for small businesses."
-        lead="A plumber, a restaurant, a consultant and a sole trader don’t need the same pages. Here’s what I build for each, from scratch, for £200 + VAT (£240 inc VAT). These pages are for the business owner — not for their customers."
+        lead="A plumber, a restaurant, a consultant and a sole trader don’t need the same pages. Here’s what I build for each. A business website is £950. These pages are for the business owner, not for their customers."
         crumbs={[{ name: "Home", href: "/" }, { name: "Websites" }]}
       />
       {groups.map((group) => (

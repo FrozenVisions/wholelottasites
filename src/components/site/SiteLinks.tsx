@@ -2,12 +2,12 @@ import { TextLink } from "@/components/site/RichText";
 import { GBP_SETUP_PRICE } from "@/lib/google-business-profile";
 
 const links = [
-  { href: "/founding-offer", label: "Founding client offer" },
-  { href: "/cheap-website-for-small-business", label: "Cheap website for a small business" },
+  { href: "/founding-offer", label: "Business website" },
+  { href: "/cheap-website-for-small-business", label: "What a business website includes" },
   { href: "/pay-monthly-website", label: "Pay monthly website" },
   { href: "/website-built-from-scratch", label: "Website built from scratch" },
   { href: "/website-redesign", label: "Website redesign" },
-  { href: "/website-mini-fix", label: "£50 + VAT East Midlands mini-fix" },
+  { href: "/website-mini-fix", label: "Site fix, from £150" },
   { href: "/google-business-profile", label: `Google Business Profile, ${GBP_SETUP_PRICE}` },
   { href: "/mobile-friendly-website", label: "Make a website mobile friendly" },
   { href: "/websites-for", label: "Websites by type of business" },

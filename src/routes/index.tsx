@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Section, Heading, JourneyBand, WhatsIncluded, OfferCards, FoundingBanner, FoundingOfferPromo, BuyButtons } from "@/components/site/Sections";
-import { DeviceMockup, TrustStrip, BeforeAfter, Comparison, AboutChris } from "@/components/site/Showcase";
+import { Section, Heading, JourneyBand, WhatsIncluded, OfferCards, BuyButtons } from "@/components/site/Sections";
+import { DeviceMockup, BeforeAfter, Comparison, AboutChris } from "@/components/site/Showcase";
 import { SitesBuiltStrip } from "@/components/site/SitesBuilt";
 import { ClientReviews } from "@/components/site/ClientReviews";
 import { Reveal } from "@/components/site/Reveal";
@@ -12,20 +12,20 @@ import { MiniFixOffer } from "@/components/site/MiniFix";
 import { newWebsitePricing, seo } from "@/lib/site-data";
 
 const situations = [
-  { to: "/website-built-from-scratch" as const, title: "Built from scratch", text: "A first website, or a replacement for a template." },
-  { to: "/website-redesign" as const, title: "Fix or redesign", text: "A free audit first. A rebuild if patching won’t hold." },
-  { to: "/website-mini-fix" as const, title: "£50 + VAT mini-fix", text: "One concrete fix on a live East Midlands site. Not a rebuild." },
+  { to: "/website-built-from-scratch" as const, title: "Built by hand", text: "A first website, or a replacement for a template." },
+  { to: "/website-redesign" as const, title: "Fix or rebuild", text: "I look at the live site first. A rebuild if patching will not hold." },
+  { to: "/website-mini-fix" as const, title: "Site fix, from £150", text: "A repair on a site that is already live. Rebuilds from £650." },
   { to: "/mobile-friendly-website" as const, title: "Make it work on a phone", text: "If customers have to pinch and zoom." },
-  { to: "/cheap-website-for-small-business" as const, title: "£200 + VAT, explained", text: "A cheap website for a small business, and what that excludes." },
-  { to: "/pay-monthly-website" as const, title: "Pay monthly", text: "£50 a month inc VAT for 12 months (£600), or £200 + VAT (£240 inc VAT) one-off." },
+  { to: "/pricing" as const, title: "Online store, from £1,950", text: "Checkout, stock and fast pages. Not a template shop." },
+  { to: "/pay-monthly-website" as const, title: "Pay monthly", text: "£95 a month for 12 months (£1,140), or £950 once." },
 ] as const;
 
 export const Route = createFileRoute("/")({
   head: () => ({
     ...seo(
       "/",
-      "Websites, Fixes & Google | £200 + VAT or £50 + VAT Fix",
-      "Founding client offer: £200 + VAT (£240 inc VAT), or £50 a month inc VAT for 12 months. East Midlands £50 + VAT mini-fix. No ranking promises.",
+      "Hand-built Websites & Online Stores | Mansfield",
+      "Chris Faulkes builds websites and online stores by hand in Mansfield. A business website is £950, or £95 a month for 12 months. Stores from £1,950. No templates, and no ranking promises.",
     ),
   }),
   component: Home,
@@ -38,12 +38,12 @@ function Home() {
       <section className="pitch-bottom hero-navy relative overflow-hidden pb-28 text-navy-foreground md:pb-36">
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pt-14 md:pt-20 lg:grid-cols-[1.05fr_1fr] lg:pt-24">
           <div>
-            <p className="eyebrow text-copper">Chris Faulkes · Mansfield, Nottinghamshire</p>
+            <p className="eyebrow text-copper">Chris Faulkes, Mansfield</p>
             <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-[1.05] md:text-6xl">
-              Websites, fixes, and your <span className="text-copper">Google listing</span>.
+              Websites and online stores, built by hand.
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-navy-foreground/85">
-              {newWebsitePricing.founding} {newWebsitePricing.upfront}. {newWebsitePricing.monthlyPlain}. {newWebsitePricing.monthlyCare} Same site either way, cheap and built to last. Look at sample sites first. You pay the deposit to start. If we can’t get the homepage design right, the deposit is refunded in full before any further work. That refund ends once you approve the design. I also rescue sites that aren’t working, set up Google Business Profile, and offer optional monthly care on the one-off price.
+              I’m Chris. I design and code the sites myself, in Mansfield. A business website is {newWebsitePricing.upfront}. Or {newWebsitePricing.monthlyPlain}. A proper online store, with checkout and stock, starts {newWebsitePricing.storeFrom}. No templates, and no AI-generated pages passed off as a website.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
               <BuyButtons onNavy />
@@ -58,28 +58,18 @@ function Home() {
               <Link to="/record-shops" className="font-semibold text-copper underline-offset-4 hover:underline">Record shops</Link>
             </p>
             <p className="mt-3 max-w-2xl text-sm text-navy-foreground/80">
-              Site already live in the East Midlands, and only one thing is broken?{" "}
-              <Link to="/website-mini-fix" className="font-semibold text-copper underline-offset-4 hover:underline">£50 + VAT mini-fix — one fix, not a rebuild</Link>.
+              Site already live? A <Link to="/website-mini-fix" className="font-semibold text-copper underline-offset-4 hover:underline">fix starts from £150</Link>. A full rebuild starts from £650.
             </p>
           </div>
           <DeviceMockup />
         </div>
       </section>
 
-      <Section className="!py-12">
-        <FoundingOfferPromo />
-        <div className="mt-8">
-          <FoundingBanner />
-        </div>
-      </Section>
-
-      <TrustStrip />
-
       <Section id="offers">
         <Heading
           eyebrow="What I do"
-          title="Four ways to get help."
-          lead={`${newWebsitePricing.monthly}. ${newWebsitePricing.upfront}. Fixes, Google Business Profile and monthly care are priced on their own. No ranking promises.`}
+          title="Websites, shops, and the jobs around them."
+          lead={`A business website is ${newWebsitePricing.upfront}. ${newWebsitePricing.monthly}. An online store starts ${newWebsitePricing.storeFrom}. Fixes, Google Business Profile and care are priced on their own. I don’t promise a Google position or a number of leads.`}
         />
         <OfferCards />
         <p className="mt-8 max-w-3xl text-muted-foreground">
@@ -100,11 +90,11 @@ function Home() {
             />
           </Reveal>
           <Reveal delay={100} className="rounded-lg border-t-4 border-primary bg-card p-8 shadow-sm">
-            <p className="eyebrow">Small business website</p>
-            <p className="mt-3 font-display text-3xl font-bold leading-snug">{newWebsitePricing.monthlyPlain}</p>
-            <p className="mt-3 text-xl font-semibold">{newWebsitePricing.upfront}</p>
+            <p className="eyebrow">Two prices</p>
+            <p className="mt-3 font-display text-3xl font-bold leading-snug">{newWebsitePricing.price} website</p>
+            <p className="mt-3 text-xl font-semibold">Store {newWebsitePricing.storeFrom}</p>
             <p className="mt-2 text-muted-foreground">
-              {newWebsitePricing.foundations} {newWebsitePricing.domain} Fixes, Google Business Profile on its own and care are <Link to="/pricing" className="font-semibold text-primary hover:underline">priced separately</Link>. Bigger businesses from around £1,200.
+              {newWebsitePricing.monthlyPlain}. {newWebsitePricing.handBuilt} {newWebsitePricing.domain} Fixes, Google Business Profile and care are <Link to="/pricing" className="font-semibold text-primary hover:underline">priced separately</Link>.
             </p>
             <p className="mt-2 text-muted-foreground">{newWebsitePricing.growth}</p>
             <div className="mt-6 flex flex-wrap gap-3">
@@ -164,7 +154,7 @@ function Home() {
       </Section>
 
       <Section>
-        <Heading eyebrow="By business" title="Websites shaped around the work you do." lead="Trades, restaurants, salons, gyms, shops, consultants, freelancers, startups and individuals. The pages aren’t the same. The founding price for a small site is. A live East Midlands site that only needs one fix is the £50 + VAT mini-fix." />
+        <Heading eyebrow="By business" title="The pages follow the work." lead="Trades, restaurants, salons, gyms, shops, consultants, freelancers and people working for themselves. The pages are not the same. A business website is £950. A shop with checkout and stock starts at £1,950." />
         <Link to="/websites-for" className="mt-8 inline-flex items-center gap-2 font-semibold text-primary hover:underline">
           Browse websites by type of business <ArrowRight className="size-4" aria-hidden />
         </Link>

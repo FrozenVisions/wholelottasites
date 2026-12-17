@@ -2,14 +2,14 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "@/components/site/Sections";
 import { Section, Heading, CheckList, LandingCta, PriceBlock, LandingFaqs, OtherTrades, StepsBand, faqJsonLd } from "@/components/site/Landing";
 import { CONTACT } from "@/config";
-import { careTierPrices, careTiers, newWebsiteOffer, newWebsitePricing, proofSites, seo } from "@/lib/site-data";
+import { careTierPrices, careTiers, newWebsitePricing, proofSites, seo } from "@/lib/site-data";
 import { clientReviews } from "@/lib/reviews";
 import { mansfieldFaqs, PRICE_FAQ } from "@/lib/landing-data";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
 import { SiteLinks } from "@/components/site/SiteLinks";
 
 /** Live addresses already used as proof on the site. Omit any name that is not in that list. */
-const liveWorkNames = ["wholelottavinyl.com", "safeplate.org.uk", "mcdecoratingni.co.uk", "pinkmoonrecords.co.uk"] as const;
+const liveWorkNames = ["wholelottavinyl.com", "safeplate.org.uk", "mcdecoratingni.co.uk"] as const;
 
 const liveWork = liveWorkNames.flatMap((name) => {
   const site = proofSites.find((item) => item.name === name);
@@ -23,7 +23,7 @@ const faqs = [...mansfieldFaqs, PRICE_FAQ];
 
 export const Route = createFileRoute("/web-design-mansfield")({
   head: () => ({
-    ...seo("/web-design-mansfield", "Web Designer Mansfield | £200 + VAT (£240 inc VAT) Websites | WholeLottaSites", "Web designer in Mansfield, Notts. Chris Faulkes builds custom small business websites for £200 + VAT (£240 inc VAT) and can meet in person."),
+    ...seo("/web-design-mansfield", "Web Designer Mansfield | Hand-built Websites | WholeLottaSites", "Web designer in Mansfield. Chris Faulkes builds websites and online stores by hand, and can meet in person. A business website is £950."),
     scripts: [
       jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Web designer Mansfield", path: "/web-design-mansfield" }])),
       { type: "application/ld+json", children: JSON.stringify(faqJsonLd(faqs)) },
@@ -40,7 +40,7 @@ function Mansfield() {
         <div className="max-w-3xl space-y-5 text-lg text-muted-foreground">
           <p>Plenty of small businesses would rather talk to a real person than fill in forms with a faraway agency. Because I’m based in Mansfield, I can meet you in person, in Mansfield or elsewhere in Nottinghamshire, to look at what you have now and talk about what you want. Before a deposit, you look at sample sites. You still pay the deposit to start, and that deposit is refundable until you approve the homepage design. The checks are below.</p>
           <p>You deal with me from start to finish. I design and build the site, help you connect a domain you own, and explain how to set up your free Google Business Profile so the name, address and phone match the site. That gives Google accurate information. It isn’t a promise of a search position.</p>
-          <p>If the site is already live and you only need one thing fixed — a form, the mobile layout, speed, SSL or redirects, or the website link on your Google Business Profile — that’s the <a href="/website-mini-fix/" className="font-semibold text-primary hover:underline">£50 + VAT East Midlands mini-fix</a>. It covers Nottinghamshire, including Mansfield, plus Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is not a new website. A new small-business site is still £200 + VAT (£240 inc VAT).</p>
+          <p>If the site is already live and something is broken, a form, the mobile layout, speed, SSL or redirects, or the website link on your Google Business Profile, that is a <a href="/website-mini-fix/" className="font-semibold text-primary hover:underline">fix from £150</a>. A full rebuild starts from £650. A new business website is {newWebsitePricing.price}.</p>
           <p>People in and around Mansfield who want a website often search “web designer Mansfield”. That’s this page. Their customers search for the business itself — “plumber near me”, “café near me” and so on. Those are covered on the <a href="/websites-for/" className="font-semibold text-primary hover:underline">websites by type of business</a> pages, which explain the difference.</p>
         </div>
         <LandingCta label="" />
@@ -63,8 +63,8 @@ function Mansfield() {
           "One person to deal with, from the first conversation to launch and beyond.",
           "Your site written for the towns you actually serve, in plain text.",
           "Help with your Google Business Profile and keeping your details consistent online.",
-          "A custom site built from scratch, not a template, for £200 + VAT (£240 inc VAT).",
-          "A £50 + VAT mini-fix when a live local site only needs one concrete fix — not a redesign.",
+          `A custom site built by hand, not a template, for ${newWebsitePricing.price}.`,
+          "A fix from £150 when a live site needs a repair. A full rebuild starts from £650.",
         ]} />
       </Section>
       <Section>
@@ -130,7 +130,7 @@ function Mansfield() {
           <li className="pl-2">
             <h3 className="font-display text-xl font-semibold">What do the monthly costs cover, and how do you leave?</h3>
             <p className="mt-2 text-muted-foreground">
-              Pay monthly is {newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit} Paying once is {newWebsitePricing.upfront}. {newWebsitePricing.domain} A founding-client website includes {newWebsiteOffer.freeCareMonths} months free care, then optional care from {careTiers[0].priceLabel}/month ({careTierPrices}). Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add blog posts. You can take a full handover instead of care. Care is not a condition of paying for the build.
+              Pay monthly is {newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit} Paying once is {newWebsitePricing.upfront}. {newWebsitePricing.domain} {newWebsitePricing.careNote} Essential is {careTiers[0].priceLabel} a month ({careTierPrices}). Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add blog posts. You can take a full handover instead of care.
             </p>
           </li>
         </ol>

@@ -11,13 +11,13 @@ export const Route = createFileRoute("/website-mini-fix")({
   head: () => ({
     ...seo(
       "/website-mini-fix",
-      "East Midlands £50 + VAT Website Mini-Fix | WholeLottaSites",
-      "A £50 + VAT website mini-fix for a live East Midlands site: a short audit and one concrete fix. Not a redesign. Rescue and rebuilds are quoted separately.",
+      "Site Fix or Rescue | from £150 | WholeLottaSites",
+      "A fix for a live website starts from £150. Full rebuilds from £650. Chris looks at the site first. Not a ranking promise.",
     ),
     scripts: [
       jsonLd(breadcrumbJsonLd([
         { name: "Home", path: "/" },
-        { name: "East Midlands £50 + VAT website mini-fix", path: "/website-mini-fix" },
+        { name: "Site fix", path: "/website-mini-fix" },
       ])),
       jsonLd(faqJsonLd(miniFixFaqs)),
     ],
@@ -29,10 +29,10 @@ function WebsiteMiniFix() {
   return (
     <>
       <PageHero
-        eyebrow="East Midlands"
-        title="£50 + VAT website mini-fix."
-        lead="A short audit and one concrete fix on a site that’s already live. Not a redesign, and not a full rebuild."
-        crumbs={[{ name: "Home", href: "/" }, { name: "£50 + VAT website mini-fix" }]}
+        eyebrow="Existing site"
+        title="Fix a site that’s already live."
+        lead="I look at it first. A repair starts from £150. If the old site will not hold, a full rebuild starts from £650."
+        crumbs={[{ name: "Home", href: "/" }, { name: "Site fix" }]}
       />
       <Section className="!pt-4">
         <MiniFixOffer showHeading={false} />

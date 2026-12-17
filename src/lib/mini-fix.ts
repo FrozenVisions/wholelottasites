@@ -1,31 +1,31 @@
-/** Locked East Midlands mini-fix offer. Do not add prices, rankings, reviews or traffic figures. */
+/** Site fix / rescue. Prices match the pricing page. No rankings, reviews or traffic figures. */
 
 export const MINI_FIX_PATH = "/website-mini-fix";
 
 export const miniFixExamples = [
   "A broken form",
   "A mobile layout that makes people pinch and zoom",
-  "Speed",
+  "A slow page",
   "An SSL or redirect mess",
   "A missing website link on a Google Business Profile",
 ] as const;
 
 export const miniFixFaqs = [
   [
-    "Is the £50 + VAT mini-fix a redesign?",
-    "No. It is a short audit and one concrete fix on a site that’s already live. It is not a redesign and it is not a full rebuild.",
+    "Is a fix a redesign?",
+    "Not always. A fix starts from £150 and covers the problem we agree after I’ve looked at the live site. A full rebuild starts from £650. A new business website is £950.",
   ],
   [
-    "What does the £50 + VAT cover?",
-    "A short look at the live site, then one fix we agree before I start. Examples are a broken form, a mobile layout problem, speed, an SSL or redirect mess, or a missing website link on a Google Business Profile.",
+    "What does the £150 starting price cover?",
+    "A look at the live site, then the repair we agree before I start. Examples are a broken form, a mobile layout problem, speed, an SSL or redirect mess, or a missing website link on a Google Business Profile. If the job is bigger, I say so before you pay.",
   ],
   [
-    "What if the site needs more than one fix?",
-    "I quote that separately. A normal rescue is usually around £150–£400. A rebuild is the £200 + VAT (£240 inc VAT) small-business website. I won’t stretch the £50 + VAT job into either of those.",
+    "What if the site needs more than a repair?",
+    "A full rebuild starts from £650. A new business website is £950, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. I won’t call a rebuild a small fix.",
   ],
   [
-    "Where is the mini-fix available?",
-    "Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire — including Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. It’s for local trades and larger firms: builders, plumbers, electricians, roofers, HVAC and similar.",
+    "Where do you do this work?",
+    "I’m in Mansfield. The fix is for a live site, wherever the business is in the UK. We can do it by email and phone.",
   ],
   [
     "Will this move me up Google?",
@@ -33,6 +33,6 @@ export const miniFixFaqs = [
   ],
   [
     "What can I add after the fix?",
-    "If you want to carry on, the usual next steps are optional monthly care (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), help with your Google Business Profile, or a full site at £200 + VAT (£240 inc VAT). None of that is included in the £50 + VAT.",
+    "Optional monthly care (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year if you pay for 10 months and get 12), help with your Google Business Profile at £195, or a new site. None of that is included in the fix.",
   ],
 ] as const;

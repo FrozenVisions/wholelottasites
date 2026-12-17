@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { PageHero, Section } from "@/components/site/Sections";
-import { CONTACT, FORM_ENDPOINT, STRIPE_ONE_OFF_URL, STRIPE_PAY_MONTHLY_URL } from "@/config";
+import { CONTACT, FORM_ENDPOINT } from "@/config";
 import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
 import { startOfferFromQuery, startOffers, type StartOfferValue } from "@/lib/start-brief";
 import { homepageDepositText, newWebsitePricing, seo } from "@/lib/site-data";
@@ -52,32 +52,18 @@ function StartPage() {
             <p>The next step after this form is an email from me, Chris, with the payment link for the job you described. You don’t pay inside this form.</p>
             <p>{homepageDepositText}</p>
             <p>
-              The founding website is {newWebsitePricing.upfront}. Or {newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit} Prices for a fix, care, Google Business Profile and record shops are on{" "}
+              A business website is {newWebsitePricing.upfront}. Or {newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit} An online store starts {newWebsitePricing.storeFrom}. Fixes, care, Google Business Profile and record shops are on{" "}
               <Link to="/pricing" className="font-semibold text-primary hover:underline">pricing</Link>
               {" "}and{" "}
               <Link to="/record-shops" className="font-semibold text-primary hover:underline">record shops</Link>.
             </p>
-            <div className="rounded-lg border bg-card p-6 text-foreground">
-              <h2 className="font-display text-2xl font-semibold">Pay deposit / start now</h2>
-              <p className="mt-3 text-muted-foreground">
-                If the job is the founding website, the checkouts are already here. Pay deposit / start now is the £50 a month inc VAT plan for 12 months. The other link is £200 + VAT (£240). They are the price of the site, not a holding fee on top.
-              </p>
-              <div className="mt-5 flex flex-col gap-3">
-                <Button asChild variant="copper">
-                  <a href={STRIPE_PAY_MONTHLY_URL}>Pay deposit / start now</a>
-                </Button>
-                <Button asChild variant="outline">
-                  <a href={STRIPE_ONE_OFF_URL}>Or pay £200 + VAT</a>
-                </Button>
-              </div>
-              <p className="mt-4 text-sm text-muted-foreground">For a fix, care, Google Business Profile or a record-shop offer, use the form. I’ll send the right link.</p>
-            </div>
+            <p>Use the form. I’ll email the payment link for the job you described. Nothing is taken on this page.</p>
           </div>
           <div id="thanks" className="scroll-mt-28">
             {thanks ? (
               <div role="status" className="rounded-lg border-t-4 border-primary bg-card p-10 shadow-sm">
                 <h2 className="text-3xl">Thanks — got it.</h2>
-                <p className="mt-4 text-muted-foreground">I’ll read this and email you a deposit or payment link. If the job is the founding website, you can also use the pay links on this page.</p>
+                <p className="mt-4 text-muted-foreground">I’ll read this and email you a deposit or payment link.</p>
               </div>
             ) : (
               <form action={FORM_ENDPOINT} method="POST" className="space-y-5 rounded-lg border-t-4 border-primary bg-card p-6 shadow-sm md:p-8">

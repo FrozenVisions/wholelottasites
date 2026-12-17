@@ -13,7 +13,7 @@ import appCss from "../styles.css?url";
 import fraunces700 from "@fontsource/fraunces/files/fraunces-latin-700-normal.woff2?url";
 import inter400 from "@fontsource/inter/files/inter-latin-400-normal.woff2?url";
 import { Header, Footer, CtaBand, StickyMobileCta, WhatsAppFloat } from "@/components/site/Layout";
-import { careTiers, foundingBonusesText, newWebsiteOffer, newWebsitePricing, payMonthlyCare, oneOffCare } from "@/lib/site-data";
+import { buildInclusionsText, careNote, careTiers, newWebsiteOffer, newWebsitePricing } from "@/lib/site-data";
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
@@ -30,13 +30,13 @@ const businessJsonLd = {
   "@type": "ProfessionalService",
   "@id": "https://wholelottasites.co.uk/#business",
   name: "WholeLottaSites",
-  description: `Websites, fixes, Google Business Profile and monthly care for UK small businesses. ${newWebsitePricing.founding} ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. An East Midlands mini-fix is £50 + VAT: one concrete fix on a live site.`,
+  description: `Hand-built websites and online stores for UK businesses, made in Mansfield. A business website is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. An online store starts ${newWebsitePricing.storeFrom}. A site fix starts from £${newWebsiteOffer.fixFromPounds}.`,
   url: "https://wholelottasites.co.uk/",
   logo: "https://wholelottasites.co.uk/icon-512.png",
   image: "https://wholelottasites.co.uk/og-image.jpg",
   email: "chris@wholelottasites.co.uk",
   telephone: "+447517214483",
-  priceRange: "£25–£1,200",
+  priceRange: "£45–£1,950",
   currenciesAccepted: "GBP",
   founder: {
     "@type": "Person",
@@ -57,36 +57,20 @@ const businessJsonLd = {
     { "@type": "AdministrativeArea", name: "Northamptonshire" },
     { "@type": "City", name: "Mansfield" },
   ],
-  serviceType: ["Web design", "Small business websites", "Website fixes", "Website mini-fix", "Google Business Profile setup", "Website maintenance"],
+  serviceType: ["Web design", "Small business websites", "Online stores", "Website fixes", "Google Business Profile setup", "Website maintenance"],
   contactPoint: { "@type": "ContactPoint", contactType: "sales", email: "chris@wholelottasites.co.uk", telephone: "+447517214483", areaServed: "GB", availableLanguage: "en-GB" },
   knowsAbout: ["Web design", "Small business websites", "Website fixes", "Google Business Profile", "Website maintenance"],
   makesOffer: [
     {
       "@type": "Offer",
-      name: "East Midlands £50 + VAT website mini-fix",
-      price: "60",
+      name: "Business website, pay monthly",
+      price: String(newWebsiteOffer.monthlyTotalPounds),
       priceCurrency: "GBP",
-      description: "A short audit and one concrete fix on a website that’s already live. Not a redesign and not a full rebuild. No ranking promise.",
-      url: "https://wholelottasites.co.uk/website-mini-fix/",
-      areaServed: [
-        { "@type": "AdministrativeArea", name: "Nottinghamshire" },
-        { "@type": "AdministrativeArea", name: "Derbyshire" },
-        { "@type": "AdministrativeArea", name: "Leicestershire" },
-        { "@type": "AdministrativeArea", name: "Lincolnshire" },
-        { "@type": "AdministrativeArea", name: "Northamptonshire" },
-      ],
-    },
-    {
-      "@type": "Offer",
-      name: "Founding client offer: new small business website, pay monthly",
-      price: String(newWebsiteOffer.monthlyTotalIncVatPounds),
-      priceCurrency: "GBP",
-      description: `${newWebsitePricing.monthlyPlain}. ${payMonthlyCare} ${newWebsitePricing.notCredit} Same founding-client site as paying ${newWebsitePricing.upfront}. ${oneOffCare} ${newWebsitePricing.founding} ${newWebsitePricing.foundations} ${newWebsitePricing.domain} ${foundingBonusesText}`,
+      description: `${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${careNote} ${newWebsitePricing.handBuilt} ${newWebsitePricing.domain} ${buildInclusionsText}`,
       priceSpecification: {
         "@type": "UnitPriceSpecification",
-        price: String(newWebsiteOffer.monthlyIncVatPounds),
+        price: String(newWebsiteOffer.monthlyPounds),
         priceCurrency: "GBP",
-        valueAddedTaxIncluded: true,
         unitText: "MONTH",
         referenceQuantity: { "@type": "QuantitativeValue", value: newWebsiteOffer.monthlyMonths, unitText: "MONTH" },
       },
@@ -94,32 +78,34 @@ const businessJsonLd = {
     },
     {
       "@type": "Offer",
-      name: "Founding client offer: new small business website, pay up front",
-      price: String(newWebsiteOffer.incVatPounds),
+      name: "Business website, pay up front",
+      price: String(newWebsiteOffer.oneOffPounds),
       priceCurrency: "GBP",
-      description: `${newWebsitePricing.upfront}. £200 is the price before VAT and £240 is the price including VAT. ${oneOffCare} ${newWebsitePricing.founding} ${newWebsitePricing.foundations} ${newWebsitePricing.domain} ${foundingBonusesText}`,
-      priceSpecification: {
-        "@type": "PriceSpecification",
-        price: String(newWebsiteOffer.incVatPounds),
-        priceCurrency: "GBP",
-        valueAddedTaxIncluded: true,
-      },
-      url: "https://wholelottasites.co.uk/pricing/#founding-offer",
+      description: `${newWebsitePricing.upfront}. ${careNote} ${newWebsitePricing.handBuilt} ${newWebsitePricing.domain} ${buildInclusionsText}`,
+      url: "https://wholelottasites.co.uk/pricing/#new-website",
+    },
+    {
+      "@type": "Offer",
+      name: "Custom online store",
+      price: String(newWebsiteOffer.storeFromPounds),
+      priceCurrency: "GBP",
+      description: "A hand-built online store from £1,950: fast pages, checkout, inventory and SEO. Not a template shop.",
+      url: "https://wholelottasites.co.uk/pricing/#online-store",
     },
     {
       "@type": "Offer",
       name: "Website fix",
       priceCurrency: "GBP",
-      priceSpecification: { "@type": "PriceSpecification", minPrice: "150", maxPrice: "400", priceCurrency: "GBP" },
-      description: "A typical fix after a free audit that lists 3 to 5 issues. A rebuild is quoted separately when patching is a false economy.",
+      priceSpecification: { "@type": "PriceSpecification", minPrice: String(newWebsiteOffer.fixFromPounds), priceCurrency: "GBP" },
+      description: `A fix starts from £${newWebsiteOffer.fixFromPounds} after a free look at the live site. A full rebuild starts from £${newWebsiteOffer.rebuildFromPounds}.`,
       url: "https://wholelottasites.co.uk/pricing/#website-fix",
     },
     {
       "@type": "Offer",
       name: "Google Business Profile setup",
-      price: "149",
+      price: String(newWebsiteOffer.gbpSetupPounds),
       priceCurrency: "GBP",
-      description: "One-off setup or fix. The client stays the Google owner. No ranking promise. Optional monthly management is £99–£150.",
+      description: `One-off setup. The client stays the Google owner. No ranking promise. Ongoing management is £${newWebsiteOffer.gbpMonthlyPounds} a month.`,
       url: "https://wholelottasites.co.uk/google-business-profile/",
     },
     ...careTiers.flatMap((tier) => [

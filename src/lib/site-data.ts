@@ -41,7 +41,7 @@ export const SITE_URL = "https://wholelottasites.co.uk";
 
 /** Designed 1200×630 share card (title and description on the image), not the logo. */
 export const SHARE_IMAGE = `${SITE_URL}/og-image.jpg`;
-export const SHARE_IMAGE_ALT = "WholeLottaSites: websites built from scratch for UK small businesses. No templates. Founding client offer: £200 + VAT (£240 inc VAT).";
+export const SHARE_IMAGE_ALT = "WholeLottaSites: hand-built websites and online stores from Mansfield. No templates, and no AI-generated pages.";
 
 export function seo(path: string, title: string, description: string, options?: { type?: string }) {
   return {
@@ -78,10 +78,10 @@ export const problems = [
 ] as const;
 
 export const why = [
-  ["Unique to your brand", "Designed around you — not a theme a thousand other businesses are using."],
-  ["Faster", "Hand-built pages load quickly, which keeps visitors and helps with Google."],
-  ["No bloat", "No unused plugins, page builders or mystery code slowing things down."],
-  ["Made around your customers", "Layout and content shaped by what your customers actually need to find."],
+  ["Written for your business", "The pages follow what you sell and how people get in touch. Not a theme a thousand other firms are using."],
+  ["Fast", "I build the pages by hand, so there is no page-builder weight sitting under them."],
+  ["Nothing spare", "No unused plugins and no mystery code."],
+  ["Useful to the person visiting", "The page is there so they can find the service, the price, or the phone number."],
 ] as const;
 
 function pounds(amount: number) {
@@ -91,19 +91,19 @@ function pounds(amount: number) {
 /**
  * Optional monthly website care. Prices are per month, with no VAT claim,
  * matching how care has always been stated on the site.
- * Approved by Chris Faulkes, 14 Nov 2026.
+ * Updated 16 Dec 2026.
  */
 export const careTiers = [
   {
     id: "essential",
     name: "Essential care",
-    pricePounds: 25,
-    priceLabel: "£25",
+    pricePounds: 45,
+    priceLabel: "£45",
     period: "per month",
-    annualPricePounds: 250,
-    annualPriceLabel: "£250",
+    annualPricePounds: 450,
+    annualPriceLabel: "£450",
     schemaDescription:
-      "Optional Essential care. £25 a month, or £250 a year if you pay for 10 months and get 12. Hosting and domain renewal kept paid and running. Security and software updates, plus regular backups. Small text, photo and price changes, up to 30 minutes a month. Fixes if something on the site breaks. A monthly check that the site, forms and contact links work. Email support, normally answered within one working day. Changes made within 3 working days. A short plain-English note on what was done. No blog posts.",
+      "Optional Essential care. £45 a month, or £450 a year if you pay for 10 months and get 12. Hosting and domain renewal kept paid and running. Security and software updates, plus regular backups. Small text, photo and price changes, up to 30 minutes a month. Fixes if something on the site breaks. A monthly check that the site, forms and contact links work. Email support, normally answered within one working day. Changes made within 3 working days. A short plain-English note on what was done. No blog posts.",
     points: [
       "Hosting and domain renewal kept paid and running",
       "Security and software updates, plus regular backups",
@@ -119,13 +119,13 @@ export const careTiers = [
   {
     id: "growth",
     name: "Growth care",
-    pricePounds: 50,
-    priceLabel: "£50",
+    pricePounds: 85,
+    priceLabel: "£85",
     period: "per month",
-    annualPricePounds: 500,
-    annualPriceLabel: "£500",
+    annualPricePounds: 850,
+    annualPriceLabel: "£850",
     schemaDescription:
-      "Optional Growth care. £50 a month, or £500 a year if you pay for 10 months and get 12. Everything in Essential, including changes within 3 working days and a short plain-English note on what was done, plus 4 SEO blog posts a month written around local search phrases for the business, up to 1 hour of changes a month, and a monthly Google Business Profile post. Blog posts help the site grow on Google over time. Nothing is guaranteed.",
+      "Optional Growth care. £85 a month, or £850 a year if you pay for 10 months and get 12. Everything in Essential, including changes within 3 working days and a short plain-English note on what was done, plus 4 SEO blog posts a month written around local search phrases for the business, up to 1 hour of changes a month, and a monthly Google Business Profile post. Blog posts help the site grow on Google over time. Nothing is guaranteed.",
     points: [
       "Everything in Essential",
       "4 SEO blog posts a month, written around local search phrases for the business",
@@ -136,13 +136,13 @@ export const careTiers = [
   {
     id: "pro",
     name: "Pro care",
-    pricePounds: 75,
-    priceLabel: "£75",
+    pricePounds: 145,
+    priceLabel: "£145",
     period: "per month",
-    annualPricePounds: 750,
-    annualPriceLabel: "£750",
+    annualPricePounds: 1450,
+    annualPriceLabel: "£1,450",
     schemaDescription:
-      "Optional Pro care. £75 a month, or £750 a year if you pay for 10 months and get 12. Everything in Growth, including changes within 3 working days and a short plain-English note on what was done, but 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.",
+      "Optional Pro care. £145 a month, or £1,450 a year if you pay for 10 months and get 12. Everything in Growth, including changes within 3 working days and a short plain-English note on what was done, but 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.",
     points: [
       "Everything in Growth",
       "8 SEO blog posts a month, instead of 4",
@@ -190,87 +190,63 @@ export const homepageDeposit = {
 export const homepageDepositText = `${homepageDeposit.start} ${homepageDeposit.refund} ${homepageDeposit.ends}`;
 
 /**
- * Founding-client new-website price. Change these numbers to retune the offer.
- * Pages, FAQ and JSON-LD should read the strings below, not hard-code figures.
- * foundingClients is the offer limit. Do not render a live “spots left” counter from it.
+ * Business-website price. Pages, FAQ and JSON-LD should read the strings below.
+ * Figures are the prices Chris set on 16 Dec 2026. No VAT is stated on them.
+ * A hand-built online store is a separate offer, from storeFromPounds.
  */
 export const newWebsiteOffer = {
-  exVatPounds: 200,
-  incVatPounds: 240,
-  monthlyIncVatPounds: 50,
-  monthlyExVatPounds: 41.67,
+  oneOffPounds: 950,
+  monthlyPounds: 95,
   monthlyMonths: 12,
-  monthlyTotalIncVatPounds: 600,
-  foundingClients: 20,
-  promoteDiscountPounds: 50,
-  referralDiscountPounds: 50,
-  freeCareMonths: 3,
-  vinylUrl: "https://www.wholelottavinyl.com",
-  vinylFollowerPercent: 10,
-  vinylSpendPounds: 20,
-  vinylSpendCreditPounds: 10,
-  vinylCollectionCreditPounds: 50,
+  monthlyTotalPounds: 1140,
+  storeFromPounds: 1950,
+  fixFromPounds: 150,
+  rebuildFromPounds: 650,
   careFromPounds: essentialCare.pricePounds,
-  gbpSetupPounds: 149,
+  gbpSetupPounds: 195,
+  gbpMonthlyPounds: 125,
   launchDays: 7,
-  promoteFollowerMinimum: 1000,
+  vinylUrl: "https://www.wholelottavinyl.com",
 } as const;
 
-const oneOffExVat = `${pounds(newWebsiteOffer.exVatPounds)} + VAT`;
-const oneOffIncVat = `${pounds(newWebsiteOffer.incVatPounds)} inc VAT`;
-const monthlyIncVat = pounds(newWebsiteOffer.monthlyIncVatPounds);
-const monthlyExVat = pounds(newWebsiteOffer.monthlyExVatPounds);
-const monthlyTotalIncVat = pounds(newWebsiteOffer.monthlyTotalIncVatPounds);
+const oneOff = pounds(newWebsiteOffer.oneOffPounds);
+const monthly = pounds(newWebsiteOffer.monthlyPounds);
+const monthlyTotal = pounds(newWebsiteOffer.monthlyTotalPounds);
+const storeFrom = pounds(newWebsiteOffer.storeFromPounds);
 
-/** Live Essential price only. Shown beside the 12-month total. */
-export const monthlyCareValue =
-  `includes ${newWebsiteOffer.monthlyMonths} months of ${essentialCare.name}, normally ${essentialCare.priceLabel} a month`;
-
-export const payMonthlyCare =
-  `The ${monthlyTotalIncVat} ${monthlyCareValue}, for as long as the monthly payments run. After the ${newWebsiteOffer.monthlyMonths} months the site is yours. You can keep care at the normal prices (${careTierPrices}) or leave.`;
-
-export const oneOffCare =
-  `On the one-off price, care stays optional: ${newWebsiteOffer.freeCareMonths} months free, then from ${essentialCare.priceLabel} a month (${careTierPrices}), or a full handover.`;
+export const careNote =
+  `Care is optional, and it is not included in the website price. After the site is live you can take ${careTierPrices}, or leave it.`;
 
 export const newWebsitePricing = {
-  name: "Founding client offer",
-  price: oneOffExVat,
-  priceNote: `${oneOffIncVat}, one-off`,
-  upfront: `${oneOffExVat} one-off (${oneOffIncVat})`,
-  monthly: `Or ${monthlyIncVat}/month inc VAT for ${newWebsiteOffer.monthlyMonths} months (${monthlyTotalIncVat} total, ${monthlyExVat} + VAT a month)`,
-  monthlyPlain: `${monthlyIncVat}/month inc VAT for ${newWebsiteOffer.monthlyMonths} months (${monthlyTotalIncVat} total, ${monthlyExVat} + VAT a month)`,
-  monthlyCare: payMonthlyCare,
-  oneOffCare,
+  name: "Business website",
+  price: oneOff,
+  priceNote: `one-off, or ${monthly} a month for ${newWebsiteOffer.monthlyMonths} months`,
+  upfront: `${oneOff} one-off`,
+  monthly: `Or ${monthly} a month for ${newWebsiteOffer.monthlyMonths} months (${monthlyTotal} total)`,
+  monthlyPlain: `${monthly} a month for ${newWebsiteOffer.monthlyMonths} months (${monthlyTotal} total)`,
+  storeFrom: `from ${storeFrom}`,
+  careNote,
   deposit: homepageDepositText,
-  founding: `Founding client offer, for the first ${newWebsiteOffer.foundingClients} clients. I’m building up reviews, so those first ${newWebsiteOffer.foundingClients} get this price. In return, an honest Google review and permission to show the site in the portfolio once it’s live.`,
-  foundations:
-    "Cheap, and built to last: proper local SEO keywords, fast pages, a mobile-first layout, and solid foundations. That is the build, not a promise of a Google position or of leads.",
+  handBuilt:
+    "Hand-built in Mansfield: proper local wording, fast pages, and a layout that works on a phone. That is the build. It is not a promise of a Google position or of leads.",
   domain:
     "The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.",
-  notCredit: "The monthly price is not finance or credit.",
-  growth: "Blog posts are included in the Growth and Pro care tiers, or can be quoted separately for clients who are not on a care plan.",
+  notCredit: "The monthly payments are for the website. They are not finance or credit.",
+  growth: "Blog posts are included in the Growth and Pro care tiers, or can be quoted separately if you are not on a care plan.",
 } as const;
 
-export const foundingBonuses = [
+export const buildInclusions = [
   {
-    title: "Google Business Profile setup",
-    text: `Free Google Business Profile setup (normally ${pounds(newWebsiteOffer.gbpSetupPounds)}). You stay the owner. No ranking promises.`,
+    title: "First year of hosting",
+    text: "The first year of hosting is included with a new website or a new online store.",
   },
   {
-    title: "Website care",
-    text: `${payMonthlyCare} ${oneOffCare}`,
-  },
-  {
-    title: "Review starter pack",
-    text: "A review starter pack: a QR code, plus review-request text and email scripts. Digital only.",
+    title: "First year of a standard domain",
+    text: "The first year of a standard low-cost domain is included, registered in your name. Premium domains cost extra.",
   },
   {
     title: "Business email forwarding",
-    text: "Free business email forwarding on your domain, for example info@yourbusiness.co.uk forwarding to your existing inbox. Not a separate hosted mailbox.",
-  },
-  {
-    title: "Referral reward",
-    text: `${pounds(newWebsiteOffer.referralDiscountPounds)} off your website, or off care once the site is paid off, for every new WholeLottaSites customer who buys through your referral.`,
+    text: "Business email forwarding on your domain, for example info@yourbusiness.co.uk forwarding to the inbox you already use. Not a separate hosted mailbox.",
   },
   {
     title: "Launch timing",
@@ -278,37 +254,32 @@ export const foundingBonuses = [
   },
   {
     title: "Tweaks before launch",
-    text: "We tweak until you’re happy before launch.",
+    text: "We tweak the site until you’re happy, before it goes live.",
   },
   {
-    title: "Promote us, save £50",
-    text: `Businesses with 1,000 or more real followers on Facebook, Instagram or TikTok get ${pounds(newWebsiteOffer.promoteDiscountPounds)} off their website if they post about their new site, tagging WholeLottaSites, once it’s live, and keep a “Website by WholeLottaSites” footer link. The post must be labelled as an ad or paid partnership (UK ASA rules).`,
-  },
-  {
-    title: "WholeLottaVinyl partner bonus",
-    text: `You get a personal discount code for wholelottavinyl.com giving your followers ${newWebsiteOffer.vinylFollowerPercent}% off records. For every ${pounds(newWebsiteOffer.vinylSpendPounds)} your followers spend with that code, you get ${pounds(newWebsiteOffer.vinylSpendCreditPounds)} off your website, and ${pounds(newWebsiteOffer.vinylCollectionCreditPounds)} off for every record collection sold to WholeLottaVinyl through you. Credit can’t take the price below £0. Anything above that comes off care.`,
-    href: newWebsiteOffer.vinylUrl,
+    title: "No ranking promise",
+    text: "I don’t promise a Google position, a number of leads, or a mention in an AI answer.",
   },
 ] as const;
 
-export const foundingBonusesText = foundingBonuses.map((bonus) => bonus.text).join(" ");
+export const buildInclusionsText = buildInclusions.map((item) => item.text).join(" ");
 
 /** Same wording for landing FAQs, so the price does not drift. */
 export const newWebsitePriceAnswer =
-  `${newWebsitePricing.founding} A full new website is ${newWebsitePricing.upfront}. ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${newWebsitePricing.foundations} ${newWebsitePricing.domain} Monthly payments are taken automatically by card through Stripe. ${foundingBonusesText}`;
+  `A business website is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${newWebsitePricing.handBuilt} ${newWebsitePricing.domain} A hand-built online store, with fast pages, checkout, inventory and SEO, starts ${newWebsitePricing.storeFrom}. It is not a template shop. ${careNote} ${buildInclusionsText}`;
 
 export const websitePaymentOptions = [
   {
     name: "One-off",
-    headline: oneOffExVat,
-    detail: oneOffIncVat,
-    total: oneOffIncVat,
+    headline: oneOff,
+    detail: "Paid once, for the business website.",
+    total: oneOff,
   },
   {
     name: "Pay monthly",
-    headline: `${monthlyIncVat}/month`,
-    detail: `inc VAT for ${newWebsiteOffer.monthlyMonths} months (${monthlyExVat} + VAT a month). Includes ${newWebsiteOffer.monthlyMonths} months of ${essentialCare.name}, normally ${essentialCare.priceLabel} a month`,
-    total: `${monthlyTotalIncVat} inc VAT`,
+    headline: `${monthly}/month`,
+    detail: `For ${newWebsiteOffer.monthlyMonths} months. Same website. The total is higher because the payments are spread out.`,
+    total: monthlyTotal,
   },
 ] as const;
 
@@ -317,7 +288,7 @@ export const included = [
   ["Fully mobile responsive", "Laid out for a phone first, so people can read it and tap to call without zooming."],
   ["Secure HTTPS", "The padlock browsers expect, with no “not secure” warning."],
   ["SEO titles & descriptions", "Every page gets a proper title and description, so the page says what it is about."],
-  ["Local SEO keywords", "Proper local keywords for what you do and where you work, written into the pages. Fast, mobile-first, and built to last. Not a promise of a Google position or of leads."],
+  ["Local wording", "The towns you cover and the work you do, written into the pages in plain text. Fast, and laid out for a phone. Not a promise of a Google position or of leads."],
   ["Contact form and links", "A form that reaches you, plus your phone number, email and any links you want shown."],
   ["Stripe payment links connected, if you want them", "If you take payments, you set up your own Stripe account and I’ll connect the payment links."],
   ["Help going live", "I help you point your domain at the new site and check it before you send people there."],
@@ -328,7 +299,7 @@ export const included = [
 export const steps = [
   ["Samples", "Look at live sites and example designs. That’s what you see before a deposit."],
   ["Deposit", homepageDepositText],
-  ["Built to launch", `I build the full site from scratch. A founding client launches within ${newWebsiteOffer.launchDays} days of receiving the content.`],
+  ["Built to launch", `I build the full site by hand. It launches within ${newWebsiteOffer.launchDays} days of receiving the content.`],
   ["Go live", "We tweak until you’re happy before launch. Then I help you connect your domain."],
 ] as const;
 
@@ -337,7 +308,7 @@ export const stages = [
   {
     title: "Sample",
     summary: "Before a deposit, you look at sample sites. A homepage for your business starts once you pay.",
-    body: `The portfolio is the sample: live sites and example designs. ${homepageDepositText} Tell me what the business does when you get in touch, and I’ll say whether the founding-price site (${newWebsitePricing.upfront}) is the right job.`,
+    body: `The portfolio is the sample: live sites and example designs. ${homepageDepositText} Tell me what the business does when you get in touch, and I’ll say whether the ${newWebsitePricing.price} website is the right job, or whether you need an online store.`,
     points: [
       "Sample sites you can open today",
       "Deposit to start. No free mock-ups for unpaid leads",
@@ -349,7 +320,7 @@ export const stages = [
   {
     title: "Build",
     summary: `Once you approve the homepage design, I build the rest of the site from scratch. Launch is within ${newWebsiteOffer.launchDays} days of receiving your content.`,
-    body: `The deposit starts the homepage design. ${homepageDeposit.ends} After that I build the full site from scratch. Launch is within ${newWebsiteOffer.launchDays} days of receiving your content, and we tweak until you’re happy before launch. For a small business that is typically a home page, your services, an about page and contact — the pages we agreed. It’s laid out for phones first, kept fast, and served over HTTPS, with proper local SEO keywords, a title and description on every page, and a form that reaches you. If you want to take card payments, you set up your own Stripe account and I connect the payment links. That is solid foundations, not a promise of a Google position or of leads.`,
+    body: `The deposit starts the homepage design. ${homepageDeposit.ends} After that I build the full site from scratch. Launch is within ${newWebsiteOffer.launchDays} days of receiving your content, and we tweak until you’re happy before launch. For a small business that is typically a home page, your services, an about page and contact: the pages we agreed. It’s laid out for phones first, kept fast, and served over HTTPS, with proper local SEO keywords, a title and description on every page, and a form that reaches you. If you want to take card payments, you set up your own Stripe account and I connect the payment links. That is solid foundations, not a promise of a Google position or of leads.`,
     points: [
       "The pages we agreed, built from scratch",
       "Mobile layout, HTTPS, page titles and a contact form",
@@ -359,12 +330,12 @@ export const stages = [
   {
     title: "Launch",
     summary: "We tweak until you’re happy, then I help you connect your domain and go live.",
-    body: `I help you point your domain at the site and check it on a phone before you share the address. ${newWebsitePricing.domain} ${newWebsitePricing.founding} ${newWebsitePricing.upfront}. ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${foundingBonusesText}`,
+    body: `I help you point your domain at the site and check it on a phone before you share the address. ${newWebsitePricing.domain} A business website is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${buildInclusionsText}`,
     points: [
       "Help connecting the domain you own",
       "Tweaks until you’re happy, before launch",
-      `Pay monthly: includes ${newWebsiteOffer.monthlyMonths} months of ${essentialCare.name}, normally ${essentialCare.priceLabel} a month`,
-      `One-off: ${newWebsiteOffer.freeCareMonths} months free care, then optional`,
+      "Business email forwarding to the inbox you already use",
+      "Care afterwards is optional, and priced separately",
     ],
   },
 ] as const;
@@ -377,51 +348,63 @@ export const proofSites = [
   { name: "wholelottavinyl.com", href: "https://www.wholelottavinyl.com" },
   { name: "safeplate.org.uk", href: "https://safeplate.org.uk" },
   { name: "mcdecoratingni.co.uk", href: "https://mcdecoratingni.co.uk" },
-  { name: "vinylbuyback.co.uk", href: "https://vinylbuyback.co.uk" },
-  { name: "pinkmoonrecords.co.uk", href: "https://pinkmoonrecords.co.uk" },
 ] as const;
 
 export const offers = [
   {
     id: "new-website",
-    title: "New website or store",
+    title: "Business website",
     price: newWebsitePricing.price,
-    priceNote: `${newWebsitePricing.priceNote}. ${newWebsitePricing.monthlyPlain}.`,
+    priceNote: `${newWebsitePricing.priceNote}.`,
     summary:
-      `${newWebsitePricing.founding} The same site either way: a brochure site or a small shop, built from scratch. Cheap, and built to last. ${homepageDepositText} ${newWebsitePricing.domain}`,
+      `A hand-built website for a small business: what you do, where you work, and how to get in touch. I design and code it myself in Mansfield. ${homepageDepositText} ${newWebsitePricing.domain}`,
     points: [
       newWebsitePricing.notCredit,
-      newWebsitePricing.foundations,
-      "Bigger businesses are quoted from around £1,200.",
-      "Stripe payment links if you want them. You set up your own Stripe account.",
+      newWebsitePricing.handBuilt,
+      "Business email forwarding to the inbox you already use.",
+      "Stripe payment links if you want a few products or deposits. You set up your own Stripe account.",
       newWebsitePricing.domain,
-      newWebsitePricing.growth,
     ],
-    cta: "Ask about a new site",
+    cta: "Ask about a website",
+    hash: "mockup-form",
+  },
+  {
+    id: "online-store",
+    title: "Custom online store",
+    price: newWebsitePricing.storeFrom,
+    priceNote: "Hand-built shop. Quoted after I know the stock.",
+    summary:
+      "A proper shop: fast pages, checkout, inventory and SEO. I build it by hand. It is not a bloated template, and it is not a pile of AI-generated product pages.",
+    points: [
+      "Product pages, checkout and a way to manage stock.",
+      "The first year of hosting, and the first year of a standard low-cost domain.",
+      "I say if the job is bigger than this starting price before you pay.",
+    ],
+    cta: "Ask about a store",
     hash: "mockup-form",
   },
   {
     id: "website-fix",
-    title: "Website fix or rescue",
-    price: "£150–£400",
-    priceNote: "A typical fix, after a free audit.",
+    title: "Site fix or rescue",
+    price: `from ${pounds(newWebsiteOffer.fixFromPounds)}`,
+    priceNote: `Full rebuilds from ${pounds(newWebsiteOffer.rebuildFromPounds)}.`,
     summary:
-      "For a site that’s broken, slow, useless on a phone, has a form that doesn’t arrive, or is an outdated Wix, WordPress or Shopify build. I audit first and send screenshots plus 3–5 issues. If patching is a false economy, I’ll quote a rebuild.",
+      "For a site that’s broken, slow, useless on a phone, has a form that doesn’t arrive, or is an old Wix, WordPress or Shopify build. I look first and send screenshots plus 3 to 5 issues. If patching won’t hold, I’ll quote a rebuild.",
     points: [
-      "WordPress, Wix, Squarespace, Shopify, custom HTML, or a rebuild from scratch.",
-      "The audit is free. The price comes after it, not before.",
-      `A small-business rebuild is ${newWebsitePricing.upfront}, the same founding price as a new site.`,
+      "WordPress, Wix, Squarespace, Shopify, custom HTML, or a rebuild.",
+      "The look at the site is free. The price comes after it.",
+      `A full rebuild starts from ${pounds(newWebsiteOffer.rebuildFromPounds)}. A new business website is ${newWebsitePricing.price}.`,
     ],
-    cta: "Get a free fix audit",
+    cta: "Get a free look at the site",
     hash: "fix-audit",
   },
   {
     id: "google-business-profile",
     title: "Google Business Profile",
-    price: "£149",
-    priceNote: "Setup or fix, one-off. Monthly management £99–£150.",
+    price: pounds(newWebsiteOffer.gbpSetupPounds),
+    priceNote: `Setup, one-off. Ongoing management ${pounds(newWebsiteOffer.gbpMonthlyPounds)} a month.`,
     summary:
-      "Categories, services, hours, photos, a description, the website link and a basic post. Optional monthly management covers posts, review replies, a photo refresh and a short note on Insights. You stay the Google owner. I am the manager. No ranking promises.",
+      "Categories, services, hours, photos, a description, the website link and a basic post. Ongoing management covers posts, review replies, a photo refresh and a short note on Insights. You stay the Google owner. I am the manager. No ranking promises.",
     points: [
       "I won’t ask you to hand over the Google account.",
       "I don’t promise a position on Google or Maps, and I won’t say you’re “#1”.",
@@ -434,15 +417,14 @@ export const offers = [
     id: "monthly-care",
     title: "Monthly website care",
     price: `from ${essentialCare.priceLabel}`,
-    priceNote: `per month, or ${essentialCare.annualPriceLabel} a year. Optional.`,
+    priceNote: `a month, or ${essentialCare.annualPriceLabel} a year. Optional.`,
     summary:
-      `${careIncludedAnswer} ${payMonthlyCare} ${oneOffCare} A fix does not include care.`,
+      `${careIncludedAnswer} ${careNote} A fix does not include care.`,
     points: [
       `${careTierPrices}.`,
       newWebsitePricing.growth,
       "You can also take a full handover of a site I built, and skip care.",
       "Say when you want to stop, and I’ll confirm how we end it.",
-      payMonthlyCare,
     ],
     cta: "Ask about care",
     hash: "care",
@@ -465,15 +447,15 @@ export const bundles = [
   },
   {
     name: "Site + Google Business Profile",
-    text: `The founding-price website (${newWebsitePricing.upfront}) already includes Google Business Profile setup. Bought on its own, setup is still £149, so the site and the listing match.`,
+    text: `A business website (${newWebsitePricing.upfront}) plus Google Business Profile setup (${pounds(newWebsiteOffer.gbpSetupPounds)}), so the site and the listing match. The listing is not included in the website price.`,
   },
   {
     name: "Fix + Google Business Profile",
-    text: "A website fix, plus Google Business Profile setup or a correction at £149.",
+    text: `A website fix, plus Google Business Profile setup at ${pounds(newWebsiteOffer.gbpSetupPounds)}.`,
   },
   {
     name: "Full",
-    text: `A new site or a fix, monthly Google Business Profile management (£99–£150), and website care (from ${essentialCare.priceLabel} a month: ${careTierPrices}).`,
+    text: `A new site or a fix, Google Business Profile management (${pounds(newWebsiteOffer.gbpMonthlyPounds)} a month), and website care (from ${essentialCare.priceLabel} a month: ${careTierPrices}).`,
   },
 ] as const;
 
@@ -487,29 +469,30 @@ export const leavingAndOwnershipParagraphs = [
 export const leavingAndOwnershipAnswer = leavingAndOwnershipParagraphs.join("\n\n");
 
 export const faqs = [
-  ["What is the £50 + VAT website mini-fix?", `For a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, £50 + VAT (£60 inc VAT) is a short audit and one concrete fix. Examples are a broken form, a mobile layout problem, speed, an SSL or redirect mess, or a missing website link on a Google Business Profile. It is not a redesign and not a full rebuild. Bigger work is quoted separately: a rescue is usually around £150–£400, or a rebuild at ${newWebsitePricing.upfront}. It is not a promise of a Google position.`],
+  ["How much is a business website?", `A business website is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} ${newWebsitePricing.domain} ${buildInclusionsText}`],
+  ["How much is an online store?", `A hand-built online store starts ${newWebsitePricing.storeFrom}. That covers fast pages, checkout, inventory and SEO. It is not a template shop, and it is not a set of AI-generated product pages. I confirm the price before you pay if the stock or the checkout is more than that starting point.`],
   ["Who owns the domain?", "You do. The domain is registered in your name. We cover the first year of a standard low-cost domain. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. I’ll help you point it at the site. I don’t need to own it."],
-  ["Is the domain included?", "Yes, we cover the first year of a standard low-cost domain. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. The domain is registered in your name."],
-  ["Can I pay monthly?", `${newWebsitePricing.monthlyPlain}. ${payMonthlyCare} Or ${newWebsitePricing.upfront}. ${oneOffCare} ${newWebsitePricing.notCredit} ${newWebsitePricing.founding}`],
-  ["Can I pay monthly for a new website?", `Yes. ${newWebsitePricing.monthlyPlain}. ${payMonthlyCare} Or ${newWebsitePricing.upfront}. ${oneOffCare} Monthly payments are taken automatically by card through Stripe. ${newWebsitePricing.notCredit}`],
+  ["Is the domain included?", "Yes, we cover the first year of a standard low-cost domain on a new website or a new online store. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. The domain is registered in your name."],
+  ["Can I pay monthly?", `${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit} ${careNote}`],
+  ["Can I pay monthly for a new website?", `Yes. ${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit} ${careNote}`],
   ["What happens if I stop the monthly payments early?", leavingAndOwnershipAnswer],
-  ["What does the founding website price include?", `A custom site built from scratch, with solid foundations: proper local SEO keywords, fast pages, a mobile-first layout, secure HTTPS, a title and description on every page, a contact form and your contact details, Stripe payment links if you want them, and help going live. ${newWebsitePricing.domain} ${newWebsitePricing.founding} ${foundingBonusesText}`],
-  ["What are the founding client bonuses?", foundingBonusesText],
-  ["Is hosting included?", `Yes, the first year of hosting is included with a new website. From year two you pay hosting, or monthly care (from ${pounds(newWebsiteOffer.careFromPounds)}/month).`],
-  ["What does monthly care include?", `${careIncludedAnswer} ${payMonthlyCare} ${oneOffCare}`],
-  ["How do you price a website fix?", `I audit first, free of charge, and send screenshots plus 3–5 issues. A typical fix is £150–£400. One concrete fix on a live East Midlands site can be the £50 + VAT mini-fix. If patching is a false economy, I’ll quote a rebuild instead — ${newWebsitePricing.upfront} for a small business — before you agree to anything.`],
-  ["Who owns the Google Business Profile?", `You do. You stay the Google owner. WholeLottaSites is added as a manager only. Setup or a fix on its own is £149. It is included free with a founding-client website. Optional monthly management is £99–£150. No ranking promises.`],
+  ["What does the website price include?", `A site I design and build by hand: HTTPS, a title and description on every page, a contact form and your contact details, help going live, and the local wording for what you do. ${newWebsitePricing.domain} ${buildInclusionsText}`],
+  ["What is included with a new build?", buildInclusionsText],
+  ["Is hosting included?", `Yes, the first year of hosting is included with a new website or a new online store. From year two you pay hosting, or monthly care (from ${pounds(newWebsiteOffer.careFromPounds)} a month).`],
+  ["What does monthly care include?", `${careIncludedAnswer} ${careNote}`],
+  ["How do you price a website fix?", `I look at the live site first, at no charge, and send screenshots plus 3 to 5 issues. A fix starts from ${pounds(newWebsiteOffer.fixFromPounds)}. If patching will not hold, a full rebuild starts from ${pounds(newWebsiteOffer.rebuildFromPounds)}. A new business website is ${newWebsitePricing.price}. I say which job it is before you agree.`],
+  ["Who owns the Google Business Profile?", `You do. You stay the Google owner. WholeLottaSites is added as a manager only. Setup is ${pounds(newWebsiteOffer.gbpSetupPounds)}. Ongoing management is ${pounds(newWebsiteOffer.gbpMonthlyPounds)} a month. It is not included in the website price. No ranking promises.`],
   ["Do you promise a Google ranking?", "No. I don’t promise a position on Google or Maps, and I won’t say you’re “#1”. A clear website and a looked-after Business Profile make you easier to find. They don’t guarantee where you appear."],
-  ["Is monthly care required?", `${oneOffCare} ${payMonthlyCare} Care is not required once the site is yours. A fix does not include it. Say when you want to stop and I’ll confirm how we end it.`],
-  ["Can I take payments?", "Yes, via your own Stripe payment links. You set up the Stripe account and I’ll connect it to your site."],
-  ["How long does a new site take?", `A founding client launches within ${newWebsiteOffer.launchDays} days of receiving the content. We tweak until you’re happy before launch.`],
+  ["Is monthly care required?", `${careNote} Care is not required once the site is yours. A fix does not include it. Say when you want to stop and I’ll confirm how we end it.`],
+  ["Can I take payments?", "Yes. On a business website I can connect payment links from your own Stripe account. A full online store, with checkout and inventory, starts from £1,950."],
+  ["How long does a new site take?", `A new site launches within ${newWebsiteOffer.launchDays} days of receiving the content. We tweak it until you’re happy before it goes live.`],
   ["Can I make edits later?", `Yes. Small text, photo and price changes can sit on optional care: up to 30 minutes a month on Essential (${essentialCare.priceLabel}), or up to 1 hour a month on Growth (${growthCare.priceLabel}) and Pro (${proCare.priceLabel}). ${careOnAnyPlanText} ${careAnnualOption} Or as a one-off if we’ve agreed it.`],
-  ["Do I get a free design before I pay?", `No. ${homepageDepositText} Before the deposit you can look at sample sites — live sites and example designs. A fix audit is different: if you already have a site, I’ll send screenshots and 3–5 issues at no charge, then a price.`],
-  ["What is GEO on a WholeLottaSites website?", "Clear facts about your business on the site: name, services, area, and contact details, written so search engines and AI assistants can cite you. It is ordinary plain English and structured pages, not tricks."],
+  ["Do I get a free design before I pay?", `No. ${homepageDepositText} Before the deposit you can look at sample sites, which are live sites and example designs. A look at a site you already have is different: I’ll send screenshots and 3 to 5 issues at no charge, then a price.`],
+  ["What is GEO on a WholeLottaSites website?", "Clear facts about your business on the site: name, services, area, and contact details, written so a person or an assistant can quote you. It is ordinary plain English. It is not a trick."],
   ["Will this get me recommended by ChatGPT or Google?", "I do not promise that. No assistant and no search engine guarantees a mention. I make the site accurate and easy to quote. Whether a tool recommends you is up to that tool."],
-  ["Is GEO the same as SEO?", "Related, not the same. SEO is mostly about search results. GEO is about being clear enough that AI assistants can describe your business correctly when someone asks. Both need honest titles, real contact details, and pages that say what you do."],
-  ["Do you invent reviews or traffic numbers?", "No. I don’t invent reviews, rankings or visit counts. A review is shown only when the client wrote it and agreed it can appear. The portfolio is screenshots. Live addresses I link: wholelottavinyl.com, safeplate.org.uk, mcdecoratingni.co.uk, vinylbuyback.co.uk and pinkmoonrecords.co.uk."],
-  ["Is GEO included in the founding-price site?", "Yes. Clear entity copy, service pages and contact paths are part of a normal build. A rescue or rebuild can add the same clarity if the old site was vague. The East Midlands £50 + VAT mini-fix is one agreed fix only; GEO rewrite of a whole site is quoted separately."],
+  ["Is GEO the same as SEO?", "Related, not the same. SEO is mostly about search results. GEO is about being clear enough that an assistant can describe your business correctly when someone asks. Both need honest titles, real contact details, and pages that say what you do."],
+  ["Do you invent reviews or traffic numbers?", "No. I don’t invent reviews, rankings or visit counts. A review is shown only when the client wrote it and agreed it can appear. The sites I use as examples are wholelottavinyl.com, safeplate.org.uk and mcdecoratingni.co.uk."],
+  ["Is that clear business information included?", "Yes. The name, the services, the area and a way to get in touch are part of a normal build, including an online store. A rescue or a rebuild can add the same clarity if the old site was vague. Rewriting a whole site for that is quoted as a fix or a rebuild, not thrown in with a small repair."],
 ] as const;
 
 export type Project = {

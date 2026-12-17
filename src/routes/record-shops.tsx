@@ -8,9 +8,8 @@ import {
   helpingHandLightPounds,
   helpingHandWiderPounds,
   recordShopBlogsPounds,
-  recordShopExamples,
 } from "@/lib/record-shops";
-import { newWebsitePricing, seo, SITE_URL } from "@/lib/site-data";
+import { newWebsiteOffer, newWebsitePricing, seo, SITE_URL } from "@/lib/site-data";
 
 const title = "Websites for record shops: we built our own and it works";
 const description = "Chris Faulkes built wholelottavinyl.com, his own used-record shop in Mansfield. The same kind of site, with Google SEO and plain GEO copy, for other record shops. No ranking promises.";
@@ -18,11 +17,11 @@ const description = "Chris Faulkes built wholelottavinyl.com, his own used-recor
 const faqs = [
   [
     "How much is a new record shop website?",
-    `A new small record shop site is the founding price: ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} Google SEO and GEO copy are part of that build. GEO means the pages state the shop’s name, what it sells, and how to get in touch, in words an assistant can quote. It is not a promise that Google or an AI tool will mention the shop.`,
+    `A brochure site for the shop, what you sell and how to get in touch, is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.notCredit} A hand-built shop with stock and checkout, in the style of wholelottavinyl.com, starts ${newWebsitePricing.storeFrom}. The pages say the shop’s name, what it sells, and how to get in touch. That is not a promise that Google or an assistant will mention the shop.`,
   ],
   [
     "What is Helping Hand?",
-    `For a record shop that already has a site. £${helpingHandLightPounds} when the gaps are light, or £${helpingHandWiderPounds} when there are more gaps. I look first and say which it is before you pay. It is not the East Midlands £50 + VAT mini-fix, and it is not a full rebuild.`,
+    `For a record shop that already has a site. £${helpingHandLightPounds} when the gaps are light, or £${helpingHandWiderPounds} when there are more gaps. I look first and say which it is before you pay. It is not a new shop site. A full rebuild of a site starts from £650.`,
   ],
   [
     "What is Collection Boost?",
@@ -57,17 +56,17 @@ export const Route = createFileRoute("/record-shops")({
           {
             "@type": "Offer",
             name: "New record shop website, pay monthly",
-            price: "600",
+            price: String(newWebsiteOffer.monthlyTotalPounds),
             priceCurrency: "GBP",
-            description: `${newWebsitePricing.monthlyPlain}. Includes Google SEO and GEO copy. No ranking promise and no promise of a mention in an AI answer.`,
+            description: `${newWebsitePricing.monthlyPlain}. The pages say what the shop sells and how to get in touch. No ranking promise and no promise of a mention in an AI answer.`,
             url: `${SITE_URL}/record-shops/`,
           },
           {
             "@type": "Offer",
             name: "New record shop website, pay up front",
-            price: "240",
+            price: String(newWebsiteOffer.oneOffPounds),
             priceCurrency: "GBP",
-            description: `${newWebsitePricing.upfront}. Includes Google SEO and GEO copy. No ranking promise.`,
+            description: `${newWebsitePricing.upfront}. A selling shop with stock and checkout starts ${newWebsitePricing.storeFrom}. No ranking promise.`,
             url: `${SITE_URL}/record-shops/`,
           },
           {
@@ -128,29 +127,13 @@ function RecordShopsPage() {
           </p>
         </div>
 
-        <h2 className="mt-14 text-3xl">Other record sites you can open</h2>
-        <p className="mt-3 max-w-3xl text-muted-foreground">These are real. The longer notes are the case studies. I am not attaching a sales figure to any of them.</p>
-        <ul className="mt-6 grid gap-4 md:grid-cols-3">
-          {recordShopExamples.map((example) => (
-            <li key={example.slug} className="rounded-lg border bg-card p-5">
-              <a href={example.href} className="font-semibold text-primary hover:underline">{example.name}</a>
-              <p className="mt-3">
-                <Link to="/case-studies/$slug" params={{ slug: example.slug }} className="text-sm font-semibold text-primary hover:underline">Case study</Link>
-              </p>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-4 max-w-3xl text-muted-foreground">
-          Vinyl Buyback shows an offer for a record on the page, from a barcode or a catalogue number, and a way to ask about a collection. Pink Moon Records is Steven Gee. He buys collections and comes to the seller’s home. His review of the build is on the <Link to="/reviews" className="font-semibold text-primary hover:underline">reviews</Link> page.
-        </p>
-
         <h2 className="mt-16 text-3xl">What I can do for your shop</h2>
         <div className="mt-8 grid gap-6 md:grid-cols-2">
           <article className="rounded-lg border-t-4 border-primary bg-card p-6 shadow-sm">
             <h3 className="font-display text-2xl font-semibold">A new record shop website</h3>
             <p className="mt-3 font-semibold">{newWebsitePricing.upfront}</p>
             <p className="mt-1 text-muted-foreground">{newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit}</p>
-            <p className="mt-4 text-muted-foreground">The same founding-price site as any other small business, written for a record shop. Google SEO means proper titles, the records and the town in real text, and pages that load quickly on a phone. GEO is the same facts written so an assistant can quote the shop: the name, what you sell, and how to get in touch. I don’t promise a position, and I don’t promise a mention. The full price is on <Link to="/pricing" className="font-semibold text-primary hover:underline">pricing</Link> and the <Link to="/founding-offer" className="font-semibold text-primary hover:underline">founding offer</Link>.</p>
+            <p className="mt-4 text-muted-foreground">A simple shop site is the same {newWebsitePricing.price} business website as any other small business, written for a record shop. If you need stock, checkout and postage, like wholelottavinyl.com, that is an online store and it starts {newWebsitePricing.storeFrom}. I write the name, what you sell, and how to get in touch in plain text. I don’t promise a position, and I don’t promise a mention. The full price is on <Link to="/pricing" className="font-semibold text-primary hover:underline">pricing</Link>.</p>
           </article>
           <article className="rounded-lg border-t-4 border-primary bg-card p-6 shadow-sm">
             <h3 className="font-display text-2xl font-semibold">Blog posts</h3>
@@ -160,7 +143,7 @@ function RecordShopsPage() {
           <article id="helping-hand" className="scroll-mt-28 rounded-lg border-t-4 border-primary bg-card p-6 shadow-sm">
             <h3 className="font-display text-2xl font-semibold">Helping Hand</h3>
             <p className="mt-3 font-semibold">£{helpingHandLightPounds} or £{helpingHandWiderPounds}</p>
-            <p className="mt-4 text-muted-foreground">You already have a site. £{helpingHandLightPounds} when the gaps are light. £{helpingHandWiderPounds} when there are more gaps. I look, then I say which, before you pay. It is not the £50 + VAT East Midlands mini-fix, and it is not a new shop site.</p>
+            <p className="mt-4 text-muted-foreground">You already have a site. £{helpingHandLightPounds} when the gaps are light. £{helpingHandWiderPounds} when there are more gaps. I look, then I say which, before you pay. It is not a new shop site.</p>
           </article>
           <article id="collection-boost" className="scroll-mt-28 rounded-lg border-t-4 border-primary bg-card p-6 shadow-sm">
             <h3 className="font-display text-2xl font-semibold">Collection Boost</h3>
@@ -184,7 +167,7 @@ function RecordShopsPage() {
           <Button asChild size="lg"><a href="/start/?offer=record-shop">Start your site</a></Button>
           <Button asChild size="lg" variant="outline"><Link to="/portfolio">See the portfolio</Link></Button>
         </div>
-        <p className="mt-4 text-sm text-muted-foreground">The form asks which offer. Record shop, Helping Hand, Collection Boost and blogs are on that list. If you’d rather I send the payment link after I’ve read the brief, say so. You can also go straight to <Link to="/google-business-profile" className="font-semibold text-primary hover:underline">Google Business Profile</Link> setup, which is included with a founding website and £149 on its own.</p>
+        <p className="mt-4 text-sm text-muted-foreground">The form asks which offer. Record shop, Helping Hand, Collection Boost and blogs are on that list. I’ll send the payment link after I’ve read the brief. <Link to="/google-business-profile" className="font-semibold text-primary hover:underline">Google Business Profile</Link> setup is £195 on its own. It is not included in the website price.</p>
 
         <h2 className="mt-16 text-3xl">Questions</h2>
         <div className="mt-6 max-w-3xl divide-y border-y">

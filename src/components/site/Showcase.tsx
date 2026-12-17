@@ -65,7 +65,7 @@ const fixes = [
 export function BeforeAfter() {
   return (
     <>
-      <Heading eyebrow="Before & after" title="The problems I fix most often." lead="These are the issues I see again and again on small business websites — and what your new site does instead." />
+      <Heading eyebrow="Before and after" title="The problems I fix most often." lead="These are the issues I see again and again on small business websites, and what a new site does instead." />
       <div className="mt-12 overflow-hidden rounded-lg border bg-card">
         <div className="hidden grid-cols-2 border-b bg-muted text-sm font-semibold md:grid">
           <p className="px-6 py-3">Typical old website</p>
@@ -90,7 +90,7 @@ export function BeforeAfter() {
 
 const rows = [
   ["Design", "Built from scratch for your business", "A theme shared with thousands of other sites"],
-  ["Who builds it", "I do — you just approve the design", "You do, in your spare time"],
+  ["Who builds it", "I do. You approve the design", "You do, in your spare time"],
   ["Mobile layout", "Designed for phones first", "Depends on the theme"],
   ["Google titles & descriptions", "Set up on every page", "Up to you to remember"],
   ["Contact form & payment links", "Set up and tested for you", "You configure them yourself"],
@@ -101,7 +101,7 @@ const rows = [
 export function Comparison() {
   return (
     <>
-      <Heading eyebrow="Side by side" title="WholeLottaSites vs doing it yourself." lead="A DIY site builder can work — but here’s what you get when it’s built for you." />
+      <Heading eyebrow="Side by side" title="WholeLottaSites or doing it yourself." lead="A DIY site builder can work. This is what you get when I build it." />
       <p className="mt-4 text-sm text-muted-foreground md:hidden">Swipe sideways to see the whole comparison.</p>
       <div className="mt-12 overflow-x-auto rounded-lg border bg-card">
         <table className="w-full min-w-[40rem] text-left text-sm">

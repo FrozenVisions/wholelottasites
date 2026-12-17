@@ -6,7 +6,7 @@ export const moreAudiences: TradePage[] = [
     slug: "restaurants",
     name: "Restaurants",
     title: "Restaurant Website Design | Menus & Bookings | WholeLottaSites",
-    description: "Independent restaurant websites: a real-text menu, opening hours, booking and allergen notes. Built from scratch for £200 + VAT (£240 inc VAT), not a listing.",
+    description: "Independent restaurant websites: a real-text menu, opening hours, booking and allergen notes. Built from scratch for £950, not a listing.",
     h1: "Restaurant website design.",
     lead: "People decide on a restaurant from a phone: what’s on the menu, whether you’re open, and how to book. The site’s job is to answer those three without a fuss.",
     intro: [
@@ -28,16 +28,16 @@ export const moreAudiences: TradePage[] = [
       "If you only take walk-ins, say so. A booking button that goes nowhere wastes the enquiry.",
     ],
     faqs: [
-      ["Can you put the menu on the site as text?", "Yes. That’s the useful way to do it. You can send changes and I’ll update them on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or I can set it up so a simple edit is possible."],
+      ["Can you put the menu on the site as text?", "Yes. That’s the useful way to do it. You can send changes and I’ll update them on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or I can set it up so a simple edit is possible."],
       ["We already use a booking app. Can the site use it?", "Yes. I’ll link or embed the system you already pay for. I don’t sell a separate booking product."],
-      ["Is a restaurant site the same £200 + VAT (£240 inc VAT)?", "Yes, for a small-business site: menu, hours, about and a way to book or enquire. A large multi-location brand, or online ordering with a big back office, is quoted separately, from around £1,200."],
+      ["Is a restaurant site the same £950?", "Yes, for a small-business site: menu, hours, about and a way to book or enquire. A large multi-location brand is quoted after we’ve talked. Online ordering with a proper shop starts from £1,950."],
     ],
   },
   {
     slug: "salons",
     name: "Beauty salons",
     title: "Beauty Salon Websites | Nails & Treatments | WholeLottaSites",
-    description: "A beauty salon website with treatment lists, prices, booking and patch-test notes, for nail bars, spas and beauty rooms. Built for £200 + VAT (£240 inc VAT).",
+    description: "A beauty salon website with treatment lists, prices, booking and patch-test notes, for nail bars, spas and beauty rooms. Built for £950.",
     h1: "A beauty salon website.",
     lead: "Clients want the treatment, the price and a way to book — often the evening before. Hairdressers and barbers have a separate page, because the work and the photos are different.",
     intro: [
@@ -59,7 +59,7 @@ export const moreAudiences: TradePage[] = [
       "If you take a deposit, say so before someone requests a time.",
     ],
     faqs: [
-      ["Can prices sit on the site?", "Yes. Send the list and I’ll lay it out. Later changes can go on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12))."],
+      ["Can prices sit on the site?", "Yes. Send the list and I’ll lay it out. Later changes can go on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12))."],
       ["I do hair and beauty. Which page is mine?", "We can cover both on one site. The hair and the beauty treatments should be separate sections so each client finds their own list. Tell me that on the contact form."],
       ["Do I need a booking system first?", "No. If you have one, I’ll link it. If you don’t, the site can take booking requests by form."],
     ],
@@ -68,13 +68,13 @@ export const moreAudiences: TradePage[] = [
     slug: "gyms",
     name: "Gyms",
     title: "Gym Website Design | Classes & Timetables | WholeLottaSites",
-    description: "Gym website design for independent gyms and studios: timetable, memberships, coaches and how to book a trial. A custom site for £200 + VAT (£240 inc VAT).",
+    description: "Gym website design for independent gyms and studios: timetable, memberships, coaches and how to book a trial. A custom site for £950.",
     h1: "Gym website design.",
     lead: "Someone comparing gyms wants the address, what’s on the timetable, and how to try a class or join. Hide those and they go to the next result.",
     intro: [
       "This page is for people who run a gym, a studio or a class timetable and want a website. It is not a gym, and it doesn’t list clubs to join.",
       "A personal trainer working alone usually needs fewer pages than a gym with several classes a day. There’s an example personal-trainer design in the [portfolio](/portfolio/). It is an example design, not a claim that a particular trainer is a client.",
-      "A £200 + VAT (£240 inc VAT) site can present the gym, the timetable, how joining works and a way to enquire or book a trial. Membership billing, door access and class apps are separate products you may already use. I’ll link to them. I don’t rebuild them into the website.",
+      "A £950 site can present the gym, the timetable, how joining works and a way to enquire or book a trial. Membership billing, door access and class apps are separate products you may already use. I’ll link to them. I don’t rebuild them into the website.",
     ],
     features: [
       { title: "Timetable in text", text: "Class names, days and times as text, so a phone can read them. A picture of a whiteboard is not a timetable." },
@@ -92,20 +92,20 @@ export const moreAudiences: TradePage[] = [
     faqs: [
       ["Can the site take membership payments?", "Card payments can go through your own Stripe account if that’s how you charge. Direct debits and access-control systems stay with the provider you already use. I’ll link across. I don’t replace them."],
       ["I’m a personal trainer, not a gym. Is this still right?", "You’ll want a shorter site: what you offer, where you train, and how to get in touch. Say that on the contact form and the site will be for a one-person business, not a gym floor."],
-      ["Can I update the timetable?", "Yes. On the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)) I can change it for you, or I can show you a simple way to send the week’s classes."],
+      ["Can I update the timetable?", "Yes. On the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)) I can change it for you, or I can show you a simple way to send the week’s classes."],
     ],
   },
   {
     slug: "shops",
     name: "Shops",
     title: "Shop Website Design | Opening Hours & Stock | WholeLottaSites",
-    description: "Shop website design for independent shops: what you sell, opening hours, how to find you, and card payments if you want them. Built for £200 + VAT (£240 inc VAT).",
+    description: "Shop website design for independent shops: what you sell, opening hours, how to find you, and card payments if you want them. Built for £950.",
     h1: "Shop website design.",
     lead: "A lot of independent shops don’t need a full online store. They need a page that says what you sell, when you’re open, and where the door is.",
     intro: [
       "This is for shop owners who want a website. It isn’t a shop, and it won’t list other people’s products.",
-      "Searchers looking for “shops near me”, or for your shop by name, want hours and a reason to visit. If you also sell online, we can connect payment links from your own Stripe account. A large catalogue with stock levels and shipping rules is more than the £200 + VAT (£240 inc VAT) site — that kind of build is quoted from around £1,200.",
-      "The £200 + VAT (£240 inc VAT) version is a proper brochure: your range in plain language, photos of your own shelves or products, opening hours, and how to visit, call or reserve something.",
+      "Searchers looking for “shops near me”, or for your shop by name, want hours and a reason to visit. If you also sell online, we can connect payment links from your own Stripe account. A large catalogue with stock levels and shipping rules is more than the £950 site. That kind of shop starts from £1,950.",
+      "The £950 version is a proper brochure: your range in plain language, photos of your own shelves or products, opening hours, and how to visit, call or reserve something.",
     ],
     features: [
       { title: "What you sell", text: "Categories in real text — not a single photo of the window — so someone can tell if you stock what they need." },
@@ -121,8 +121,8 @@ export const moreAudiences: TradePage[] = [
       "If you don’t sell online, say that. People would rather know than hunt for a basket that isn’t there.",
     ],
     faqs: [
-      ["Will I get a full online shop for £200 + VAT (£240 inc VAT)?", "No. £200 + VAT (£240 inc VAT) covers a small-business site: what you sell, hours, location and enquiries, plus payment links if you want a few products or deposits. A full catalogue shop is quoted separately, from around £1,200."],
-      ["Can people check if something is in stock?", "The form can ask the question, and you reply. Live stock levels need a system behind them, which isn’t part of the £200 + VAT (£240 inc VAT) site."],
+      ["Will I get a full online shop for £950?", "No. £950 covers a small-business site: what you sell, hours, location and enquiries, plus payment links if you want a few products or deposits. A full catalogue shop starts from £1,950."],
+      ["Can people check if something is in stock?", "The form can ask the question, and you reply. Live stock levels need a system behind them, which isn’t part of the £950 site."],
       ["I already sell on a marketplace. Do I still need this?", "A marketplace is useful, and you can keep it. Your own site is the address you put on the bag, the window and Google, with your hours and your story, not only a product grid."],
     ],
   },
@@ -130,7 +130,7 @@ export const moreAudiences: TradePage[] = [
     slug: "consultants",
     name: "Consultants",
     title: "Website for Independent Consultants | WholeLottaSites",
-    description: "A consultant website that says who you help, how you work and how to book a call. £200 + VAT (£240 inc VAT), with no invented case-study figures.",
+    description: "A consultant website that says who you help, how you work and how to book a call. £950, with no invented case-study figures.",
     h1: "A consultant website.",
     lead: "People don’t hire a consultant from a slogan. They want to know who you help, what the work involves, and how to start.",
     intro: [
@@ -154,14 +154,14 @@ export const moreAudiences: TradePage[] = [
     faqs: [
       ["Can you write case studies?", "I can lay out a case study you provide. I won’t invent a client, a result or a quote. If you can’t share numbers, we leave them out."],
       ["I don’t want my phone number public.", "That’s fine. A form and an email are enough. Say which you prefer when you get in touch."],
-      ["Is £200 + VAT (£240 inc VAT) enough for a consultancy site?", "Yes for a small, clear site. If you need a large resource library, a client login or several languages, I’ll quote that separately, from around £1,200."],
+      ["Is £950 enough for a consultancy site?", "Yes for a small, clear site. If you need a large resource library, a client login or several languages, I’ll quote that after we’ve talked. An online store, if you sell stock, starts from £1,950."],
     ],
   },
   {
     slug: "freelancers",
     name: "Freelancers",
     title: "Freelancer Website | Sites for Sole Traders | WholeLottaSites",
-    description: "A freelancer website: your services, examples of your own work and a way to get hired. Built from scratch for £200 + VAT (£240 inc VAT), with pay-monthly plans.",
+    description: "A freelancer website: your services, examples of your own work and a way to get hired. Built from scratch for £950, with pay-monthly plans.",
     h1: "A freelancer website.",
     lead: "A freelancer doesn’t need an agency website. You need a page you can send to someone who’s thinking of hiring you.",
     intro: [
@@ -184,20 +184,20 @@ export const moreAudiences: TradePage[] = [
     ],
     faqs: [
       ["I only have two projects I can show. Is that enough?", "Yes. Two real examples beat a grid of placeholders. We can add more later."],
-      ["Can I pay monthly?", `Yes. ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.monthlyCare} Or ${newWebsitePricing.upfront}. ${newWebsitePricing.oneOffCare} ${newWebsitePricing.notCredit} Founding client offer for the first 20 clients.`],
+      ["Can I pay monthly?", `Yes. ${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit} ${newWebsitePricing.careNote}`],
       ["Will you write the words?", "I’ll shape them into the page and fix anything that isn’t clear. I need the facts from you: what you do, who for, and which projects we can show. I won’t invent clients."],
     ],
   },
   {
     slug: "startups",
     name: "Startups",
-    title: "Startup Website | Explain the Product, from £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A startup website that explains the product, who it’s for and how to get in touch. Marketing sites from £200 + VAT (£240 inc VAT). Web apps are quoted separately.",
+    title: "Startup Website | Explain the Product, from £950 | WholeLottaSites",
+    description: "A startup website that explains the product, who it’s for and how to get in touch. Marketing sites from £950. Web apps are quoted separately.",
     h1: "A startup website.",
     lead: "Before anyone searches your product by name, the site has one job: say what it is, who it’s for, and what to do next.",
     intro: [
       "This page is for founders who need a website. I’m not an investor, and the page I build is yours — it won’t be a fake product demo with made-up users.",
-      "A £200 + VAT (£240 inc VAT) site is a marketing site: the explanation, a way to request access or ask a question, and the practical pages (about, contact, a simple privacy note if you collect enquiries). It is not a logged-in product, a marketplace or a billing platform. Those are larger builds. I quote them from around £1,200, and I’ll say so before any work starts if that’s what you actually need.",
+      "A £950 site is a marketing site: the explanation, a way to request access or ask a question, and the practical pages (about, contact, a simple privacy note if you collect enquiries). It is not a logged-in product, a marketplace or a billing platform. Those are larger builds. I quote them after we’ve talked, and I’ll say so before any work starts if that’s what you actually need. An online store starts from £1,950.",
       `You don’t need a finished brand to start. A straight description of the product is enough. ${homepageDepositText} Before the deposit, look at sample sites.`,
     ],
     features: [
@@ -205,7 +205,7 @@ export const moreAudiences: TradePage[] = [
       { title: "Who it’s for", text: "The customer you want, and the situation they’re in. Broad “everyone” pages are hard to act on." },
       { title: "A next step", text: "Join a waiting list, book a call, or email you. One main action, not five." },
       { title: "Honest status", text: "If you’re pre-launch, the page can say that. I won’t write “trusted by thousands” or any other line you can’t stand behind." },
-      { title: "Room to change", text: "Early wording moves. Small text changes after launch can sit on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12))." },
+      { title: "Room to change", text: "Early wording moves. Small text changes after launch can sit on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12))." },
     ],
     pages: ["Home", "Product", "Who it’s for", "About", "Contact or request access"],
     tips: [
@@ -214,22 +214,22 @@ export const moreAudiences: TradePage[] = [
       "Use a domain you own. A free subdomain is a poor link to put on a pitch.",
     ],
     faqs: [
-      ["Can you build our app for £200 + VAT (£240 inc VAT)?", "No. £200 + VAT (£240 inc VAT) is the marketing website. An application with accounts, payments or a database is a different project, quoted from around £1,200 after we’ve talked about what it has to do."],
+      ["Can you build our app for £950?", "No. £950 is the marketing website. An application with accounts, payments or a database is a different project, quoted after we’ve talked about what it has to do. An online store starts from £1,950."],
       ["We don’t have customers yet. Is a site premature?", "A single clear page is still useful: it gives you an address to send people, and it forces the explanation into plain language. It doesn’t need a blog or a press page."],
-      ["Can we pay monthly?", `Yes. ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.monthlyCare} Or ${newWebsitePricing.upfront}. ${newWebsitePricing.oneOffCare} ${newWebsitePricing.notCredit} Founding client offer for the first 20 clients.`],
+      ["Can we pay monthly?", `Yes. ${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit} ${newWebsitePricing.careNote}`],
     ],
   },
   {
     slug: "individuals",
     name: "Individuals",
     title: "Personal Website | A Page of Your Own | WholeLottaSites",
-    description: "A personal website: who you are, what you do and how to contact you. Built from scratch for £200 + VAT (£240 inc VAT), or £50 a month inc VAT for 12 months.",
+    description: "A personal website: who you are, what you do and how to contact you. Built from scratch for £950, or £95 a month for 12 months.",
     h1: "A personal website.",
     lead: "Not every site is for a limited company. A personal website is a page you control, usually so people who hear your name can see who you are.",
     intro: [
       "This is for an individual — a maker, a speaker, someone between jobs, a person with a side project, or anyone who wants their own page rather than only a social profile. It is not a dating site, and it isn’t a profile of someone else.",
       "People who have been given your name will search it. A personal site lets them find a sentence about you, examples of work you’re allowed to show, and a way to email you, without needing an account on a social network.",
-      "It can be very small. One page is sometimes enough. If you later trade under a business name, the same approach scales into a [freelancer website](/websites-for/freelancers/). The price for the small-business site is still £200 + VAT (£240 inc VAT).",
+      "It can be very small. One page is sometimes enough. If you later trade under a business name, the same approach scales into a [freelancer website](/websites-for/freelancers/). The price for the small-business site is still £950.",
     ],
     features: [
       { title: "Your name, clearly", text: "The title and the first line say who you are. That’s the search friends, employers and collaborators actually type." },
@@ -245,7 +245,7 @@ export const moreAudiences: TradePage[] = [
       "A social link is fine. It shouldn’t be the only way to reach you.",
     ],
     faqs: [
-      ["Do I need a company to have a website?", "No. The £200 + VAT (£240 inc VAT) site is for a person as well as for a business. The domain is registered in your name. We cover the first year of a standard low-cost domain."],
+      ["Do I need a company to have a website?", "No. The £950 site is for a person as well as for a business. The domain is registered in your name. We cover the first year of a standard low-cost domain."],
       ["Can it just be one page?", "Yes. If one page says who you are and how to get in touch, we don’t add empty sections to make it look bigger."],
       ["I might start a business later. Will I have to begin again?", "Not necessarily. We can add services and a business name later. Structural changes can be part of the care plan or quoted if they’re large. The domain, if it’s your name, can stay."],
     ],

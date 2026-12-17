@@ -1,4 +1,7 @@
-/** Founding-offer checkout. Pay monthly is the primary button. */
+/**
+ * Retired checkouts for the old website price. Do not link these.
+ * They charge the previous amount. Send a payment link from the start form instead.
+ */
 export const STRIPE_PAY_MONTHLY_URL = "https://buy.stripe.com/14AcN7gpYcr8c09aSe5Vu0c";
 export const STRIPE_ONE_OFF_URL = "https://buy.stripe.com/4gM00l2z862Kggp5xU5Vu0d";
 

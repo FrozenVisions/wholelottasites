@@ -14,8 +14,8 @@ export const Route = createFileRoute("/faq")({
   head: () => ({
     ...seo(
       "/faq",
-      "FAQ | Sites, Fixes, Google, Care & £50 + VAT",
-      "£200 + VAT (£240 inc VAT) websites, £50/month inc VAT for 12 months with Essential care included, the £50 + VAT East Midlands mini-fix, and why there are no ranking promises.",
+      "FAQ | Websites, Stores, Fixes and Care",
+      "A business website is £950, or £95 a month for 12 months. Online stores from £1,950. Fixes from £150. No ranking promises.",
     ),
     scripts: [
       jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "FAQ", path: "/faq" }])),
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/faq")({
 function Faq() {
   return (
     <>
-      <PageHero eyebrow="FAQ" title="Questions, answered." lead="The £200 + VAT (£240 inc VAT) website, the £50 + VAT mini-fix, how a fix is priced, who owns the domain and the Google listing, and what I won’t promise." crumbs={[{ name: "Home", href: "/" }, { name: "FAQ" }]} />
+      <PageHero eyebrow="FAQ" title="Questions, answered." lead="What £950 includes, what an online store costs, how a fix is priced, who owns the domain and the Google listing, and what I won’t promise." crumbs={[{ name: "Home", href: "/" }, { name: "FAQ" }]} />
       <section className="mx-auto max-w-3xl px-5 pb-20 md:pb-28">
         <FaqList />
         <p className="mt-8 text-muted-foreground">

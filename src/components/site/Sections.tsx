@@ -4,8 +4,7 @@ import { Smartphone, Link2Off, ShieldAlert, SearchX, Check, ArrowUpRight, Chevro
 import { Button } from "@/components/ui/button";
 import { FORM_ENDPOINT, CONTACT } from "@/config";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
-import { STRIPE_ONE_OFF_URL, STRIPE_PAY_MONTHLY_URL } from "@/config";
-import { problems, why, included, steps, stages, faqs, offers, bundles, proofSites, foundingBonuses, careTiers, careTierPrices, careOnAnyPlanText, whyBlogPosts, newWebsiteOffer, newWebsitePricing, websitePaymentOptions, type EnquiryHash, type Project } from "@/lib/site-data";
+import { problems, why, included, steps, stages, faqs, offers, bundles, proofSites, buildInclusions, careTiers, careTierPrices, careOnAnyPlanText, whyBlogPosts, newWebsitePricing, websitePaymentOptions, type EnquiryHash, type Project } from "@/lib/site-data";
 
 export function Section({ children, muted, className = "", id }: { children: ReactNode; muted?: boolean; className?: string; id?: string }) {
   return (
@@ -77,76 +76,59 @@ export function BuyButtons({ onNavy = false }: { onNavy?: boolean }) {
   return (
     <div className="flex flex-wrap gap-3">
       <Button asChild variant="copper" size="lg">
-        <a href={STRIPE_PAY_MONTHLY_URL}>Pay monthly, {websitePaymentOptions[1].headline}</a>
+        <Link to="/start">Start a website</Link>
       </Button>
       <Button asChild variant={onNavy ? "navyOutline" : "outline"} size="lg">
-        <a href={STRIPE_ONE_OFF_URL}>Or pay {newWebsitePricing.price}</a>
+        <Link to="/pricing">See the prices</Link>
       </Button>
     </div>
   );
 }
 
-export function FoundingBanner() {
+/** The two main build prices, in one place. */
+export function PriceIntro() {
   return (
-    <div id="founding-offer" className="scroll-mt-28 rounded-lg border-t-4 border-primary bg-card p-8 shadow-sm">
-      <p className="eyebrow">{newWebsitePricing.name}</p>
-      <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">First {newWebsiteOffer.foundingClients} clients.</h2>
-      <p className="mt-4 text-muted-foreground">{newWebsitePricing.founding}</p>
-      <p className="mt-4 text-lg font-semibold">{newWebsitePricing.upfront}. {newWebsitePricing.monthlyPlain}.</p>
-      <p className="mt-3 text-muted-foreground">{newWebsitePricing.foundations} {newWebsitePricing.domain} {newWebsitePricing.notCredit}</p>
-      <h3 className="mt-8 text-xl font-semibold">Founding client bonuses</h3>
-      <ul className="mt-4 grid gap-3 text-muted-foreground">
-        {foundingBonuses.map((bonus) => (
-          <li key={bonus.title} className="flex gap-2">
-            <Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden />
-            <span>
-              <span className="font-semibold text-foreground">{bonus.title}. </span>
-              {bonus.text}
-              {"href" in bonus && bonus.href ? (
-                <>
-                  {" "}
-                  <a href={bonus.href} className="font-semibold text-primary underline-offset-4 hover:underline">wholelottavinyl.com</a>
-                </>
-              ) : null}
-            </span>
+    <div id="business-website" className="scroll-mt-28 rounded-lg border-t-4 border-primary bg-card p-8 shadow-sm">
+      <p className="eyebrow">Mansfield</p>
+      <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">A website, or a shop you can actually sell from.</h2>
+      <p className="mt-4 max-w-3xl text-muted-foreground">
+        I build both by hand. A business website is {newWebsitePricing.upfront}. Or {newWebsitePricing.monthlyPlain}. {newWebsitePricing.notCredit} An online store starts {newWebsitePricing.storeFrom}.
+      </p>
+      <div className="mt-8 grid gap-6 md:grid-cols-2">
+        <div>
+          <p className="font-display text-3xl font-bold">{newWebsitePricing.price}</p>
+          <p className="mt-2 text-muted-foreground">Business website, paid once. {newWebsitePricing.monthlyPlain}.</p>
+        </div>
+        <div>
+          <p className="font-display text-3xl font-bold">{newWebsitePricing.storeFrom}</p>
+          <p className="mt-2 text-muted-foreground">Online store. Fast pages, checkout, inventory and SEO. Not a template.</p>
+        </div>
+      </div>
+      <ul className="mt-8 grid gap-3 text-muted-foreground">
+        {buildInclusions.map((item) => (
+          <li key={item.title}>
+            <span className="font-semibold text-foreground">{item.title}. </span>
+            {item.text}
           </li>
         ))}
       </ul>
       <div className="mt-8 flex flex-wrap items-center gap-4">
         <BuyButtons />
-        <Button asChild variant="outline" size="lg">
-          <Link to="/founding-offer">Full founding offer</Link>
-        </Button>
       </div>
     </div>
   );
 }
 
-/** Short local banner that points at the dedicated founding-offer page. */
-export function FoundingOfferPromo() {
-  return (
-    <div className="rounded-lg bg-navy p-8 text-navy-foreground shadow-sm md:p-10">
-      <p className="eyebrow text-copper">Mansfield, Nottingham and the East Midlands</p>
-      <h2 className="mt-3 font-display text-3xl font-bold md:text-4xl">Cheap website design, with local SEO built in.</h2>
-      <p className="mt-4 max-w-3xl text-navy-foreground/85">
-        {newWebsitePricing.founding} {newWebsitePricing.upfront}. Or {newWebsitePricing.monthlyPlain}. First year of hosting and a standard low-cost domain included. I don’t promise a Google position or a number of leads.
-      </p>
-      <div className="mt-6">
-        <Button asChild variant="copper" size="lg">
-          <Link to="/founding-offer">See the founding offer</Link>
-        </Button>
-      </div>
-    </div>
-  );
-}
+/** @deprecated Use PriceIntro. Kept so older imports still compile during the rewrite. */
+export const FoundingBanner = PriceIntro;
 
 export function WhatsIncluded() {
   return (
     <div id="included" className="scroll-mt-28">
       <Heading
-        eyebrow="The founding-price site"
+        eyebrow="Business website"
         title={`What ${newWebsitePricing.price} includes.`}
-        lead="A full small-business website, cheap and built to last. The list is the same wherever you read it."
+        lead="A full small-business website, built by hand. The list is the same wherever you read it. An online store is a separate job, from £1,950."
       />
       <ul className="mt-10 grid gap-6 md:grid-cols-2">
         {included.map(([title, text]) => (
@@ -160,13 +142,13 @@ export function WhatsIncluded() {
         <h3 className="text-xl font-semibold">Separate from the website price</h3>
         <ul className="mt-4 grid gap-3 text-muted-foreground">
           <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. The domain is registered in your name.</li>
-          <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.monthlyCare}</li>
-          <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.oneOffCare} Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add SEO blog posts.</li>
+          <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.careNote} Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add blog posts.</li>
         </ul>
         <p className="mt-4 text-muted-foreground">
-          Pay monthly is {newWebsitePricing.monthlyPlain}. {newWebsitePricing.monthlyCare} It is not the same total as paying {newWebsitePricing.upfront}. A plain-English note on{" "}
-          <Link to="/cheap-website-for-small-business" className="font-semibold text-primary underline-offset-4 hover:underline">what the cheap website includes</Link> and the{" "}
-          <Link to="/pay-monthly-website" className="font-semibold text-primary underline-offset-4 hover:underline">pay monthly page</Link> uses the same figures.
+          Pay monthly is {newWebsitePricing.monthlyPlain}. It is not the same total as paying {newWebsitePricing.upfront}. The same figures are on the{" "}
+          <Link to="/pay-monthly-website" className="font-semibold text-primary underline-offset-4 hover:underline">pay monthly page</Link>
+          {" "}and the{" "}
+          <Link to="/cheap-website-for-small-business" className="font-semibold text-primary underline-offset-4 hover:underline">business website page</Link>.
         </p>
       </div>
     </div>
@@ -355,28 +337,10 @@ export function OfferCards() {
               .
             </p>
           )}
-          {offer.id === "new-website" && (
-            <div className="mt-6">
-              <h4 className="text-sm font-semibold">Founding client bonuses</h4>
-              <ul className="mt-3 grid gap-2 text-sm text-muted-foreground">
-                {foundingBonuses.map((bonus) => (
-                  <li key={bonus.title}>
-                    <span className="font-semibold text-foreground">{bonus.title}. </span>
-                    {bonus.text}
-                    {"href" in bonus && bonus.href ? (
-                      <> <a href={bonus.href} className="font-semibold text-primary underline-offset-4 hover:underline">wholelottavinyl.com</a></>
-                    ) : null}
-                  </li>
-                ))}
-              </ul>
-            </div>
+          {(offer.id === "new-website" || offer.id === "online-store") && (
+            <p className="mt-4 text-sm text-muted-foreground">{newWebsitePricing.careNote}</p>
           )}
           <div className="mt-auto pt-8">
-            {offer.id === "new-website" && (
-              <div className="mb-4">
-                <BuyButtons />
-              </div>
-            )}
             {offer.id === "google-business-profile" && (
               <p className="mb-4">
                 <Link to="/google-business-profile" className="text-sm font-semibold text-primary underline-offset-4 hover:underline">
@@ -400,7 +364,7 @@ export function CareComparison() {
       <Heading
         eyebrow="Monthly care"
         title="What monthly care includes."
-        lead={`Care is optional, except where pay monthly includes it. ${careTierPrices}. ${careOnAnyPlanText} ${newWebsitePricing.monthlyCare} ${newWebsitePricing.oneOffCare} Blog posts on Growth and Pro help the site grow on Google over time. Nothing is guaranteed.`}
+        lead={`Care is optional. ${careTierPrices}. ${careOnAnyPlanText} ${newWebsitePricing.careNote} Blog posts on Growth and Pro help the site show up for more searches over time. Nothing is guaranteed.`}
       />
       <div className="mt-10 grid gap-6 md:grid-cols-3">
         {careTiers.map((tier) => (
@@ -408,7 +372,7 @@ export function CareComparison() {
             <h3 className="font-display text-2xl font-semibold">{tier.name}</h3>
             <p className="mt-3 font-display text-4xl font-bold leading-none">{tier.priceLabel}</p>
             <p className="mt-2 text-sm font-semibold text-primary">{tier.period}</p>
-            <p className="mt-1 text-sm text-muted-foreground">or {tier.annualPriceLabel} a year — pay 10 months, get 12</p>
+            <p className="mt-1 text-sm text-muted-foreground">or {tier.annualPriceLabel} a year if you pay for 10 months and get 12</p>
             <ul className="mt-5 grid gap-2 text-sm text-muted-foreground">
               {tier.points.map((point) => (
                 <li key={point} className="flex gap-2">
@@ -471,7 +435,7 @@ export function BundleStrip() {
 export function DomainNote() {
   return (
     <p className="mt-8 max-w-3xl text-muted-foreground">
-      {newWebsitePricing.domain} Want to take payments? You set up your own Stripe account and I’ll connect it. {newWebsitePricing.monthlyCare} {newWebsitePricing.oneOffCare} The longer notes are a <Link to="/cheap-website-for-small-business" className="font-semibold text-primary underline-offset-4 hover:underline">cheap website for a small business</Link> and a <Link to="/pay-monthly-website" className="font-semibold text-primary underline-offset-4 hover:underline">pay monthly website</Link>.
+      {newWebsitePricing.domain} Want to take payments on a brochure site? You set up your own Stripe account and I’ll connect the links. A full shop, with checkout and stock, starts {newWebsitePricing.storeFrom}. {newWebsitePricing.careNote} The same figures are on the <Link to="/pay-monthly-website" className="font-semibold text-primary underline-offset-4 hover:underline">pay monthly page</Link>.
     </p>
   );
 }
@@ -502,7 +466,7 @@ const enquiryCopy: Record<EnquiryMode, { hash: EnquiryHash; label: string; eyebr
     label: "New website",
     eyebrow: "New website",
     title: "Ask about a new website.",
-    lead: `Tell me what the business does. Before a deposit, the sample is a site I’ve already built. ${newWebsitePricing.deposit} ${newWebsitePricing.founding} ${newWebsitePricing.upfront}. ${newWebsitePricing.monthlyPlain}.`,
+    lead: `Tell me what the business does, and whether you need a website or a shop. Before a deposit, the sample is a site I’ve already built. ${newWebsitePricing.deposit} A business website is ${newWebsitePricing.upfront}. ${newWebsitePricing.monthlyPlain}. An online store starts ${newWebsitePricing.storeFrom}.`,
     subject: "New website enquiry – WholeLottaSites",
     button: "Ask about a new site",
     placeholder: "What does your business do, and what should the site help people do?",
@@ -512,7 +476,7 @@ const enquiryCopy: Record<EnquiryMode, { hash: EnquiryHash; label: string; eyebr
     label: "Website fix — free audit",
     eyebrow: "Free fix audit",
     title: "Get a free fix audit.",
-    lead: "Send the address. I’ll look at the live site and reply with screenshots and 3–5 issues before any price. A typical fix is £150–£400.",
+    lead: "Send the address. I’ll look at the live site and reply with screenshots and 3 to 5 issues before any price. A fix starts from £150. A full rebuild starts from £650.",
     subject: "Free website fix audit – WholeLottaSites",
     button: "Request a free fix audit",
     placeholder: "What’s wrong — broken, slow, bad on a phone, a form that doesn’t arrive, or just out of date?",
@@ -522,7 +486,7 @@ const enquiryCopy: Record<EnquiryMode, { hash: EnquiryHash; label: string; eyebr
     label: "Google Business Profile",
     eyebrow: "Google Business Profile",
     title: "Ask about your Google listing.",
-    lead: "Setup or a fix is £149. Monthly management is £99–£150 if you want it. You stay the Google owner. I don’t promise a ranking.",
+    lead: "Setup is £195. Ongoing management is £125 a month if you want it. You stay the Google owner. I don’t promise a ranking.",
     subject: "Google Business Profile enquiry – WholeLottaSites",
     button: "Ask about my listing",
     placeholder: "Business name, and whether you need the listing set up or tidied.",
@@ -532,7 +496,7 @@ const enquiryCopy: Record<EnquiryMode, { hash: EnquiryHash; label: string; eyebr
     label: "Monthly care",
     eyebrow: "Monthly care",
     title: "Ask about monthly care.",
-    lead: `Optional. ${careTierPrices}. ${careOnAnyPlanText} Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add SEO blog posts. Blog posts help the site grow on Google over time. Nothing is guaranteed. ${newWebsitePricing.monthlyCare} ${newWebsitePricing.oneOffCare}`,
+    lead: `Optional. ${careTierPrices}. ${careOnAnyPlanText} Essential keeps hosting and the domain paid and running, with updates, backups, small changes and fixes. Growth and Pro add blog posts. Nothing is guaranteed. ${newWebsitePricing.careNote}`,
     subject: "Monthly website care enquiry – WholeLottaSites",
     button: "Ask about care",
     placeholder: "Which site should I look after, and what tends to need changing?",
@@ -549,11 +513,11 @@ const enquiryCopy: Record<EnquiryMode, { hash: EnquiryHash; label: string; eyebr
   },
   mini: {
     hash: "mini-fix",
-    label: "£50 + VAT East Midlands mini-fix",
-    eyebrow: "East Midlands",
-    title: "Ask about the £50 + VAT mini-fix.",
-    lead: "For a live site in the East Midlands. £50 + VAT (£60 inc VAT) is a short audit and one concrete fix. Not a redesign, and not a ranking promise. Send the address.",
-    subject: "£50 + VAT website mini-fix enquiry – WholeLottaSites",
+    label: "Site fix or rescue, from £150",
+    eyebrow: "Existing site",
+    title: "Ask about a fix.",
+    lead: "Send the address. A fix starts from £150. A full rebuild starts from £650. Not a ranking promise.",
+    subject: "Website fix enquiry – WholeLottaSites",
     button: "Send the site address",
     placeholder: "What’s the one thing that’s broken, and where is the site?",
   },
@@ -694,20 +658,20 @@ export function PaymentPlans({ showPayMonthlyFirst = false }: { showPayMonthlyFi
       <Heading
         eyebrow={newWebsitePricing.name}
         title="Pay monthly, or pay once."
-        lead={`${newWebsitePricing.founding} ${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit}`}
+        lead={`${newWebsitePricing.monthlyPlain}. Or ${newWebsitePricing.upfront}. ${newWebsitePricing.notCredit} Care is separate.`}
       />
       <div className="mt-10 grid gap-6 md:grid-cols-2">
         {options.map((plan) => {
           const monthly = plan.name === "Pay monthly";
           return (
             <div key={plan.name} data-live-price-card="" data-live-name={plan.name} className={monthly ? "rounded-lg border-t-4 border-copper bg-card p-7 shadow-sm" : "rounded-lg border-t-4 border-primary bg-card p-7 shadow-sm"}>
-              <p className="eyebrow">{monthly ? "Most popular" : plan.name}</p>
+              <p className="eyebrow">{plan.name}</p>
               <p className="mt-3 font-display text-3xl font-bold" data-live-price="">{plan.headline}</p>
               <p className="mt-2 text-muted-foreground" data-live-detail="">{plan.detail}</p>
               <p className="mt-4 text-sm font-semibold text-primary" data-live-total="">Total: {plan.total}</p>
               <div className="mt-6">
                 <Button asChild variant={monthly ? "copper" : "outline"}>
-                  <a href={monthly ? STRIPE_PAY_MONTHLY_URL : STRIPE_ONE_OFF_URL}>{monthly ? "Pay monthly" : "Pay £200 + VAT"}</a>
+                  <Link to="/start">{monthly ? "Ask to pay monthly" : "Ask to pay once"}</Link>
                 </Button>
               </div>
             </div>
@@ -715,9 +679,8 @@ export function PaymentPlans({ showPayMonthlyFirst = false }: { showPayMonthlyFi
         })}
       </div>
       <ul className="mt-8 grid max-w-3xl gap-3 text-muted-foreground">
-        <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> Monthly payments are taken automatically by card, through Stripe — nothing to remember.</li>
-        <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.monthlyCare}</li>
-        <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.oneOffCare}</li>
+        <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> I’ll send a payment link after I’ve read what you need. Nothing is taken until then.</li>
+        <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.careNote}</li>
         <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden /> {newWebsitePricing.domain}</li>
       </ul>
     </div>

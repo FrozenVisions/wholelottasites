@@ -30,8 +30,8 @@ const questions = [
   ["How long does this run?", "This offer runs from 15 November to 15 December 2026. After that, the usual WholeLottaSites prices apply. Your website is not taken down when the month ends."],
   ["What if I pay £1?", "That’s allowed. The minimum is £1, after you’ve seen the finished site. You choose the amount. This is an experiment to see what people think the work is worth, so please pay an amount that feels honest to you, even if that’s £1."],
   ["Who owns the website?", "You do. If I help with the domain, it should be registered in your name. You can take a full handover and look after the site yourself, or leave it hosted with me."],
-  ["What about hosting and care?", "I host the site. Optional monthly care, from £25, keeps hosting and the domain paid, and covers updates, backups, small changes and fixes. Growth and Pro add blog posts. Care is not required. If you don’t want it, we can arrange a handover."],
-  ["When do I pay?", "After you’ve seen the finished site, not before. There is no deposit for this trial. VAT at 10% is added on top of the amount you choose (so £1 becomes £1.10). Care prices are plus VAT too."],
+  ["What about hosting and care?", "I host the site. Optional monthly care, from £45, keeps hosting and the domain paid, and covers updates, backups, small changes and fixes. Growth is £85 a month and Pro is £145 a month. Care is not required. If you don’t want it, we can arrange a handover."],
+  ["When do I pay?", "After you’ve seen the finished site, not before. There is no deposit for this trial. VAT at 10% is added on top of the amount you choose (so £1 becomes £1.10)."],
   ["What if I’m not happy with the site?", "Tell me before we wrap up, and I’ll fix what’s wrong with the work we agreed. I don’t ask you to pay for a site you haven’t seen."],
   ["Will this get me to the top of Google, or bring in more customers?", "I don’t promise a Google position or a number of leads. I build a clear, useful site and help with your Google Business Profile. That’s the work. The rest is up to search engines and your customers."],
   ["Can I use my own domain?", "Yes. You provide or pay for your own domain, and I can help you connect it. A free domain is not included."],
@@ -57,7 +57,7 @@ function PayWhatYouWantPage() {
       <PageHero
         eyebrow="15 November to 15 December 2026"
         title="Pay what you want for a website"
-        lead="You see the finished site first. Then you decide what to pay, from £1 up. Open 15 November to 15 December 2026."
+        lead="This month closed on 15 December 2026. Current prices are on the pricing page: a business website is £950, and an online store starts at £1,950. The notes below are the experiment as it ran."
         note="This is a social experiment."
         crumbs={[{ name: "Home", href: "/" }, { name: "Pay what you want" }]}
       />
@@ -108,9 +108,9 @@ function PayWhatYouWantPage() {
             <h2 className="text-3xl text-foreground md:text-4xl">Optional monthly care</h2>
             <div className="mt-6 space-y-4">
               <p>Care is optional and monthly. You can skip it and take a full handover of the site.</p>
-              <p><strong className="font-semibold text-foreground">Essential, £25 a month.</strong> Hosting and domain renewal kept paid and running. Security and software updates, plus regular backups. Small text, photo and price changes, up to 30 minutes a month. Fixes if something on the site breaks. A monthly check that the site, forms and contact links work. Email support, normally answered within one working day. No blog posts.</p>
-              <p><strong className="font-semibold text-foreground">Growth, £50 a month.</strong> Everything in Essential, plus 4 SEO blog posts a month, written around search phrases for the business, up to 1 hour of changes a month, and a monthly Google Business Profile post.</p>
-              <p><strong className="font-semibold text-foreground">Pro, £75 a month.</strong> Everything in Growth, but 8 SEO blog posts a month instead of 4.</p>
+              <p><strong className="font-semibold text-foreground">Essential, £45 a month.</strong> Hosting and domain renewal kept paid and running. Security and software updates, plus regular backups. Small text, photo and price changes, up to 30 minutes a month. Fixes if something on the site breaks. A monthly check that the site, forms and contact links work. Email support, normally answered within one working day. No blog posts. Or £450 a year if you pay for 10 months and get 12.</p>
+              <p><strong className="font-semibold text-foreground">Growth, £85 a month.</strong> Everything in Essential, plus 4 blog posts a month, written around search phrases for the business, up to 1 hour of changes a month, and a monthly Google Business Profile post. Or £850 a year if you pay for 10 months and get 12.</p>
+              <p><strong className="font-semibold text-foreground">Pro, £145 a month.</strong> Everything in Growth, but 8 blog posts a month instead of 4. Or £1,450 a year if you pay for 10 months and get 12.</p>
               <p>Blog posts help the site grow on Google over time. Nothing is guaranteed. Say when you want to stop, and I’ll confirm how we end it.</p>
             </div>
           </div>

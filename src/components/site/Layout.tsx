@@ -4,7 +4,6 @@ import { ChevronDown, Menu, MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CONTACT } from "@/config";
 import { posts } from "@/lib/blog";
-import { STRIPE_PAY_MONTHLY_URL } from "@/config";
 import { GBP_SETUP_PRICE } from "@/lib/google-business-profile";
 import { newWebsitePricing } from "@/lib/site-data";
 
@@ -25,11 +24,11 @@ export const navLinks = [
 export const serviceLinks = [
   { to: "/website-built-from-scratch" as const, label: "Built from scratch" },
   { to: "/website-redesign" as const, label: "Website redesign" },
-  { to: "/website-mini-fix" as const, label: "£50 + VAT East Midlands mini-fix" },
+  { to: "/website-mini-fix" as const, label: "Site fix, from £150" },
   { to: "/google-business-profile" as const, label: `Google Business Profile, ${GBP_SETUP_PRICE}` },
   { to: "/mobile-friendly-website" as const, label: "Mobile-friendly website" },
-  { to: "/founding-offer" as const, label: "Founding offer" },
-  { to: "/cheap-website-for-small-business" as const, label: `Cheap website, ${newWebsitePricing.price}` },
+  { to: "/founding-offer" as const, label: `Business website, ${newWebsitePricing.price}` },
+  { to: "/cheap-website-for-small-business" as const, label: "What a business website includes" },
   { to: "/pay-monthly-website" as const, label: "Pay monthly website" },
 ] as const;
 
@@ -201,7 +200,7 @@ export function Footer() {
           <p className="font-display text-2xl font-bold">WholeLottaSites</p>
           <p className="mt-2 text-sm text-navy-foreground/85">{CONTACT.name} – {CONTACT.role}</p>
           <p className="text-sm text-navy-foreground/85">{CONTACT.location}</p>
-          <p className="mt-4 max-w-xs text-sm text-navy-foreground/85">Websites, fixes, Google Business Profile and monthly care for UK small businesses. A new small site is {newWebsitePricing.upfront}, built from scratch.</p>
+          <p className="mt-4 max-w-xs text-sm text-navy-foreground/85">Hand-built websites and online stores for UK businesses. A business website is {newWebsitePricing.upfront}. A store starts {newWebsitePricing.storeFrom}.</p>
         </div>
         <nav aria-label="Footer">
           <p className="eyebrow text-copper">Pages</p>
@@ -226,11 +225,11 @@ export function Footer() {
             {posts.map((post) => (
               <li key={post.slug}><Link to="/blog/$slug" params={{ slug: post.slug }} className="text-navy-foreground/85 hover:text-copper">{post.title}</Link></li>
             ))}
-            <li><Link to="/founding-offer" className="text-navy-foreground/85 hover:text-copper">Founding offer</Link></li>
-            <li><Link to="/cheap-website-for-small-business" className="text-navy-foreground/85 hover:text-copper">Cheap website, {newWebsitePricing.price}</Link></li>
+            <li><Link to="/founding-offer" className="text-navy-foreground/85 hover:text-copper">Business website, {newWebsitePricing.price}</Link></li>
+            <li><Link to="/cheap-website-for-small-business" className="text-navy-foreground/85 hover:text-copper">What a business website includes</Link></li>
             <li><Link to="/pay-monthly-website" className="text-navy-foreground/85 hover:text-copper">Pay monthly website</Link></li>
             <li><Link to="/website-redesign" className="text-navy-foreground/85 hover:text-copper">Website redesign</Link></li>
-            <li><Link to="/website-mini-fix" className="text-navy-foreground/85 hover:text-copper">£50 + VAT East Midlands mini-fix</Link></li>
+            <li><Link to="/website-mini-fix" className="text-navy-foreground/85 hover:text-copper">Site fix, from £150</Link></li>
             <li><Link to="/google-business-profile" className="text-navy-foreground/85 hover:text-copper">Google Business Profile, {GBP_SETUP_PRICE}</Link></li>
             <li><Link to="/mobile-friendly-website" className="text-navy-foreground/85 hover:text-copper">Mobile-friendly website</Link></li>
             <li><Link to="/website-built-from-scratch" className="text-navy-foreground/85 hover:text-copper">Built from scratch</Link></li>
@@ -259,7 +258,7 @@ export function StickyMobileCta() {
     <div className="fixed inset-x-0 bottom-0 z-40 border-t border-navy-foreground/15 bg-navy/95 px-4 py-3 backdrop-blur lg:hidden" style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}>
       <div className="mx-auto flex max-w-xl items-center gap-3">
         <Button asChild variant="copper" className="flex-1">
-            <a href={STRIPE_PAY_MONTHLY_URL}>Pay monthly, £50</a>
+            <Link to="/start">Start a website</Link>
         </Button>
         <Button asChild variant="navyOutline" className="shrink-0">
           <a href={CONTACT.phoneHref} aria-label={`Call ${CONTACT.phoneDisplay}`}>Call</a>

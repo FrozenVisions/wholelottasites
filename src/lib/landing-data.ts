@@ -30,8 +30,8 @@ const tradePages: TradePage[] = [
   {
     slug: "plumbers",
     name: "Plumbers",
-    title: "Website for Plumbers | Custom Sites £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A website for plumbers and heating engineers: tap-to-call, emergency call-outs and the towns you cover. Built from scratch for £200 + VAT (£240 inc VAT).",
+    title: "Website for Plumbers | Custom Sites £950 | WholeLottaSites",
+    description: "A website for plumbers and heating engineers: tap-to-call, emergency call-outs and the towns you cover. Built from scratch for £950.",
     h1: "A website for plumbers.",
     lead: "When a pipe bursts, people search on their phone and ring the first plumber who looks trustworthy. Your site should make that call one tap away.",
     intro: [
@@ -60,8 +60,8 @@ const tradePages: TradePage[] = [
   {
     slug: "electricians",
     name: "Electricians",
-    title: "Electrician Website Design | £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "Electrician website design for UK sole traders and small firms: services, registration details and a quote form. Built from scratch for £200 + VAT (£240 inc VAT).",
+    title: "Electrician Website Design | £950 | WholeLottaSites",
+    description: "Electrician website design for UK sole traders and small firms: services, registration details and a quote form. Built from scratch for £950.",
     h1: "Electrician website design.",
     lead: "Electrical work is about trust and safety. Your website should prove you’re qualified and explain what you do in plain English.",
     intro: [
@@ -90,8 +90,8 @@ const tradePages: TradePage[] = [
   {
     slug: "builders",
     name: "Builders",
-    title: "Website for Builders | Project Galleries £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "Builder websites with project galleries and a quote form. £200 + VAT (£240 inc VAT), or £50 a month inc VAT for 12 months (£600; £41.67 + VAT/mo).",
+    title: "Website for Builders | Project Galleries £950 | WholeLottaSites",
+    description: "Builder websites with project galleries and a quote form. £950, or £95 a month for 12 months (£1,140 total).",
     h1: "A website for builders.",
     lead: "Extensions, loft conversions and renovations are big decisions. Customers want to see your finished work before they invite you round to quote.",
     intro: [
@@ -112,16 +112,16 @@ const tradePages: TradePage[] = [
       "A quote form with the right questions saves you wasted visits.",
     ],
     faqs: [
-      ["Can I add new projects myself?", "If you’d like, yes. Otherwise send me the photos and a few lines about the job, and I’ll add them for you on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12))."],
+      ["Can I add new projects myself?", "If you’d like, yes. Otherwise send me the photos and a few lines about the job, and I’ll add them for you on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12))."],
       ["Can the quote form take drawings or plans?", "Yes. Customers can attach drawings, plans or photos so you can see the scope before you visit."],
-      ["I’m a bigger firm with several teams. Is £200 + VAT (£240 inc VAT) enough?", "£200 + VAT (£240 inc VAT) covers a full small-business site. Firms that need lots of pages or extra features are quoted individually, from around £1,200."],
+      ["I’m a bigger firm with several teams. Is £950 enough?", "£950 covers a full small-business site. Firms that need lots of pages or extra features are quoted individually. A hand-built online store starts from £1,950."],
     ],
   },
   {
     slug: "decorators",
     name: "Decorators",
-    title: "Painter and Decorator Website | £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A painter and decorator website with a gallery of your own work, a photo quote form and the areas you cover. Built from scratch for £200 + VAT (£240 inc VAT).",
+    title: "Painter and Decorator Website | £950 | WholeLottaSites",
+    description: "A painter and decorator website with a gallery of your own work, a photo quote form and the areas you cover. Built from scratch for £950.",
     h1: "A painter and decorator website.",
     lead: "Decorating sells on the finish. A good gallery of your own work and an easy quote form do most of the selling for you.",
     intro: [
@@ -151,7 +151,7 @@ const tradePages: TradePage[] = [
     slug: "hairdressers",
     name: "Hairdressers & salons",
     title: "Hairdresser & Barber Website Design | WholeLottaSites",
-    description: "Hairdresser website design for salons and barbers: booking links, a price list, stylist profiles and opening hours. Custom sites built for £200 + VAT (£240 inc VAT).",
+    description: "Hairdresser website design for salons and barbers: booking links, a price list, stylist profiles and opening hours. Custom sites built for £950.",
     h1: "Hairdresser website design.",
     lead: "Clients want to see your work, check your prices and book a slot, often late at night on their phone. Your site should let them do all three in a minute.",
     intro: [
@@ -175,14 +175,14 @@ const tradePages: TradePage[] = [
     faqs: [
       ["Can it link to my booking system?", "Yes. I’ll link or embed the booking system you already use, so clients can book straight from the site. If you don’t use one, I can add a booking request form."],
       ["Can my Instagram photos be used?", "Yes, if they’re your own work. I’ll add the best ones to a gallery and link to your Instagram so clients can see the latest."],
-      ["How do I change my prices later?", "Send me the new prices and I’ll update them on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or I can show you how to do it yourself."],
+      ["How do I change my prices later?", "Send me the new prices and I’ll update them on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or I can show you how to do it yourself."],
     ],
   },
   {
     slug: "cafes",
     name: "Cafés",
     title: "Café Website Design | Menus, Hours & Maps | WholeLottaSites",
-    description: "Café website design with a real-text menu, opening hours, allergen notes and a map. Built from scratch for £200 + VAT (£240 inc VAT).",
+    description: "Café website design with a real-text menu, opening hours, allergen notes and a map. Built from scratch for £950.",
     h1: "Café website design.",
     lead: "People want three things from a café website: what’s on the menu, when you’re open and where you are. Get those right on a phone and they’ll come through the door.",
     intro: [
@@ -204,7 +204,7 @@ const tradePages: TradePage[] = [
       "If you host events or private hire, give them their own page.",
     ],
     faqs: [
-      ["How do I update the menu when it changes?", "Send me the changes and I’ll update them on the optional monthly care plan (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or I can set it up so you can edit the menu yourself."],
+      ["How do I update the menu when it changes?", "Send me the changes and I’ll update them on the optional monthly care plan (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or I can set it up so you can edit the menu yourself."],
       ["Can people book tables or pre-order online?", "Yes. I can link to the booking or ordering system you use, or add a simple booking request form."],
       ["Can you show allergen information?", "Yes. I can label dishes as vegan, vegetarian or gluten-free and add a clear note on how customers can ask about allergens."],
     ],
@@ -212,8 +212,8 @@ const tradePages: TradePage[] = [
   {
     slug: "cleaners",
     name: "Cleaners",
-    title: "Cleaning Business Website | £200 + VAT (£240 inc VAT) | WholeLottaSites",
-    description: "A cleaning business website with clear services, a quote form and the areas you cover. Domestic and commercial cleans, built from scratch for £200 + VAT (£240 inc VAT).",
+    title: "Cleaning Business Website | £950 | WholeLottaSites",
+    description: "A cleaning business website with clear services, a quote form and the areas you cover. Domestic and commercial cleans, built from scratch for £950.",
     h1: "A cleaning business website.",
     lead: "People are letting you into their home or workplace. Your site needs to feel trustworthy and make it simple to ask for a quote.",
     intro: [
@@ -243,7 +243,7 @@ const tradePages: TradePage[] = [
     slug: "gardeners",
     name: "Gardeners",
     title: "Gardener & Landscaping Website Design | WholeLottaSites",
-    description: "Gardener website design for maintenance rounds and landscaping: galleries, seasonal work and a quote form. Built from scratch for £200 + VAT (£240 inc VAT).",
+    description: "Gardener website design for maintenance rounds and landscaping: galleries, seasonal work and a quote form. Built from scratch for £950.",
     h1: "Gardener website design.",
     lead: "Gardening is visual and seasonal. Your site should show off your work and bring in the right jobs at the right time of year.",
     intro: [

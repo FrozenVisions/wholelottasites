@@ -12,9 +12,9 @@ if (!gbp || !care || !website) {
   throw new Error("Pricing offers missing for the Google Business Profile page");
 }
 
-const monthlyMatch = /£\d+–£\d+/.exec(gbp.priceNote);
-const monthlyPrice = monthlyMatch?.[0];
-if (gbp.price !== "£149" || !monthlyPrice) {
+const monthlyMatch = /£[\d,]+ a month/.exec(gbp.priceNote);
+const monthlyPrice = monthlyMatch?.[0]?.replace(" a month", "");
+if (gbp.price !== "£195" || monthlyPrice !== "£125") {
   throw new Error(`Google Business Profile price on /pricing/ is ${gbp.price} (${gbp.priceNote})`);
 }
 
@@ -73,16 +73,7 @@ function pounds(label: string) {
   return amount;
 }
 
-function poundRange(label: string) {
-  const match = /^£(\d+)–£(\d+)$/.exec(label);
-  const min = match?.[1];
-  const max = match?.[2];
-  if (!min || !max) throw new Error(`Expected a price range, got ${label}`);
-  return { min, max };
-}
-
 export function gbpServiceJsonLd() {
-  const monthly = poundRange(GBP_MONTHLY_PRICE);
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -108,11 +99,11 @@ export function gbpServiceJsonLd() {
       {
         "@type": "Offer",
         name: "Monthly Google Business Profile management",
+        price: pounds(GBP_MONTHLY_PRICE),
         priceCurrency: "GBP",
         priceSpecification: {
-          "@type": "PriceSpecification",
-          minPrice: monthly.min,
-          maxPrice: monthly.max,
+          "@type": "UnitPriceSpecification",
+          price: pounds(GBP_MONTHLY_PRICE),
           priceCurrency: "GBP",
           unitText: "MONTH",
         },

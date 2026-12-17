@@ -97,8 +97,8 @@ function GoogleBusinessProfilePage() {
                 <li className="flex gap-2">
                   <Check className="mt-1 size-4 shrink-0 text-primary" aria-hidden />
                   <span>
-                    <Link to="/website-mini-fix" className="font-semibold text-primary underline-offset-4 hover:underline">The £50 + VAT East Midlands mini-fix</Link>
-                    , if the only problem is a missing or broken website link on your profile
+                    <Link to="/website-mini-fix" className="font-semibold text-primary underline-offset-4 hover:underline">A site fix, from £150</Link>
+                    , if the website link on your profile is missing or broken
                   </span>
                 </li>
                 <li className="flex gap-2">

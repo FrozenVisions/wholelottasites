@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
 import { GeoBlurb } from "@/components/site/Geo";
 import { MiniFixOffer } from "@/components/site/MiniFix";
-import { PageHero, Section, Heading, WhyGrid, WhatsIncluded, ProblemsGrid, OfferCards, FoundingBanner } from "@/components/site/Sections";
+import { PageHero, Section, Heading, WhyGrid, WhatsIncluded, ProblemsGrid, OfferCards, PriceIntro } from "@/components/site/Sections";
 import { Button } from "@/components/ui/button";
 import { SiteLinks } from "@/components/site/SiteLinks";
 import { newWebsitePricing, seo } from "@/lib/site-data";
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/services")({
     ...seo(
       "/services",
       "Websites, Fixes, Google & Care | WholeLottaSites",
-      "Founding offer: £50/mo inc VAT for a year (£600) or £200 + VAT (£240 inc VAT). East Midlands mini-fix £50 + VAT, fixes £150–£400, Google £149, care from £25.",
+      "Hand-built websites from £950 and online stores from £1,950. Fixes from £150, Google Business Profile £195, care from £45 a month. Built in Mansfield.",
     ),
     scripts: [jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Services", path: "/services" }]))],
   }),
@@ -23,10 +23,12 @@ export const Route = createFileRoute("/services")({
 function Services() {
   return (
     <>
-      <PageHero eyebrow="Services" title="Websites, fixes, Google and care." lead={`${newWebsitePricing.founding} ${newWebsitePricing.monthlyPlain}. ${newWebsitePricing.monthlyCare} Or ${newWebsitePricing.upfront}. ${newWebsitePricing.oneOffCare} Same site either way, built from scratch. ${newWebsitePricing.deposit} The other work is a fix, your Google Business Profile, or a £50 + VAT East Midlands mini-fix when a live site only needs one change.`} crumbs={[{ name: "Home", href: "/" }, { name: "Services" }]} />
+      <PageHero eyebrow="Services" title="Websites, shops, fixes and care." lead={`A business website is ${newWebsitePricing.upfront}. ${newWebsitePricing.monthlyPlain}. An online store starts ${newWebsitePricing.storeFrom}. ${newWebsitePricing.deposit} A live site can be repaired from £150, or rebuilt from £650. Google Business Profile and care are separate.`} crumbs={[{ name: "Home", href: "/" }, { name: "Services" }]} />
       <Section className="!pt-4">
-        <FoundingBanner />
-        <Heading eyebrow="Four offers" title="The job that matches where you are." lead={`${newWebsitePricing.domain} You stay the owner of your Google listing. Care after the included months is optional. I don’t promise a ranking.`} />
+        <PriceIntro />
+        <div className="mt-16">
+        <Heading eyebrow="The work" title="Pick the job, not a package name." lead={`${newWebsitePricing.domain} You stay the owner of your Google listing. Care is optional. I don’t promise a ranking.`} />
+        </div>
         <OfferCards />
         <p className="mt-8 max-w-3xl text-muted-foreground">
           Prefer them together? Fix + care, Site + Google Business Profile, Fix + Google Business Profile, or Full (a site or a fix, Google management, and care) are on the{" "}
@@ -50,7 +52,7 @@ function Services() {
         </p>
       </Section>
       <Section muted>
-        <Heading eyebrow="Quick check" title="Is your website costing you customers?" lead="If the answer is yes, start with a free fix audit. I’ll send screenshots and 3–5 issues before a price. One concrete East Midlands fix can be the £50 + VAT mini-fix." />
+        <Heading eyebrow="Existing site" title="If the current site is getting in the way." lead="Send the address. I’ll reply with screenshots and 3 to 5 issues before a price. A fix starts from £150. A full rebuild starts from £650." />
         <ProblemsGrid />
         <div className="mt-8">
           <Button asChild size="lg"><Link to="/contact" hash="fix-audit">Get a free fix audit</Link></Button>

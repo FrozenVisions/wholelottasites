@@ -5,6 +5,7 @@ description: Whether a plumber, electrician or builder in Derby or Leicester sti
 date: 2026-11-01
 keyword: trades Derby Leicester website
 slug: do-trades-in-derby-and-leicester-need-a-website
+answer: "Whether a plumber, electrician or builder in Derby or Leicester still needs a website in 2026, what that site has to do, and what it does not guarantee. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 Yes, if a stranger has to decide whether to ring you. A Facebook page, a Checkatrade profile or a Google listing can still be useful. None of them is an address you control. In 2026 a customer in Derby or Leicester still opens a phone, types the job and the town, and taps the result that looks like a real business. A website is the page you can make say the right things. It is not magic, and it is not optional in the way a printed advert in a shop window used to be optional.
@@ -29,14 +30,25 @@ There is a longer trade-by-trade note on [websites for small businesses](/websit
 
 ## If you already have a site
 
-Plenty of trade sites from a few years ago still exist and still fail the phone test. The number is inside a picture. The towns are missing. The browser says the connection is not secure. The contact form does not arrive. One concrete fault on a live East Midlands site can be the [£50 + VAT mini-fix](/website-mini-fix/). Derby is in Derbyshire and Leicester is in Leicestershire, so both are inside that area. It is one fix, not a new website.
+Plenty of trade sites from a few years ago still exist and still fail the phone test. The number is inside a picture. The towns are missing. The browser says the connection is not secure. The contact form does not arrive. One concrete fault on a live East Midlands site can be the [fix from £150](/website-mini-fix/). Derby is in Derbyshire and Leicester is in Leicestershire, so both are inside that area. It is one fix, not a new website.
 
-If several things are wrong, a rescue after a free audit is usually £150–£400. If the old builder will not stay usable, the honest answer is a new site rather than another patch. I will say which it is before you pay.
+If several things are wrong, a rescue after a free audit is from £150. If the old builder will not stay usable, the honest answer is a new site rather than another patch. I will say which it is before you pay.
 
 ## What a new trade site costs here
 
-The founding client offer is a full small-business website for £200 + VAT, £240 including VAT, or £50 a month including VAT for 12 months, £600 in total. Local keywords for the trade and the towns are part of the build. So are a mobile-first layout, the first year of hosting, and the first year of a standard low-cost domain in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
+The business website price is a full small-business website for £950, £950, or £95 a month for 12 months, £1,140 in total. Local keywords for the trade and the towns are part of the build. So are a mobile-first layout, the first year of hosting, and the first year of a standard low-cost domain in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
-The price is for the first 20 clients because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t promise rankings or a number of calls. A clear site removes reasons for people to give up. It does not manufacture enquiries.
+The price is because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t promise rankings or a number of calls. A clear site removes reasons for people to give up. It does not manufacture enquiries.
 
-The details, the steps and the questions are on the [founding client offer](/founding-offer/). If you are in Derby, Leicester, or on the roads between them and Mansfield, say which towns you cover when you get in touch. Email chris@wholelottasites.co.uk or call 07517 214483. Look at the [portfolio](/portfolio/) first. A design for your business starts after the deposit, not before.
+The details, the steps and the questions are on the [business website price](/founding-offer/). If you are in Derby, Leicester, or on the roads between them and Mansfield, say which towns you cover when you get in touch. Email chris@wholelottasites.co.uk or call 07517 214483. Look at the [portfolio](/portfolio/) first. A design for your business starts after the deposit, not before.
+
+## Quick answers
+
+**Do trades in Derby and Leicester still need a website in 2026?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

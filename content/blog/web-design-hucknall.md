@@ -1,10 +1,11 @@
 ---
-title: Web design Hucknall: what a small local business site needs (and what it costs)
+title: "Web design Hucknall: what a small local business site needs (and what it costs)"
 seoTitle: Web design Hucknall | WholeLottaSites
-description: Web design Hucknall for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs.
+description: "Web design Hucknall for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs."
 date: 2026-12-13
 keyword: web design Hucknall
 slug: web-design-hucknall
+answer: "Web design Hucknall for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 The phrase people type is web design Hucknall. A small firm there needs a short site: what you do, where you will go, and a way to call or message from a phone. I’m Chris Faulkes, a web designer based in Mansfield, Nottinghamshire. I don’t have an office in Hucknall. I can meet in Mansfield or elsewhere in Nottinghamshire, or we can talk by phone or video. I don’t promise a Google position, and I don’t promise leads.
@@ -34,13 +35,13 @@ Put the phone number in real text, large enough to tap, on every page. A number 
 
 The form needs a name, a phone number or email, the town or postcode, and the job. It has to work with a thumb. Ask for the place: Hucknall, Bulwell, Linby and Papplewick are easy to mix up. Test it on your phone. If it lands in spam, or nowhere, fix that first.
 
-A live site can start with the free [website checker](/website-checker/). One agreed fault can be the [£50 + VAT mini-fix](/website-mini-fix/) (£60 inc VAT): a short audit and one fix, for local trades and larger firms in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire. Hucknall is in Nottinghamshire. It is not a new website.
+A live site can start with the free [website checker](/website-checker/). One agreed fault can be the [fix from £150](/website-mini-fix/) (from £150): a short audit and one fix, for local trades and larger firms in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire. Hucknall is in Nottinghamshire. It is not a new website.
 
 ## Your Google Business Profile, beside the site
 
 Use the same name, phone and area on your [Google Business Profile](/google-business-profile/) as on the site. Match the address and the hours, including market-only days if that is all you trade. Bulwell is in Nottingham. Linby and Papplewick are in Gedling. Leave off anywhere you will not go.
 
-Link the listing to the site on https, not to a Facebook page. You stay the owner. If I help, I am added as a manager, and I won’t ask for the Google password. A match is not a place on Google. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is free with a founding-client website, and £149 on its own.
+Link the listing to the site on https, not to a Facebook page. You stay the owner. If I help, I am added as a manager, and I won’t ask for the Google password. A match is not a place on Google. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is free with a business website, and £195 on its own.
 
 ## Real photos, and reviews you already have
 
@@ -52,7 +53,7 @@ On your phone, the work, the places and the number should be readable without pi
 
 ## A domain in your name
 
-Register the address to you, or to your company. A founding-client website includes the first year of hosting and the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
+Register the address to you, or to your company. A business website includes the first year of hosting and the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
 ## What to send before the build
 
@@ -64,12 +65,23 @@ The longer checklist is [what to send a web designer](/blog/what-to-send-a-web-d
 
 If this post and the live pages disagree, use [pricing](/pricing/). These figures were checked on 13 December 2026.
 
-The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. The £600 includes 12 months of Essential care, normally £25 a month. On the one-off price, care stays optional: 3 months free, then from £25 a month, or a full handover. Those first 20 get this price in return for an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review.
+The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly payments. On the one-off price, care stays optional, from £45 a month, or a full handover. I don’t write the review.
 
-After that, care is Essential £25, Growth £50 or Pro £75 a month. Essential keeps hosting and the domain paid, with updates, backups, small changes and fixes, and no blog posts. Growth adds 4 SEO blog posts a month, up to 1 hour of changes, and a monthly Google Business Profile post. Pro is the same, with 8 blog posts a month. Blog posts help the site grow on Google over time. Nothing is guaranteed.
+After that, care is Essential £45, Growth £85 or Pro £145 a month. Essential keeps hosting and the domain paid, with updates, backups, small changes and fixes, and no blog posts. Growth adds 4 SEO blog posts a month, up to 1 hour of changes, and a monthly Google Business Profile post. Pro is the same, with 8 blog posts a month. Blog posts help the site grow on Google over time. Nothing is guaranteed.
 
-I don’t promise a Google position or a number of leads. The Mansfield figures are in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). Google Business Profile setup is free with a founding-client website (normally £149).
+I don’t promise a Google position or a number of leads. The Mansfield figures are in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). Google Business Profile setup is not included in the website price (normally £195).
 
 ## Start here
 
 Send a note through [start your site](/start/), or use the [contact page](/contact/). Email chris@wholelottasites.co.uk or call 07517 214483.
+
+## Quick answers
+
+**Web design Hucknall: what a small local business site needs (and what it costs)?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

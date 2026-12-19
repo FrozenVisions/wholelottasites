@@ -5,6 +5,7 @@ description: Do blogs help SEO for small businesses? Clear posts can help you sh
 date: 2026-11-14
 keyword: do blogs help SEO for small businesses
 slug: do-blogs-help-seo-small-business
+answer: "Do blogs help SEO for small businesses? Clear posts can help you show up for more questions. They build slowly. Nothing is guaranteed. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 Do blogs help SEO for small businesses? They can. A clear post is another page about a question a customer types into Google: a local service phrase, a “how much”, or a “do I need”. It builds slowly, over months. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. Nothing here is guaranteed. There is no promise of a Google position, of rankings, or of leads.
@@ -41,15 +42,15 @@ More sites are on the [portfolio](/portfolio/). How a new website goes from a fi
 
 Monthly website care is optional. The tiers are on [pricing](/pricing/).
 
-- **Essential, £25 a month.** Hosting and the domain kept paid and running, with updates, backups, small changes and fixes. No blog posts.
-- **Growth, £50 a month.** Everything in Essential, plus 4 SEO blog posts a month written around local search phrases for the business, and a monthly Google Business Profile post.
-- **Pro, £75 a month.** Everything in Growth, but 8 SEO blog posts a month instead of 4.
+- **Essential, £45 a month.** Hosting and the domain kept paid and running, with updates, backups, small changes and fixes. No blog posts.
+- **Growth, £85 a month.** Everything in Essential, plus 4 SEO blog posts a month written around local search phrases for the business, and a monthly Google Business Profile post.
+- **Pro, £145 a month.** Everything in Growth, but 8 SEO blog posts a month instead of 4.
 
 If you are not on a care plan, blog posts can be quoted separately. The longer note is [what monthly website care actually includes](/blog/monthly-website-care/).
 
-A new small-business website is separate from care. The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total). In return, an honest Google review and permission to show the site in the portfolio once it’s live. The £50 a month pays for the website and includes Essential care for those 12 months. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Paying once, care stays optional: 3 months free, then from £25 a month, or a full handover. That offer is on the [founding client offer](/founding-offer/) page.
+A new small-business website is separate from care. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The £95 a month pays for the website. Care is optional. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Paying once, care stays optional, from £45 a month, or a full handover. That offer is on the [business website price](/founding-offer/) page.
 
-If the site is already live and one thing on it is wrong, the East Midlands [website mini-fix](/website-mini-fix/) is £50 + VAT (£60 inc VAT): a short audit and one concrete fix on a live site. It does not include a set of blog posts.
+If the site is already live and one thing on it is wrong, the East Midlands [website mini-fix](/website-mini-fix/) is from £150: a short audit and one concrete fix on a live site. It does not include a set of blog posts.
 
 ## Before you start a blog
 
@@ -68,10 +69,10 @@ They can, when the post answers a real question a customer types. It builds over
 No. A thin post that never answers the question does not help. Repeating the same phrase in every line does not help either.
 
 **Are blog posts included in website care?**
-Care is optional. Essential is £25 a month and has no blog posts. Growth is £50 a month: 4 SEO blog posts a month written around local search phrases for the business, plus a monthly Google Business Profile post. Pro is £75 a month: 8 SEO blog posts a month instead of 4. Posts can also be quoted separately.
+Care is optional. Essential is £45 a month and has no blog posts. Growth is £85 a month: 4 SEO blog posts a month written around local search phrases for the business, plus a monthly Google Business Profile post. Pro is £145 a month: 8 SEO blog posts a month instead of 4. Posts can also be quoted separately.
 
-**Is the £50 a month website plan the same as care?**
-No. On the founding client offer, £50 a month inc VAT for 12 months (£600 total) pays for the website. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The same site is £200 + VAT one-off (£240 inc VAT).
+**Is the £95 a month website plan the same as care?**
+No. On the business website price, £95 a month for 12 months (£1,140 total) pays for the website. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. The same site is £950 one-off.
 
 ## If you want the posts written
 

@@ -1,10 +1,11 @@
 ---
 title: A missed-call text-back for trades
 seoTitle: Missed-Call Text-Back for Trades | WholeLottaSites
-description: A missed-call text-back for a plumber, electrician or builder: what the text should say, and what the website still has to show.
+description: "A missed-call text-back for a plumber, electrician or builder: what the text should say, and what the website still has to show."
 date: 2026-11-09
 keyword: missed call text back for trades
 slug: missed-call-text-back-for-trades
+answer: "A missed-call text-back for a plumber, electrician or builder: what the text should say, and what the website still has to show. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A missed-call text-back is a short message you send when you could not pick up. The person who rang a plumber, an electrician or a builder is often standing next to the leak, the tripped board or the damaged roof. They do not know if the call reached you. I’m Chris Faulkes, a web designer in Mansfield. This note is about the wording, and about the website that should match it. I do not sell a texting product, and I cannot promise the call becomes a job.
@@ -47,13 +48,13 @@ Use the same number, name and hours on the site and on your [Google Business Pro
 
 A text cannot fix a site that hides the number or will not load on a phone.
 
-**One concrete fault, on a live East Midlands site.** The number cannot be tapped, the form does not arrive, or the page has to be pinched to read. That can be the [£50 + VAT website mini-fix](/website-mini-fix/): a short audit and one fix we agree before I start (£60 inc VAT). It covers Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire, including Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. It is not a new website, and it is not a place on Google.
+**One concrete fault, on a live East Midlands site.** The number cannot be tapped, the form does not arrive, or the page has to be pinched to read. That can be the [website fix from £150](/website-mini-fix/): a short audit and one fix we agree before I start (from £150). It covers Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire, including Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. It is not a new website, and it is not a place on Google.
 
-**A wider rescue.** If several things are wrong, a typical fix is around £150–£400, after a free audit. I send screenshots and the issues before a price.
+**A wider rescue.** If several things are wrong, a typical fix is from £150, after a free audit. I send screenshots and the issues before a price.
 
-**A new small site.** The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The figures are on [pricing](/pricing/). I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly payments buy the website. They are not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. I don’t promise a Google position or a number of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), after 3 months free if you pay once. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Other bonuses are on the [founding client offer](/founding-offer/).
+**A new small site.** A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The figures are on [pricing](/pricing/). The monthly payments buy the website. They are not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. I don’t promise a Google position or a number of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), if you want it. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. The figures are on the [pricing](/pricing/) page.
 
-Google Business Profile setup or a fix is £149 on its own, and setup is included with a founding website. Optional management is £99–£150 a month. You stay the Google owner. I never say “#1 on Maps”.
+Google Business Profile setup or a fix is £195 on its own, and setup is not included in the website price. Optional management is £125 a month. You stay the Google owner. I never say “#1 on Maps”.
 
 Before a deposit, you can open [wholelottavinyl.com](https://www.wholelottavinyl.com), [safeplate.org.uk](https://safeplate.org.uk) and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). I am not attaching a result, a ranking or a number of visits to any of them.
 
@@ -66,3 +67,14 @@ Before a deposit, you can open [wholelottavinyl.com](https://www.wholelottavinyl
 5. You have not promised a time, a price or a ranking you cannot stand behind.
 
 Email chris@wholelottasites.co.uk or call 07517 214483 if the site is the part you want looked at. A design for a new site starts after the deposit. The [portfolio](/portfolio/) is what you can look at before that.
+
+## Quick answers
+
+**A missed-call text-back for trades?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

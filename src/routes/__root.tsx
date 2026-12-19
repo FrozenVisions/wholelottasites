@@ -27,7 +27,7 @@ const websiteJsonLd = {
 
 const businessJsonLd = {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": ["ProfessionalService", "LocalBusiness", "Organization"],
   "@id": "https://wholelottasites.co.uk/#business",
   name: "WholeLottaSites",
   description: `Hand-built websites and online stores for UK businesses, made in Mansfield. A business website is ${newWebsitePricing.upfront}. Or ${newWebsitePricing.monthlyPlain}. An online store starts ${newWebsitePricing.storeFrom}. A site fix starts from £${newWebsiteOffer.fixFromPounds}.`,
@@ -48,6 +48,7 @@ const businessJsonLd = {
     homeLocation: { "@type": "Place", name: "Mansfield, Nottinghamshire" },
   },
   address: { "@type": "PostalAddress", addressLocality: "Mansfield", addressRegion: "Nottinghamshire", addressCountry: "GB" },
+  geo: { "@type": "GeoCoordinates", latitude: 53.1472, longitude: -1.1987 },
   areaServed: [
     { "@type": "Country", name: "United Kingdom" },
     { "@type": "AdministrativeArea", name: "Nottinghamshire" },
@@ -209,6 +210,8 @@ export const Route = createRootRoute({
       { rel: "apple-touch-icon", href: `${import.meta.env.BASE_URL}apple-touch-icon.png` },
       { rel: "preload", href: fraunces700, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
       { rel: "preload", href: inter400, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+      { rel: "alternate", type: "application/rss+xml", title: "WholeLottaSites blog", href: `${import.meta.env.BASE_URL}rss.xml` },
+      { rel: "describedby", href: `${import.meta.env.BASE_URL}llms.txt` },
     ],
     scripts: [
       { children: "document.documentElement.classList.add('js')" },
@@ -241,7 +244,7 @@ function RootComponent() {
     <>
       <a className="skip-link" href="#content">Skip to content</a>
       <Header />
-      <main id="content" tabIndex={-1}>
+      <main id="content" tabIndex={-1} className="pb-24 lg:pb-0">
         <Outlet />
       </main>
       <CtaBand />

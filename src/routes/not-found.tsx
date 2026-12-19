@@ -12,6 +12,7 @@ const share = seo(
 export const Route = createFileRoute("/not-found")({
   head: () => ({
     meta: [...share.meta, { name: "robots", content: "noindex" }],
+    links: share.links,
   }),
   component: NotFoundComponent,
 });

@@ -5,8 +5,20 @@ import { MiniFixOffer } from "@/components/site/MiniFix";
 import { PageHero, Section, Heading, WhyGrid, WhatsIncluded, ProblemsGrid, OfferCards, PriceIntro } from "@/components/site/Sections";
 import { Button } from "@/components/ui/button";
 import { SiteLinks } from "@/components/site/SiteLinks";
-import { newWebsitePricing, seo } from "@/lib/site-data";
-import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
+import { faqs, newWebsitePricing, seo } from "@/lib/site-data";
+import { breadcrumbJsonLd, faqJsonLd, jsonLd } from "@/lib/schema";
+import { LandingFaqs } from "@/components/site/Landing";
+
+const serviceFaqs = faqs.filter(([question]) =>
+  [
+    "How much is a business website?",
+    "How much is an online store?",
+    "How do you price a website fix?",
+    "Who owns the Google Business Profile?",
+    "What does monthly care include?",
+    "Do you promise a Google ranking?",
+  ].includes(question),
+);
 
 export const Route = createFileRoute("/services")({
   head: () => ({
@@ -15,7 +27,10 @@ export const Route = createFileRoute("/services")({
       "Websites, Fixes, Google & Care | WholeLottaSites",
       "Hand-built websites from £950 and online stores from £1,950. Fixes from £150, Google Business Profile £195, care from £45 a month. Built in Mansfield.",
     ),
-    scripts: [jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Services", path: "/services" }]))],
+    scripts: [
+      jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Services", path: "/services" }])),
+      jsonLd(faqJsonLd(serviceFaqs)),
+    ],
   }),
   component: Services,
 });
@@ -61,6 +76,10 @@ function Services() {
           <Heading eyebrow="Related" title="Fixes, rebuilds and first sites." />
           <SiteLinks current="/services" />
         </div>
+      </Section>
+      <Section>
+        <Heading eyebrow="FAQ" title="Service questions." lead="Prices match the pricing page. I don’t promise a ranking." />
+        <LandingFaqs faqs={serviceFaqs} />
       </Section>
     </>
   );

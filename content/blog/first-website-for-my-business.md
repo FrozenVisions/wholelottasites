@@ -1,10 +1,11 @@
 ---
 title: Your first website for a new business
 seoTitle: First Website for My Business | WholeLottaSites
-description: A first website for my business: the pages a new UK firm should publish, what can wait, and the £200 + VAT (£240 inc VAT) price with the payment plans.
+description: "A first website for my business: the pages a new UK firm should publish, what can wait, and the £950 price with the payment plans."
 date: 2026-10-27
 keyword: first website for my business
 slug: first-website-for-my-business
+answer: "A first website for my business: the pages a new UK firm should publish, what can wait, and the £950 price with the payment plans. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A first website for my business is what people type when the work has started and there is still nowhere to send a customer. The name might only be on a Facebook page, a van, or a stack of cards. I’m Chris Faulkes, a web designer in Mansfield. This is for the owner of a new UK small business or trade. I don’t do the plumbing, the decorating or the consulting.
@@ -53,12 +54,23 @@ Leave these until you need them: a blog you will not write, booking before you h
 
 ## What it costs
 
-A new small-business website is £200 + VAT (£240 inc VAT). That is the same figure as on the [pricing](/pricing/) page. It is the price of the website, not a deposit against a larger bill, and not a monthly fee that quietly becomes the real cost.
+A new small-business website is £950. That is the same figure as on the [pricing](/pricing/) page. It is the price of the website, not a deposit against a larger bill, and not a monthly fee that quietly becomes the real cost.
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, which is £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month, or a full handover. Refer a new customer who buys and you get £50 off the website, or off care once the site is paid off. The other founding bonuses, including the WholeLottaVinyl partner bonus, are on the [founding client offer](/founding-offer/).
+A new small-business website is on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave it. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month, or a full handover. The figures are on the [pricing](/pricing/) page.
 
 ## How to start
 
 [How it works](/how-it-works/) is sample sites, then a deposit, then the build. Before a deposit, you look at sites I’ve already built, on the [portfolio](/portfolio/). A design for your business starts after the deposit.
 
 Use the [contact form](/contact/#mockup-form). Say it is a first website, and send the business name, the town, what you do, and whether people call you out or come to you. If what you describe is bigger than a small site, I’ll say so before you pay.
+
+## Quick answers
+
+**Your first website for a new business?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

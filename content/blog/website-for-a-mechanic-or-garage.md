@@ -5,6 +5,7 @@ description: A website for a mechanic or garage needs the jobs you take, MOT and
 date: 2026-12-06
 keyword: website for a mechanic or garage
 slug: website-for-a-mechanic-or-garage
+answer: "A website for a mechanic or garage needs the jobs you take, MOT and servicing in plain words, hours, a tap-to-call number and a way to enquire. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A website for a mechanic or garage has one job before the car is booked in. Someone in Mansfield, Nottingham, Derby, Leicester, Lincoln or Chesterfield is on a phone, often beside a car that will not start, trying to see whether you do the job, whether you are open, and how to call. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. I’m not a mechanic. The page should not pretend to be your garage.
@@ -38,7 +39,7 @@ Publish an MOT price, a service price, or a “from” figure only when it is wh
 
 If a call-out has a fee, put the fee you charge next to the hours. If you do not charge one, leave it off.
 
-A price list changes. Small text and price changes can sit on optional monthly care. Essential is £25 a month and includes small price changes, up to 30 minutes a month. The detail is in [what monthly website care actually includes](/blog/monthly-website-care/) and on [pricing](/pricing/).
+A price list changes. Small text and price changes can sit on optional monthly care. Essential is £45 a month and includes small price changes, up to 30 minutes a month. The detail is in [what monthly website care actually includes](/blog/monthly-website-care/) and on [pricing](/pricing/).
 
 ## Where you are, when you are open, and a number people can tap
 
@@ -52,11 +53,11 @@ You will miss calls when you are under a car. A short text in your own words, se
 
 ## Reviews from your own Google profile
 
-Link to Google reviews you already have, under the same business name as the website. I don’t write reviews, and I don’t paste them onto the site. If you have none yet, leave that block off. A founding-client website includes a review starter pack: a QR code, plus review-request text and email scripts. Digital only. Ask the customer after the job, and only if they are willing.
+Link to Google reviews you already have, under the same business name as the website. I don’t write reviews, and I don’t paste them onto the site. If you have none yet, leave that block off. Ask the customer after the job, and only if they are willing.
 
 Use the same name, phone number, hours and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. The link should open your site on https, not a Facebook page and not an old address. Services on the listing should be jobs you actually take. Photos should be your own workshop, your own van or your own work.
 
-You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup is free with a founding-client website. On its own, setup or a fix is £149. Optional monthly management is £99–£150. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 ## A form for the jobs that can wait
 
@@ -101,13 +102,13 @@ If any answer is no, fix that line before you worry about a new colour.
 
 If this post and the live pages disagree, use [pricing](/pricing/). The figures below are the ones on that page, checked on 6 December 2026.
 
-The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review. The £50 a month pays for the website. It is not finance or credit. The £600 includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Firms that need lots of pages or extra features are quoted from around £1,200.
+The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t write the review. The £95 a month pays for the website. It is not finance or credit. Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Firms that need lots of pages or extra features start from £1,950.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client launches within 7 days of receiving the content. We tweak until you’re happy before launch. Google Business Profile setup is included. On its own it is £149. Cheap, and built to last: clear pages, fast pages, a mobile-first layout, HTTPS, and a form that reaches you. That is the build. It is not a ranking. I don’t promise a Google position or a number of leads.
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site launches within 7 days of receiving the content. We tweak until you’re happy before launch. Google Business Profile setup is £195, and it is not included in the website price. On its own it is £195. Cheap, and built to last: clear pages, fast pages, a mobile-first layout, HTTPS, and a form that reaches you. That is the build. It is not a ranking. I don’t promise a Google position or a number of leads.
 
-On the one-off price, care is free for 3 months, then optional at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Essential keeps hosting and the domain paid, with updates, backups and small changes such as a new price, up to 30 minutes a month. No blog posts. Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done. See [what monthly website care actually includes](/blog/monthly-website-care/).
+Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Essential keeps hosting and the domain paid, with updates, backups and small changes such as a new price, up to 30 minutes a month. No blog posts. Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done. See [what monthly website care actually includes](/blog/monthly-website-care/).
 
-One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at £50 + VAT (£60 inc VAT). That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the one fix first. It is not a new website. A wider rescue is usually £150–£400 after a free audit.
+One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at from £150. That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the one fix first. It is not a new website. A wider rescue is from £150 after a free audit.
 
 Send the business name, whether you are a workshop or a mobile mechanic, and the towns through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483.
 
@@ -122,5 +123,5 @@ No. Publish a price or a “from” price only when it is the one you charge. If
 **Should the Google listing match the site?**
 Yes. Use the same name, phone number, hours and area, and put the website address on the listing. That is not a promise of a place on Google or on Maps.
 
-**What does the founding price include?**
-For the first 20 clients, £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). That includes the first year of hosting and a standard domain, free Google Business Profile setup, and, if you pay once, 3 months free care. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+**What does the website price include?**
+For clients, £950 one-off, or £95 a month for 12 months (£1,140 total). That includes the first year of hosting and a standard domain, Google Business Profile setup at £195, and, if you pay once, optional care. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.

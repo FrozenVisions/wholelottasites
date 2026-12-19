@@ -1,10 +1,11 @@
 ---
 title: Custom website or a template?
 seoTitle: Custom Website or Template | WholeLottaSites
-description: Custom website or template: honest pros and cons of a DIY builder versus a site built for a small UK business, and a checklist to choose.
+description: "Custom website or template: honest pros and cons of a DIY builder versus a site built for a small UK business, and a checklist to choose."
 date: 2026-11-11
 keyword: custom website or template
 slug: custom-website-or-template
+answer: "Custom website or template: honest pros and cons of a DIY builder versus a site built for a small UK business, and a checklist to choose. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A custom website or template is a choice about who builds the pages. A template, or a DIY builder, suits you if you have the evenings and you accept a shared layout. A custom site is written for what you do, where you work, and how a customer gets in touch. I’m Chris Faulkes, a web designer based in Mansfield, Nottinghamshire, working with small businesses in the East Midlands. I won’t guess another company’s price.
@@ -34,7 +35,7 @@ You can change a price yourself, and you should keep a copy of the words and pho
 - The title still says “Home”. Each page needs its own title and a short description. That is not a promise of a Google position.
 - A price list in text, the towns you cover, or a form that reaches you may fight the theme.
 
-A builder only helps if you finish it. One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT) for a short audit and one agreed fix. A wider fix is usually £150–£400 after a free audit. If a patch will not hold, I’ll say so before you pay.
+A builder only helps if you finish it. One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): from £150 for a short audit and one agreed fix. A wider fix is from £150 after a free audit. If a patch will not hold, I’ll say so before you pay.
 
 ## A custom website for a small business
 
@@ -44,7 +45,7 @@ You approve the pages. You don’t assemble them. Before a deposit, the sample i
 
 - A later wording change waits on an edit, unless you take the site on yourself. Care is optional, not a condition of the build.
 - You supply the words and the photos. I won’t invent a service, a registration, a review or a client.
-- A large catalogue, a booking product or a web app is quoted from around £1,200, before you pay.
+- A large catalogue, a booking product or a web app starts from £1,950, before you pay.
 - You pay for the build. A builder’s fee is a different bill.
 
 The domain should be in your name. If you are still choosing what to publish, read [your first website for a new business](/blog/first-website-for-my-business/) and [what a small business website needs](/blog/what-a-small-business-website-needs/). A plumber, a café and a shop do not need the same pages. See [websites for small businesses](/websites-for/), and don’t paste that list onto yours.
@@ -69,8 +70,19 @@ If the first three fail and you will not fix them yourself, the template is not 
 
 ## What it costs
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). It’s for the first 20 clients, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year. See [website payment plans](/blog/website-payment-plan/).
+A new small-business website is the business website price on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year. See [website payment plans](/blog/website-payment-plan/).
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month (Essential £25, Growth £50 or Pro £75, or £250, £500 or £750 a year (pay 10 months, get 12)), or a full handover. Google Business Profile setup is included. On its own, setup or a fix is £149. Optional management is £99–£150 a month. I can’t promise where the listing appears. The rest is on the [founding client offer](/founding-offer/).
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month (Essential £45, Growth £85 or Pro £145, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or a full handover. Google Business Profile setup is £195, and it is not included in the website price. On its own, setup or a fix is £195. Optional management is £125 a month. I can’t promise where the listing appears. The rest is on the [pricing](/pricing/) page.
 
 Send the business name, the town, and whether you want a new site or a fix, on the [contact form](/contact/). If a builder site is already live, send the address. I’ll say whether to keep it, fix the one fault, or replace it.
+
+## Quick answers
+
+**Custom website or a template?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

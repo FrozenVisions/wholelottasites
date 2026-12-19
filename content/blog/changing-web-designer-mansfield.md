@@ -1,10 +1,11 @@
 ---
 title: Changing web designer without losing your Google rankings
 seoTitle: Changing web designer in Mansfield | WholeLottaSites
-description: Changing web designer in Mansfield: domain logins, 301 redirects, the Google listing and a switch-over checklist. A Google position is not guaranteed.
+description: "Changing web designer in Mansfield: domain logins, 301 redirects, the Google listing and a switch-over checklist. A Google position is not guaranteed."
 date: 2026-11-24
 keyword: changing web designer in Mansfield
 slug: changing-web-designer-mansfield
+answer: "Changing web designer in Mansfield: domain logins, 301 redirects, the Google listing and a switch-over checklist. A Google position is not guaranteed. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 Changing web designer in Mansfield, or elsewhere in the East Midlands, starts with access. The title is the hope: that Google still understands the business after the move. Nobody can guarantee that. A new designer cannot promise the same position, the same number of visits, or any calls. What you can do is keep the domain customers already know, keep the page addresses that are still right, and permanently redirect any address that has to change.
@@ -65,7 +66,7 @@ Use one public version of the name. Serve the site on https, and on either www o
 
 Build on a preview address first, so the current site stays on the real domain. Add the redirects before the domain points at the new site. Then open an old address in a private window. You should arrive on the new page. Leave the redirects in place. Removing them later makes those old addresses errors again.
 
-One agreed redirect fault, on a site that is already live in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, can be the [£50 + VAT website mini-fix](/website-mini-fix/). That is £60 inc VAT: a short audit, then one concrete fix. We agree the fix before I start. Mansfield is in that area. It is one job, not a new design and not a rebuild. A normal rescue is usually around £150–£400, after a free audit. I will say which job it is before you pay.
+One agreed redirect fault, on a site that is already live in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, can be the [website fix from £150](/website-mini-fix/). That is from £150: a short audit, then one concrete fix. We agree the fix before I start. Mansfield is in that area. It is one job, not a new design and not a rebuild. A normal rescue is from £150, after a free audit. I will say which job it is before you pay.
 
 ## The Google Business Profile website link
 
@@ -75,7 +76,7 @@ If the domain did not change, the link may already be the right one. Tap it anyw
 
 The name, the phone number, the hours and the towns you cover should match the website. The side-by-side check is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/). You stay the owner. I will not ask for the Google account password. Add a designer as a manager only if you want them to edit the listing. Remove the previous designer when the handover is finished.
 
-Setup or a fix of the listing is £149 on its own. Monthly management is £99–£150. A founding-client website includes Google Business Profile setup (normally £149). You stay the owner. That is not a promise of a place on Google or on Maps. The work itself is on the [Google Business Profile](/google-business-profile/) page.
+Setup or a fix of the listing is £195 on its own. Monthly management is £125 a month. A business website includes Google Business Profile setup (normally £195). You stay the owner. That is not a promise of a place on Google or on Maps. The work itself is on the [Google Business Profile](/google-business-profile/) page.
 
 ## Search Console
 
@@ -104,17 +105,17 @@ Tick a line when you have seen it, not because someone said it was done.
 
 ## If the switch is a new website
 
-A small-business rebuild is the founding client offer on [pricing](/pricing/) and the [founding client offer](/founding-offer/). If this post and those pages disagree, use the pages.
+A small-business rebuild is the business website price on [pricing](/pricing/) and the [business website price](/founding-offer/). If this post and those pages disagree, use the pages.
 
-Founding client offer, for the first 20 clients. I’m building up reviews, so those first 20 get this price. In return, an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review. If you would rather not leave one, this founding price is not the right offer.
+A business website is £950 one-off, or £95 a month for 12 months. I don’t write reviews. If you would rather not leave one, this website price is not the right offer.
 
-£200 + VAT one-off (£240 inc VAT). Or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit.
+£950 one-off. Or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit.
 
 The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
-The £600 includes 12 months of Essential care, normally £25 a month, for as long as the monthly payments run. After the 12 months the site is yours. You can keep care at the normal prices (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)) or leave. On the one-off price, care stays optional: 3 months free, then from £25 a month (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or a full handover. Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month, with 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.
+Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at the normal prices (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)) or leave. On the one-off price, care stays optional, from £45 a month (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or a full handover. Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month, with 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.
 
-Bigger businesses are quoted from around £1,200. A new small site is [built from scratch](/website-built-from-scratch/). What those figures cover, in the same pounds, is also in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). I can meet in Mansfield or elsewhere in Nottinghamshire, or work by phone. That is on [web designer in Mansfield](/web-design-mansfield/).
+Bigger businesses start from £1,950. A new small site is [built from scratch](/website-built-from-scratch/). What those figures cover, in the same pounds, is also in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). I can meet in Mansfield or elsewhere in Nottinghamshire, or work by phone. That is on [web designer in Mansfield](/web-design-mansfield/).
 
 ## Quick answers
 

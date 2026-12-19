@@ -5,6 +5,8 @@ export interface BlogPost {
   description: string;
   date: string;
   keyword: string;
+  /** Answer-first summary shown at the top of the article. */
+  answer: string;
   body: string;
   /** Question/answer pairs from a "## Quick answers" section, when the post has one. */
   faqs: [string, string][];
@@ -74,7 +76,8 @@ function parse(raw: string, filename: string): BlogPost {
     throw new Error(`${filename}: "## Quick answers" did not parse into questions`);
   }
   const seoTitle = data["seoTitle"] || `${title} | WholeLottaSites`;
-  return { slug, title, seoTitle, description, date, keyword, body, faqs };
+  const answer = data["answer"] || description;
+  return { slug, title, seoTitle, description, date, keyword, answer, body, faqs };
 }
 
 export const posts: BlogPost[] = Object.entries(files)

@@ -1,10 +1,11 @@
 ---
 title: How to update an old website
 seoTitle: How to Update an Old Website | WholeLottaSites
-description: How to update an old website: check it on a phone, correct what is out of date, and decide if you need an edit or a new site.
+description: "How to update an old website: check it on a phone, correct what is out of date, and decide if you need an edit or a new site."
 date: 2026-10-25
 keyword: update my old website
 slug: update-my-old-website
+answer: "How to update an old website: check it on a phone, correct what is out of date, and decide if you need an edit or a new site. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 If you want to update my old website, decide which job you mean. A correction is a new number, a changed price, or a service you stopped offering. A replacement is for a site that gets in the way: awkward on a phone, unclear, or so brittle that a simple change is not simple. I’m Chris Faulkes, a web designer.
@@ -35,7 +36,7 @@ Do these even if a new site comes later.
 
 Use the same wording on your Google Business Profile. When the name, address and phone disagree, a customer cannot tell which copy to trust.
 
-If I look after the site, these edits sit on optional monthly care (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or as an agreed one-off. If the site is already live and you only need one concrete fix — a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on your Google Business Profile — that can be the [East Midlands £50 + VAT website mini-fix](/website-mini-fix/), for businesses in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is not a redesign. If the job is bigger than one fix, send the address for a [free fix audit](/contact/#fix-audit). A typical rescue is £150–£400. If patching is a false economy, the honest job is a new site at £200 + VAT (£240 inc VAT).
+If I look after the site, these edits sit on optional monthly care (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or as an agreed one-off. If the site is already live and you only need one concrete fix — a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on your Google Business Profile — that can be the [East Midlands website fix from £150](/website-mini-fix/), for businesses in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is not a redesign. If the job is bigger than one fix, send the address for a [free fix audit](/contact/#fix-audit). A typical rescue is from £150. If patching is a false economy, the honest job is a new site at £950.
 
 ## Make three lists before anyone redesigns it
 
@@ -59,9 +60,9 @@ If you only have a free subdomain, or only a Facebook page, we can register a st
 
 Replace the site if the phone checks failed, the form does not arrive, or every small change needs a developer you cannot reach. That is [a website built from scratch](/website-built-from-scratch/): your domain, your true words and your photos, not a new skin on the old builder.
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, which is £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month, or a full handover. Refer a new customer who buys and you get £50 off the website, or off care once the site is paid off. The other founding bonuses, including the WholeLottaVinyl partner bonus, are on the [founding client offer](/founding-offer/).
+A new small-business website is on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave it. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month, or a full handover. The figures are on the [pricing](/pricing/) page.
 
-Once the £200 + VAT (£240 inc VAT) is paid, monthly care is optional, from £25 a month (Essential £25, Growth £50 or Pro £75, or £250, £500 or £750 a year (pay 10 months, get 12)), or you can take a full handover. Essential keeps hosting and the domain paid and running, with updates, backups and small changes such as a changed number (up to 30 minutes a month). Growth and Pro add SEO blog posts. Blog posts help the site grow on Google over time. Nothing is guaranteed. It isn’t required, On the one-off price, extra care starts after the site is paid for. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Bigger projects — many more pages, a web app, or a shop with stock and shipping — are quoted from around £1,200. I will say so before you pay if that is the job.
+Once the £950 is paid, monthly care is optional, from £45 a month (Essential £45, Growth £85 or Pro £145, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or you can take a full handover. Essential keeps hosting and the domain paid and running, with updates, backups and small changes such as a changed number (up to 30 minutes a month). Growth and Pro add SEO blog posts. Blog posts help the site grow on Google over time. Nothing is guaranteed. It isn’t required, On the one-off price, extra care starts after the site is paid for. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Bigger projects — many more pages, a web app, or a shop with stock and shipping — start from £1,950. I will say so before you pay if that is the job.
 
 A blog can wait until you will write it. Booking can wait until you have a system. Card payments can wait until you have your own Stripe account for me to connect.
 
@@ -70,3 +71,14 @@ A blog can wait until you will write it. Booking can wait until you have a syste
 [How it works](/how-it-works/) is the route from sample sites to a deposit, then the build. For a site you already have, use the [free fix audit](/contact/#fix-audit). For a new build, use the [contact form](/contact/#mockup-form). Send the current address, the business name, which checks failed, and the three lists if you have them. The audit is free. A design for a new site starts after the deposit. A sound site that only needed a second look costs nothing.
 
 The [portfolio](/portfolio/) shows sites I run and example designs.
+
+## Quick answers
+
+**How to update an old website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

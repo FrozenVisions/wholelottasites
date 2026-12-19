@@ -1,10 +1,11 @@
 ---
 title: What to put on a photographer’s website
 seoTitle: What to put on a photographer’s website | WholeLottaSites
-description: What to put on a photographer website: who you photograph, a gallery of your own pictures, how a booking works, and a way to get in touch.
+description: "What to put on a photographer website: who you photograph, a gallery of your own pictures, how a booking works, and a way to get in touch."
 date: 2026-12-05
 keyword: what to put on a photographer website
 slug: photographer-website-pages
+answer: "What to put on a photographer website: who you photograph, a gallery of your own pictures, how a booking works, and a way to get in touch. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to put on a photographer website is a short list. Someone with your name from a friend, or comparing two photographers on a phone, needs the kind of pictures you take, whether you cover their job, and how to ask. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. I’m not a photographer. I won’t choose your pictures, and I won’t put a stock photo on the page and call it a wedding you shot.
@@ -45,7 +46,7 @@ Five pages cover what a photographer’s website needs for most people working o
 4. **About.** A short note in your words, and a photo of you if you want one. People are booking a person.
 5. **Contact.** A form, an email you read, and a phone number if you want calls.
 
-A separate prices page is worth it only when every figure on it is one you charge. A print shop is a different job. Add it only if you already sell prints or products and you can say how they are ordered. A blog can wait until you will write it. A client gallery with logins, or several languages, is quoted from around £1,200. That is not the small site.
+A separate prices page is worth it only when every figure on it is one you charge. A print shop is a different job. Add it only if you already sell prints or products and you can say how they are ordered. A blog can wait until you will write it. A client gallery with logins, or several languages, starts from £1,950. That is not the small site.
 
 Read the first screen on a phone before you publish. The page should be readable without pinching, over HTTPS. If the current site fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/).
 
@@ -76,7 +77,7 @@ A short paragraph is enough: how you like to work, and the jobs you want. Don’
 
 A qualification or an insurance line belongs on the page only when you hold it. If you want insurance mentioned, give me the words. I won’t add a cover amount you didn’t supply.
 
-Use the same name on the site, your email and Google. If you work from home and do not want the street published, say so. A studio address you are happy to publish can go on the page and on the listing, with the same hours. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month.
+Use the same name on the site, your email and Google. If you work from home and do not want the street published, say so. A studio address you are happy to publish can go on the page and on the listing, with the same hours. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195 on its own, and it is included with a business website. Optional management is £125 a month.
 
 A quote belongs on the page only when a real client wrote it and agreed you may use it, under the name they agreed. If you cannot name them, leave the quote off. Link to your Google reviews if you have a listing. Don’t paste a star rating onto the site, and don’t borrow a line from another photographer. No reviews yet means no testimonials block. I won’t write one.
 
@@ -97,13 +98,13 @@ If any answer is no, fix that line before you worry about a new typeface.
 
 Before a design starts, write who you photograph, the galleries you want, how a booking works, and whether you publish prices. The longer list is [what to send a web designer](/blog/what-to-send-a-web-designer/). Sample sites are on the [portfolio](/portfolio/). [How it works](/how-it-works/) runs from those samples to a deposit, then the build. The [pricing](/pricing/) page does not publish a separate deposit figure. The rule is in [how much deposit for a website](/blog/how-much-deposit-for-a-website/). I can meet in Mansfield or elsewhere in Nottinghamshire, or work by phone. That is on [web design in Mansfield](/web-design-mansfield/).
 
-A new small-business website is the [founding client offer](/founding-offer/). On [pricing](/pricing/), checked on 5 December 2026, the first 20 clients pay £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. In return, an honest Google review, which I don’t write, and permission to show the site in the portfolio once it’s live. The £600 includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. On the one-off price, care is free for 3 months, then optional at those same prices. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client launches within 7 days of receiving the content. I don’t promise a Google position or a number of enquiries.
+A new small-business website is the [business website price](/founding-offer/). On [pricing](/pricing/), checked on 5 December 2026, clients pay £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Care is optional at those same prices. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site launches within 7 days of receiving the content. I don’t promise a Google position or a number of enquiries.
 
-The same care figures are on [what monthly website care actually includes](/blog/monthly-website-care/). Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done.
+The same care figures are on [what monthly website care actually includes](/blog/monthly-website-care/). Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done.
 
 Clear pages, a mobile-first layout, fast pages, HTTPS, and a form that reaches you. That is the build. It is not a ranking.
 
-If you already have a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire and only one thing is broken, that can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT). A wider rescue is usually £150–£400 after a free audit. A rebuild of a small photographer site is the same founding price as a new site.
+If you already have a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire and only one thing is broken, that can be the [website mini-fix](/website-mini-fix/): from £150. A wider rescue is from £150 after a free audit. A rebuild of a small photographer site is the same website price as a new site.
 
 Send who you photograph, and a few pictures you are allowed to show, through the [contact form](/contact/#mockup-form).
 
@@ -119,4 +120,4 @@ No. Publish a price only when it is the one you charge. If it depends on the job
 No. Use photographs you took and are allowed to show. A few real jobs are better than a grid that is not yours.
 
 **Is a client login included?**
-No. A client gallery with logins is quoted separately, from around £1,200. The founding-price site is the five pages above.
+No. A client gallery with logins is quoted separately, from £1,950. The website is the five pages above.

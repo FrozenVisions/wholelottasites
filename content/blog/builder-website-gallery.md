@@ -1,10 +1,11 @@
 ---
 title: A builder website gallery
 seoTitle: A builder website gallery | WholeLottaSites
-description: A builder website gallery: which photos to show, before and after, captions with the job and the town, file size, alt text, and the same photos on Google Business Profile.
+description: "A builder website gallery: which photos to show, before and after, captions with the job and the town, file size, alt text, and the same photos on Google Business Profile."
 date: 2026-11-25
 keyword: builder website gallery
 slug: builder-website-gallery
+answer: "A builder website gallery: which photos to show, before and after, captions with the job and the town, file size, alt text, and the same photos on Google Business Profile. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A builder website gallery is the set of your own jobs a customer can look through before they ask you to visit. I’m Chris Faulkes, a web designer in Mansfield. I work with trades and small businesses across Nottingham, Derby, Leicester and the rest of the East Midlands, and with small businesses elsewhere in the UK.
@@ -55,7 +56,7 @@ JPEG, PNG and WebP are among the formats Google Search says it can read in that 
 
 I am not setting a single kilobyte target in this post. I have not measured one number that fits every photo. Open the gallery on a phone. The pictures should appear without a long wait, and the words should stay readable without pinching.
 
-If a site that is already live in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is slow, and we can agree one fix, that job can be the [£50 + VAT website mini-fix](/website-mini-fix/), which is £60 inc VAT. We agree the fix before I start. A wider rescue is usually around £150–£400 after a free audit. Mansfield, Nottingham, Derby and Leicester are in that area.
+If a site that is already live in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is slow, and we can agree one fix, that job can be the [website fix from £150](/website-mini-fix/), which is from £150. We agree the fix before I start. A wider rescue is from £150 after a free audit. Mansfield, Nottingham, Derby and Leicester are in that area.
 
 ## Alt text on every job photo
 
@@ -67,7 +68,7 @@ Write one sentence about what is in the frame. For example: “After photo of a 
 
 Add a job when it is finished, you have the photos, and you have permission. Remove a photo when the customer asks, or when you no longer want that kind of work on the page. A gallery that still leads with work you have stopped doing answers the wrong question.
 
-You can add projects yourself if the site is set up for that. Or send the photos and a few lines: the job type, the town, and which frames are before, during and after. On optional monthly care I can put them on the page. Essential care is £25 a month and includes small photo changes, up to 30 minutes a month. Growth is £50 a month. Pro is £75 a month. The detail is in [what monthly website care actually includes](/blog/monthly-website-care/) and on [pricing](/pricing/).
+You can add projects yourself if the site is set up for that. Or send the photos and a few lines: the job type, the town, and which frames are before, during and after. On optional monthly care I can put them on the page. Essential care is £45 a month and includes small photo changes, up to 30 minutes a month. Growth is £85 a month. Pro is £145 a month. The detail is in [what monthly website care actually includes](/blog/monthly-website-care/) and on [pricing](/pricing/).
 
 ## The same photos on Google Business Profile
 
@@ -89,21 +90,21 @@ Upload photos of work you did. Add an exterior only when it is a real one you ar
 
 The website link on the listing should open your site on https, so someone can reach the gallery. The name, the phone number and the area should match the site. That check is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/). You stay the owner. I will not ask for the Google account password.
 
-Setup or a fix of the listing is £149 on its own. A founding-client website includes that setup. Optional monthly management is £99–£150. The [pricing](/pricing/) page includes a photo refresh in that monthly work. I don’t promise a position on Google or on Maps, or a number of leads. The work itself is on the [Google Business Profile](/google-business-profile/) page.
+Setup or a fix of the listing is £195 on its own. A business website includes that setup. Optional monthly management is £125 a month. The [pricing](/pricing/) page includes a photo refresh in that monthly work. I don’t promise a position on Google or on Maps, or a number of leads. The work itself is on the [Google Business Profile](/google-business-profile/) page.
 
 ## If you want the gallery on a new site
 
-A small-business site, with a project gallery, is the founding client offer. These are the figures on [pricing](/pricing/) and the [founding client offer](/founding-offer/). If this post and those pages disagree, use the pages.
+A small-business site, with a project gallery, is the business website price. These are the figures on [pricing](/pricing/) and the [business website price](/founding-offer/). If this post and those pages disagree, use the pages.
 
-Founding client offer, for the first 20 clients. I’m building up reviews, so those first 20 get this price. In return, an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review.
+A business website is £950 one-off, or £95 a month for 12 months. I don’t write reviews.
 
-£200 + VAT one-off (£240 inc VAT). Or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit.
+£950 one-off. Or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit.
 
 The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
-The £600 includes 12 months of Essential care, normally £25 a month, for as long as the monthly payments run. After the 12 months the site is yours. You can keep care at the normal prices (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)) or leave. On the one-off price, care stays optional: 3 months free, then from £25 a month (Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12)), or a full handover. Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month, with 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.
+Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at the normal prices (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)) or leave. On the one-off price, care stays optional, from £45 a month (Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or a full handover. Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month, with 8 SEO blog posts a month instead of 4. Blog posts help the site grow on Google over time. Nothing is guaranteed.
 
-Bigger businesses are quoted from around £1,200. A new small site is [built from scratch](/website-built-from-scratch/). The same figures are spelled out in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
+Bigger businesses start from £1,950. A new small site is [built from scratch](/website-built-from-scratch/). The same figures are spelled out in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
 
 ## Quick answers
 

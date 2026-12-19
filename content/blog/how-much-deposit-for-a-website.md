@@ -5,6 +5,7 @@ description: How much deposit for a website? What a website deposit covers, refu
 date: 2026-11-26
 keyword: how much deposit for a website
 slug: how-much-deposit-for-a-website
+answer: "How much deposit for a website? What a website deposit covers, refunds, ownership, and how pay monthly differs, for Mansfield and Nottinghamshire. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 How much deposit for a website is worth asking before a plumber, a shop or a sole trader in Mansfield, Nottingham or the rest of the East Midlands pays. I’m Chris Faulkes, a web designer in Mansfield. A website deposit is money paid so the work can start, before the rest of the site is finished. Many designers ask for part up front. Get, in writing, what it covers and what you see before the balance.
@@ -27,7 +28,7 @@ The [pricing](/pricing/) page and the FAQ do not publish a separate deposit figu
 
 That is this site’s rule, not another designer’s contract, and it is not legal advice. Paying a deposit for a website in Mansfield or Nottinghamshire still needs it in writing. More questions are in [questions to ask a web designer in Mansfield](/blog/questions-to-ask-a-web-designer-mansfield/).
 
-The rest of the site is built once you approve the homepage. A founding client launches within 7 days of receiving the content. “Soon” is not a timeline.
+The rest of the site is built once you approve the homepage. A new site launches within 7 days of receiving the content. “Soon” is not a timeline.
 
 The domain should be in your name. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
@@ -41,22 +42,22 @@ A web designer deposit with a written total and a timeline is ordinary. Pause on
 
 Pay monthly pays a fixed website price over a set number of months. It is not a deposit against a larger bill you have not been shown.
 
-The founding client offer, for the first 20 clients, is on [pricing](/pricing/) and the [founding client offer](/founding-offer/). If this post and those pages disagree, use the pages. I’m building up reviews, so those first 20 get this price, in return for an honest Google review, which I don’t write, and permission to show the site in the portfolio once it’s live.
+The business website price is on [pricing](/pricing/) and the [business website price](/founding-offer/). If this post and those pages disagree, use the pages. I don’t write reviews.
 
-£200 + VAT one-off (£240 inc VAT) is the price of the website, not a deposit against a larger bill. Or pay £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly total is higher. The monthly price is not finance or credit. Monthly payments are taken automatically by card through Stripe.
+£950 one-off is the price of the website, not a deposit against a larger bill. Or pay £95 a month for 12 months (£1,140 total). The monthly total is higher. The monthly price is not finance or credit. Monthly payments are taken automatically by card through Stripe.
 
-The £600 includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. On the one-off price, care stays optional: 3 months free, then from £25 a month, or a full handover. Growth includes 4 SEO blog posts a month. Pro includes 8. Blog posts help the site grow on Google over time. Nothing is guaranteed.
+Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. On the one-off price, care stays optional, from £45 a month, or a full handover. Growth includes 4 SEO blog posts a month. Pro includes 8. Blog posts help the site grow on Google over time. Nothing is guaranteed.
 
 You still pay the deposit to start when you decide to go ahead. That amount is not printed as its own pound figure, so ask for it with the plan. The same figures are in [website payment plans](/blog/website-payment-plan/), [affordable website monthly payments](/blog/affordable-website-monthly-payments/) and on the [pay monthly website](/pay-monthly-website/) page.
 
-The [£50 + VAT website mini-fix](/website-mini-fix/) (£60 inc VAT) is one agreed fix on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire. It is not a deposit. A wider rescue is usually around £150–£400 after a free audit. Bigger projects are quoted from around £1,200.
+The [website fix from £150](/website-mini-fix/) (from £150) is one agreed fix on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire. It is not a deposit. A wider rescue is from £150 after a free audit. Bigger projects start from £1,950.
 
 ## A checklist before you pay
 
 1. The deposit, in pounds including VAT, and the work it starts.
 2. What you see before the balance, and a timeline you can check.
 3. When a refund still applies, and when it ends.
-4. The full total next to the deposit. Here that is £240 inc VAT once, or £600 inc VAT over 12 months. The monthly price is not finance or credit.
+4. The full total next to the deposit. Here that is £950 once, or £1,140 over 12 months. The monthly price is not finance or credit.
 5. The domain in your name, and the year-two cost.
 6. Who owns the site if you finish paying, and if you stop early.
 7. No writing, no timeline, or a ranking promise: do not pay yet.
@@ -64,3 +65,14 @@ The [£50 + VAT website mini-fix](/website-mini-fix/) (£60 inc VAT) is one agre
 ## What to send
 
 Tell me what the business does and which towns you cover. Before a deposit, look at the [portfolio](/portfolio/). Use the [contact form](/contact/), email chris@wholelottasites.co.uk, or call 07517 214483.
+
+## Quick answers
+
+**How much deposit for a website? What to expect before you pay?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

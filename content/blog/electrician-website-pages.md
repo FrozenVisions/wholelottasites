@@ -1,10 +1,11 @@
 ---
 title: What to put on an electrician’s website
 seoTitle: What to Put on an Electrician’s Website | WholeLottaSites
-description: What to put on an electrician’s website: the jobs you do, the towns you cover, a tap-to-call number, your hours and registration details a customer can check.
+description: "What to put on an electrician’s website: the jobs you do, the towns you cover, a tap-to-call number, your hours and registration details a customer can check."
 date: 2026-11-06
 keyword: what to put on an electrician website
 slug: electrician-website-pages
+answer: "What to put on an electrician’s website: the jobs you do, the towns you cover, a tap-to-call number, your hours and registration details a customer can check. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to put on an electrician’s website is a short list. The reader is often on a phone, with the lights out, a board that keeps tripping, or a landlord who needs a safety report. They need to know you cover their area, that you do this job, and how to reach you. I’m Chris Faulkes, a web designer in Mansfield. This checklist is about the pages and the wording. I don’t do the electrical work.
@@ -40,7 +41,7 @@ Say who turns up. A daylight photo of you and the van is enough. Show finished w
 
 If you are in a scheme such as NICEIC or NAPIT, or another you actually belong to, put the name and number in text and link the public register. Do the same for insurance you hold. I will not add a badge you have not earned. Say whether you self-certify domestic work or notify building control, matching where you work. I will not write the regulations for you.
 
-Link your Google reviews. Do not paste borrowed ratings or invented quotes. You stay the owner of the listing. Setup or a fix is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month. I can’t promise where the listing appears.
+Link your Google reviews. Do not paste borrowed ratings or invented quotes. You stay the owner of the listing. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears.
 
 ## Five pages, and a form for quieter jobs
 
@@ -58,8 +59,19 @@ The form is for work that can wait: a name, a phone number or email, the town or
 
 Card payments wait until you have your own Stripe account, so I can connect the links.
 
-Use HTTPS, and make the page readable on a phone without pinching to zoom. One fault on a live East Midlands site can be the [£50 + VAT website mini-fix](/website-mini-fix/): a short audit and one agreed fix (£60 inc VAT). It is not a new design. See [make my website mobile friendly](/mobile-friendly-website/). If the old site is the wider problem, that is a [website redesign](/website-redesign/).
+Use HTTPS, and make the page readable on a phone without pinching to zoom. One fault on a live East Midlands site can be the [website fix from £150](/website-mini-fix/): a short audit and one agreed fix (from £150). It is not a new design. See [make my website mobile friendly](/mobile-friendly-website/). If the old site is the wider problem, that is a [website redesign](/website-redesign/).
 
-A new site is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, which is £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. On the one-off price, care is free for 3 months, then optional at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Other bonuses are on the [founding client offer](/founding-offer/).
+A new site is the business website price on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). The figures are on the [pricing](/pricing/) page.
 
 Send the business name, the towns and the jobs through the [contact form](/contact/#mockup-form). A design starts after the deposit. The [portfolio](/portfolio/) is what you can look at before that.
+
+## Quick answers
+
+**What to put on an electrician’s website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

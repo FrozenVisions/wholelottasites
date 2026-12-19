@@ -1,10 +1,11 @@
 ---
 title: What to put on a restaurant website
 seoTitle: What to Put on a Restaurant Website | WholeLottaSites
-description: What to put on a restaurant website: a menu in real text, tonight’s hours, how to book, the address and a clear note on allergens.
+description: "What to put on a restaurant website: a menu in real text, tonight’s hours, how to book, the address and a clear note on allergens."
 date: 2026-10-24
 keyword: what to put on a restaurant website
 slug: restaurant-website-pages
+answer: "What to put on a restaurant website: a menu in real text, tonight’s hours, how to book, the address and a clear note on allergens. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to put on a restaurant website is a short list. The reader is usually on a phone and needs the menu, whether you are open, and how to get a table. I’m a web designer, so this checklist is about the pages and the wording.
@@ -59,8 +60,19 @@ Give each page its own title and description. “Home” is a weak title. “Eve
 
 A blog can wait until you will write it. Card payments can wait until you have your own Stripe account, so I can connect the links. The menu still belongs on your own site, not only in an Instagram or Facebook post.
 
-Serve the site over HTTPS, and make the menu readable on a phone without pinching to zoom. If the current site fails that test, I can audit it first — a typical fix is £150–£400 — or build a new one, as described on [make my website mobile friendly](/mobile-friendly-website/). If the old site is the wider problem, that is a [website redesign](/website-redesign/). The domain is registered in your name. We cover the first year of a standard domain. Premium domains cost extra, and from year two you pay the domain renewal and hosting, or monthly care.
+Serve the site over HTTPS, and make the menu readable on a phone without pinching to zoom. If the current site fails that test, I can audit it first — a typical fix is from £150 — or build a new one, as described on [make my website mobile friendly](/mobile-friendly-website/). If the old site is the wider problem, that is a [website redesign](/website-redesign/). The domain is registered in your name. We cover the first year of a standard domain. Premium domains cost extra, and from year two you pay the domain renewal and hosting, or monthly care.
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, which is £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month, or a full handover. Refer a new customer who buys and you get £50 off the website, or off care once the site is paid off. The other founding bonuses, including the WholeLottaVinyl partner bonus, are on the [founding client offer](/founding-offer/).
+A new small-business website is on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave it. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month, or a full handover. The figures are on the [pricing](/pricing/) page.
 
 Send the restaurant name, the town and a note on the menu through the [contact form](/contact/#mockup-form). A design for your business starts after the deposit. The [portfolio](/portfolio/) shows sites I run and example designs you can look at before that.
+
+## Quick answers
+
+**What to put on a restaurant website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

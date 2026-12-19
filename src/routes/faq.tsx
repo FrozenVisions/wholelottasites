@@ -2,13 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero, FaqList } from "@/components/site/Sections";
 import { SiteLinks } from "@/components/site/SiteLinks";
 import { seo, faqs } from "@/lib/site-data";
-import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
-
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
-};
+import { breadcrumbJsonLd, faqJsonLd, jsonLd } from "@/lib/schema";
 
 export const Route = createFileRoute("/faq")({
   head: () => ({
@@ -19,7 +13,7 @@ export const Route = createFileRoute("/faq")({
     ),
     scripts: [
       jsonLd(breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "FAQ", path: "/faq" }])),
-      { type: "application/ld+json", children: JSON.stringify(faqJsonLd) },
+      jsonLd(faqJsonLd(faqs)),
     ],
   }),
   component: Faq,

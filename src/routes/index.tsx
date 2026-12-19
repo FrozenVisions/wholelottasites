@@ -9,7 +9,20 @@ import { Reveal } from "@/components/site/Reveal";
 import { posts, formatPostDate } from "@/lib/blog";
 import { GeoBlurb } from "@/components/site/Geo";
 import { MiniFixOffer } from "@/components/site/MiniFix";
-import { newWebsitePricing, seo } from "@/lib/site-data";
+import { faqs, newWebsitePricing, seo } from "@/lib/site-data";
+import { faqJsonLd, jsonLd } from "@/lib/schema";
+import { LandingFaqs } from "@/components/site/Landing";
+
+const homeFaqs = faqs.filter(([question]) =>
+  [
+    "How much is a business website?",
+    "How much is an online store?",
+    "Can I pay monthly?",
+    "How long does a new site take?",
+    "Do you promise a Google ranking?",
+    "Do I get a free design before I pay?",
+  ].includes(question),
+);
 
 const situations = [
   { to: "/website-built-from-scratch" as const, title: "Built by hand", text: "A first website, or a replacement for a template." },
@@ -27,6 +40,7 @@ export const Route = createFileRoute("/")({
       "Hand-built Websites & Online Stores | Mansfield",
       "Chris Faulkes builds websites and online stores by hand in Mansfield. A business website is £950, or £95 a month for 12 months. Stores from £1,950. No templates, and no ranking promises.",
     ),
+    scripts: [jsonLd(faqJsonLd(homeFaqs))],
   }),
   component: Home,
 });
@@ -195,6 +209,11 @@ function Home() {
           </Link>
         </Section>
       )}
+
+      <Section muted>
+        <Heading eyebrow="FAQ" title="Questions people ask first." lead="The same figures are on the pricing page. If an email disagrees with that page, use the page." />
+        <LandingFaqs faqs={homeFaqs} />
+      </Section>
 
       <Section>
         <AboutChris />

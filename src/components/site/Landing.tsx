@@ -6,13 +6,7 @@ import { trades, type Faq } from "@/lib/landing-data";
 import { customerSearches } from "@/lib/customer-searches";
 import { RichText } from "@/components/site/RichText";
 
-export function faqJsonLd(faqs: readonly Faq[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
-  };
-}
+export { faqJsonLd } from "@/lib/schema";
 
 export function LandingFaqs({ faqs }: { faqs: readonly Faq[] }) {
   return (

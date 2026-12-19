@@ -5,6 +5,7 @@ description: A website for a builder needs the jobs you take, project photos, th
 date: 2026-11-17
 keyword: website for a builder
 slug: website-for-a-builder
+answer: "A website for a builder needs the jobs you take, project photos, the towns you cover, Google reviews, and a clear call or quote button. Written for UK building firms. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A website for a builder has one job before the first site visit. Someone planning an extension, a loft conversion or a renovation wants to see finished work, whether you cover their town, and how to call or ask for a quote. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire.
@@ -38,19 +39,19 @@ Link to Google reviews you already have, under the same business name as the web
 
 The quote form should ask for a name, a phone or email, the town or postcode, the type of work, a rough size, the timescale, and space for plans or photos. Customers can attach drawings or photos. Publish a price only when you will honour it. Most building work is priced after a look, and the page should say that.
 
-Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup is free with a founding-client website. On its own, setup or a fix is £149. Optional monthly management is £99–£150. That is not a promise of a place on Google or Maps.
+Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps.
 
 Read the page on a phone without pinching, on HTTPS. Mention insurance or a scheme only when it is true, and do not imply a team you do not have. I will not invent years in business, a job count, an award or a review.
 
 ## What it costs, and when it can go live
 
-The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The figures are on [pricing](/pricing/) and [services](/services/). In return, an honest Google review and permission to show the site in the portfolio once it’s live. The £50 a month pays for the website. It is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. It covers a full small-business site. Firms that need lots of pages or extra features are quoted individually, from around £1,200.
+The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). The figures are on [pricing](/pricing/) and [services](/services/). The £95 a month pays for the website. It is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. It covers a full small-business site. Firms that need lots of pages or extra features are quoted individually, from £1,950.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client launches within 7 days of receiving the content. We tweak until you’re happy before launch. Free Google Business Profile setup is included. I don’t promise a Google position or a number of leads.
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site launches within 7 days of receiving the content. We tweak until you’re happy before launch. Free Google Business Profile setup is £195, and it is not included in the website price. I don’t promise a Google position or a number of leads.
 
-On the one-off price, care is free for 3 months, then optional: Essential £25 a month, with no blog posts; Growth £50 a month, with 4 SEO blog posts a month; Pro £75 a month, with 8. The posts help the site grow on Google over time. They are not a promise of rankings or leads. See [what monthly website care actually includes](/blog/monthly-website-care/).
+Care is optional: Essential £45 a month, with no blog posts; Growth £85 a month, with 4 SEO blog posts a month; Pro £145 a month, with 8. The posts help the site grow on Google over time. They are not a promise of rankings or leads. See [what monthly website care actually includes](/blog/monthly-website-care/).
 
-One fault on a live East Midlands site can be the [website mini-fix](/website-mini-fix/) at £50 + VAT (£60 inc VAT): a short audit and one agreed fix, not a new website. A wider rescue is usually £150–£400 after a free audit. Before a deposit, look at the [portfolio](/portfolio/): [wholelottavinyl.com](https://wholelottavinyl.com), a used-record shop; [safeplate.org.uk](https://safeplate.org.uk), allergy information for restaurants; and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk), a decorating firm. No ranking or visit count is attached. Send the business name, the towns and the jobs through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483.
+One fault on a live East Midlands site can be the [website mini-fix](/website-mini-fix/) at from £150: a short audit and one agreed fix, not a new website. A wider rescue is from £150 after a free audit. Before a deposit, look at the [portfolio](/portfolio/): [wholelottavinyl.com](https://wholelottavinyl.com), a used-record shop; [safeplate.org.uk](https://safeplate.org.uk), allergy information for restaurants; and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk), a decorating firm. No ranking or visit count is attached. Send the business name, the towns and the jobs through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483.
 
 ## Quick answers
 
@@ -63,5 +64,5 @@ Only a town you cover. Leave off anywhere you will not visit.
 **Will this reach the top of Google?**
 No. I don’t promise a Google position or a number of leads.
 
-**What does the founding price include?**
-For the first 20 clients, £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total). That includes the first year of hosting and a standard domain, free Google Business Profile setup, and, if you pay once, 3 months free care. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+**What does the website price include?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). That includes the first year of hosting and a standard domain. Google Business Profile setup is separate, at £195. Care is optional, and it is not included in the website price: Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12).

@@ -1,10 +1,11 @@
 ---
 title: What a small business website needs
 seoTitle: What a Small Business Website Needs | WholeLottaSites
-description: What a UK small business website needs: a clear offer, a way to get in touch, your own photos, a mobile layout and a domain you own. What can wait.
+description: "What a UK small business website needs: a clear offer, a way to get in touch, your own photos, a mobile layout and a domain you own. What can wait."
 date: 2026-10-21
 keyword: what a small business website needs
 slug: what-a-small-business-website-needs
+answer: "What a UK small business website needs: a clear offer, a way to get in touch, your own photos, a mobile layout and a domain you own. What can wait. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A useful small-business website is shorter than most people expect. It has to say what you do, where you do it, and how to get in touch — clearly, on a phone. This is that list. It isn’t a sales page, and it doesn’t invent results for businesses I haven’t worked with.
@@ -46,7 +47,7 @@ If you are insured, registered or qualified, say so and show a detail a customer
 
 ## Phones, security and the title
 
-Most visitors will be on a phone. Text needs to be readable, buttons easy to tap, and the page shouldn’t force people to pinch and zoom. If you already have a site that fails that test, start with a free fix audit. A typical repair is £150–£400. If patching is a false economy, the honest job is a new build, described on [make my website mobile friendly](/mobile-friendly-website/).
+Most visitors will be on a phone. Text needs to be readable, buttons easy to tap, and the page shouldn’t force people to pinch and zoom. If you already have a site that fails that test, start with a free fix audit. A typical repair is from £150. If patching is a false economy, the honest job is a new build, described on [make my website mobile friendly](/mobile-friendly-website/).
 
 The site should load over HTTPS, so the browser doesn’t warn that the connection isn’t secure.
 
@@ -62,7 +63,7 @@ A first website doesn’t need a complicated brief. [A website built from scratc
 
 ## What it costs, and what can wait
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, which is £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month, or a full handover. Refer a new customer who buys and you get £50 off the website, or off care once the site is paid off. The other founding bonuses, including the WholeLottaVinyl partner bonus, are on the [founding client offer](/founding-offer/).
+A new small-business website is on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave it. The site is cheap and built to last: proper local SEO keywords, fast pages, and a mobile-first layout. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month, or a full handover. The figures are on the [pricing](/pricing/) page.
 
 A few things can wait.
 
@@ -72,3 +73,14 @@ A few things can wait.
 - Extra pages that repeat the homepage.
 
 Look at sample sites on the [portfolio](/portfolio/) before you decide. A design for your own business starts after the deposit. Use the [contact form](/contact/#mockup-form) to ask. If you already have a site, a [fix audit](/contact/#fix-audit) — screenshots and the issues — is free.
+
+## Quick answers
+
+**What a small business website needs?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

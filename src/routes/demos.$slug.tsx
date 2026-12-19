@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PageHero, Section } from "@/components/site/Sections";
 import { demoBySlug } from "@/lib/demos";
 import { seo } from "@/lib/site-data";
+import { breadcrumbJsonLd, jsonLd } from "@/lib/schema";
 
 export const Route = createFileRoute("/demos/$slug")({
   loader: ({ params }) => {
@@ -15,6 +16,13 @@ export const Route = createFileRoute("/demos/$slug")({
     return {
       meta: [...head.meta, { name: "robots", content: "noindex, follow" }],
       links: head.links,
+      scripts: [
+        jsonLd(breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Example designs", path: "/demos" },
+          { name: loaderData.trade, path: `/demos/${loaderData.slug}` },
+        ])),
+      ],
     };
   },
   component: DemoPage,

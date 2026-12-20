@@ -1,10 +1,11 @@
 ---
 title: Questions to ask a web designer in Mansfield or Nottingham before you pay a deposit
 seoTitle: Questions to ask a web designer in Mansfield | WholeLottaSites
-description: Questions to ask a web designer in Mansfield before you pay a deposit: who owns the domain, the total price, and when a refund still applies.
+description: "Questions to ask a web designer in Mansfield before you pay a deposit: who owns the domain, the total price, and when a refund still applies."
 date: 2026-11-21
 keyword: questions to ask a web designer in Mansfield
 slug: questions-to-ask-a-web-designer-mansfield
+answer: "Questions to ask a web designer in Mansfield before you pay a deposit: who owns the domain, the total price, and when a refund still applies. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A plumber in Mansfield, or a shop owner in Nottingham, is often asked to pay before a page of their own site exists. Questions to ask a web designer in Mansfield at that point are about the money, the domain, and what you can still walk away from. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire.
@@ -25,13 +26,13 @@ Trade pages to compare with the quote are [websites for plumbers](/websites-for/
 
 ## The price, in the same words as the pricing page
 
-If this post and the live pages disagree, use [pricing](/pricing/) and the [founding client offer](/founding-offer/).
+If this post and the live pages disagree, use [pricing](/pricing/) and the [business website price](/founding-offer/).
 
-The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 including VAT), or £50 a month including VAT for 12 months (£600 total, £41.67 + VAT a month). In return I ask for an honest Google review, which I don’t write, and permission to show the site once it is live. The monthly price is not finance or credit.
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t write reviews. The monthly price is not finance or credit.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Pay monthly includes 12 months of Essential care, normally £25 a month. After that the site is yours. Paying once, care is free for 3 months. Care after that is optional: Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or a full handover. A fix does not include care. Launch is within 7 days of receiving your content. Google Business Profile setup is included, or £149 on its own. You stay the owner. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+The first year of hosting is included, and so is the first year of a standard low-cost domain, in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional, and it is not included in the monthly payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Paying once, care stays optional, from £45 a month, or a full handover. A fix does not include care. Launch is within 7 days of receiving your content. Google Business Profile setup is £195, and it is not included in the website price. You stay the owner. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
-One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [£50 + VAT website mini-fix](/website-mini-fix/), £60 including VAT. Mansfield and Nottingham are in that area. We agree the one fix first. Several faults are usually £150–£400 after a free audit. Larger builds are quoted from around £1,200, and I say which before you pay. See [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
+One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [website fix from £150](/website-mini-fix/), from £150. Mansfield and Nottingham are in that area. We agree the one fix first. Several faults are from £150 after a free audit. Larger builds start from £1,950, and I say which before you pay. See [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
 
 ## Questions to ask a web designer in Nottingham about ownership
 
@@ -49,9 +50,9 @@ Ask what you can open first, what the deposit is and when it comes back, the tot
 **Do you publish a deposit amount in pounds?**
 No. You pay the deposit to start. There are no free mock-ups for unpaid leads. If the homepage design still isn’t right after reasonable revisions, the deposit comes back in full, before any further work. That refund ends once you approve the homepage design.
 
-**Is £50 + VAT a deposit on a new website?**
-No. It is one agreed fix on a live East Midlands site, £60 including VAT. A new site is the founding price. A wider rescue is usually £150–£400 after a free audit.
+**Is from £150 a deposit on a new website?**
+No. It is one agreed fix on a live East Midlands site, from £150. A new site is the website price. A wider rescue is from £150 after a free audit.
 
 ## If you want the site built
 
-Send the business name, the towns you cover and the work you do through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483. The price is on the [founding client offer](/founding-offer/). Look at the [portfolio](/portfolio/) before a deposit. A design for your business starts after it.
+Send the business name, the towns you cover and the work you do through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483. The price is on the [business website price](/founding-offer/). Look at the [portfolio](/portfolio/) before a deposit. A design for your business starts after it.

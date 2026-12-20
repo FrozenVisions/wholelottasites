@@ -1,10 +1,11 @@
 ---
-title: What to put on a takeaway website: menu, ordering and allergens
+title: "What to put on a takeaway website: menu, ordering and allergens"
 seoTitle: What to put on a takeaway website | WholeLottaSites
-description: What to put on a takeaway website: a menu in real text, opening hours, the delivery area, how to order, and how to ask about allergens.
+description: "What to put on a takeaway website: a menu in real text, opening hours, the delivery area, how to order, and how to ask about allergens."
 date: 2026-11-27
 keyword: what to put on a takeaway website
 slug: takeaway-website-pages
+answer: "What to put on a takeaway website: a menu in real text, opening hours, the delivery area, how to order, and how to ask about allergens. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to put on a takeaway website is a short list. Someone in Mansfield, Nottingham or another East Midlands town is on a phone, and they want the menu, the hours, the delivery area and a way to order. I’m Chris Faulkes, a web designer in Mansfield.
@@ -59,14 +60,25 @@ The menu and the order control have to work under a thumb. Use HTTPS. If the liv
 
 ## What you would pay
 
-If these figures and the live pages ever differ, trust [pricing](/pricing/) and the [founding client offer](/founding-offer/).
+If these figures and the live pages ever differ, trust [pricing](/pricing/) and the [business website price](/founding-offer/).
 
-The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The £600 includes 12 months of Essential care, normally £25 a month. The site is then yours. You can stay on Essential at £25, Growth at £50 or Pro at £75 a month, or leave. The monthly price is not finance or credit. That offer asks for an honest Google review, which I don’t write, and permission to show the site.
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). Care is optional, and it is not included in the monthly payments. The site is then yours. You can stay on Essential £45, Growth £85 or Pro £145 a month, or leave. The monthly price is not finance or credit. I don’t write reviews.
 
-Pay once and care is optional: 3 months free, then from £25 a month. Hosting and a standard domain, registered in your name, are included for the first year. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client goes live within 7 days of the content arriving. No ranking, and no promise of orders.
+Pay once and care is optional, from £45 a month. Hosting and a standard domain, registered in your name, are included for the first year. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site goes live within 7 days of the content arriving. No ranking, and no promise of orders.
 
-One fix on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [website mini-fix](/website-mini-fix/) at £50 + VAT (£60 inc VAT). Mansfield and Nottingham are in that area.
+One fix on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [website mini-fix](/website-mini-fix/) at from £150. Mansfield and Nottingham are in that area.
 
 ## What to send
 
 Send the shop name, the town, the menu, the hours, the delivery area and how orders come in. Use the [contact form](/contact/), or [start your site](/start/). Email chris@wholelottasites.co.uk or call 07517 214483.
+
+## Quick answers
+
+**What to put on a takeaway website: menu, ordering and allergens?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

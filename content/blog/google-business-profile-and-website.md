@@ -1,10 +1,11 @@
 ---
 title: Your Google Business Profile and your website
 seoTitle: Google Business Profile and website | WholeLottaSites
-description: How a Google Business Profile and website should match: name, phone, hours and a working link. What £149 covers, and when a £50 + VAT fix is enough.
+description: "How a Google Business Profile and website should match: name, phone, hours and a working link. What £195 covers, and when a from £150 fix is enough."
 date: 2026-11-19
 keyword: google business profile and website
 slug: google-business-profile-and-website
+answer: "How a Google Business Profile and website should match: name, phone, hours and a working link. What £195 covers, and when a from £150 fix is enough. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A Google Business Profile and website should tell the same story. The panel on Google shows the hours, the map pin and the photos. The website is where someone checks the work, the towns you cover and how to reach you. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. You can do this check on your phone. I don’t promise a position on Google or on Maps, and I don’t promise a number of leads.
@@ -33,7 +34,7 @@ The Google Business Profile website link is what people tap. Check four things.
 - It can be read on a phone without pinching. If people have to zoom to find the number, start with [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/).
 - It is your site. A Facebook or Instagram page can sit beside a website. It is a poor stand-in once you have a domain of your own.
 
-A missing link is one concrete fault. On a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, that single job can be the [£50 + VAT website mini-fix](/website-mini-fix/), which is £60 including VAT. That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the fix before I start. The same price covers one of these: a missing website link, a broken form, a mobile layout, speed, or an SSL or redirect mess. A wider rescue, after a free audit that lists 3 to 5 issues, is usually £150–£400.
+A missing link is one concrete fault. On a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, that single job can be the [website fix from £150](/website-mini-fix/), which is from £150. That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the fix before I start. The same price covers one of these: a missing website link, a broken form, a mobile layout, speed, or an SSL or redirect mess. A wider rescue, after a free audit that lists 3 to 5 issues, is from £150.
 
 ## Hours, services and the pages
 
@@ -57,12 +58,12 @@ You stay the Google owner. If I work on the listing, I am added as a manager, an
 
 These figures are the ones on [pricing](/pricing/).
 
-- **£149, on its own.** Setup of a new listing, or a fix of one you already have: categories, services, opening hours, service area, a plain-English description, photos you supply, the website link checked so it opens, one basic post, and the name, address and phone matched to the website. Optional monthly management is £99–£150, for posts, review replies in your voice, a photo refresh, and a short note on Insights. Stop when you want.
-- **Included with a founding website.** The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 including VAT), or £50 a month including VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. The same offer is on the [founding client offer](/founding-offer/).
-- **£50 + VAT.** The East Midlands mini-fix, when the live site needs one agreed fix, such as the missing link.
-- **Care, if you want a monthly look.** Essential is £25 a month: hosting and the domain kept paid, updates, backups, small changes and fixes. No blog posts. Growth is £50 a month: everything in Essential, plus 4 SEO blog posts a month and a monthly Google Business Profile post. Pro is £75 a month: 8 SEO blog posts a month instead of 4. Pay monthly includes Essential care for the 12 months you pay, normally £25 a month. Paying once, care is 3 months free, then optional from £25 a month. Posts can help a site grow on Google over time. They are not a promise of rankings, traffic or leads. See [what monthly website care includes](/blog/monthly-website-care/).
+- **£195, on its own.** Setup of a new listing, or a fix of one you already have: categories, services, opening hours, service area, a plain-English description, photos you supply, the website link checked so it opens, one basic post, and the name, address and phone matched to the website. Optional monthly management is £125 a month, for posts, review replies in your voice, a photo refresh, and a short note on Insights. Stop when you want.
+- **A business website.** A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). Setup of the Google listing is £195, and it is not included in that price. The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave it. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. The same offer is on the [business website price](/founding-offer/).
+- **from £150.** The East Midlands mini-fix, when the live site needs one agreed fix, such as the missing link.
+- **Care, if you want a monthly look.** Essential is £45 a month: hosting and the domain kept paid, updates, backups, small changes and fixes. No blog posts. Growth is £85 a month: everything in Essential, plus 4 SEO blog posts a month and a monthly Google Business Profile post. Pro is £145 a month: 8 SEO blog posts a month instead of 4. Care is optional, and it is not included in the monthly website payments. Paying once, care is optional, then optional from £45 a month. Posts can help a site grow on Google over time. They are not a promise of rankings, traffic or leads. See [what monthly website care includes](/blog/monthly-website-care/).
 
-A larger build, such as a shop with stock and shipping, is quoted from around £1,200.
+A larger build, such as a shop with stock and shipping, starts from £1,950.
 
 ## A short check before you enquire
 
@@ -82,11 +83,11 @@ No. I can’t promise that, and nobody honestly can. The work is a complete prof
 **Who should own the Google Business Profile?**
 You. A designer can be a manager. They do not need your Google password, and they should not own the profile.
 
-**What does £149 cover, and when is £50 + VAT enough?**
-£149 is setup or a fix of the listing. The same setup is included with a founding website. £50 + VAT (£60 including VAT) is one agreed fix on a live East Midlands site, such as a missing website link. Optional management of the listing is £99–£150 a month.
+**What does £195 cover, and when is from £150 enough?**
+£195 is setup or a fix of the listing. The same setup is not included in the website price. from £150 is one agreed fix on a live East Midlands site, such as a missing website link. Optional management of the listing is £125 a month.
 
 ## If you want them checked together
 
 Send the business name and the website address, if you have one. Use the [contact form](/contact/#gbp) and say whether you need the listing, a new site, or one fix. Email chris@wholelottasites.co.uk or call 07517 214483.
 
-If you are starting from nothing, the [founding client offer](/founding-offer/) includes the website and the profile setup. Before any deposit, look at the [portfolio](/portfolio/): [wholelottavinyl.com](https://www.wholelottavinyl.com), [safeplate.org.uk](https://safeplate.org.uk) and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). I am not attaching a ranking, a number of visits, or any result to them. A design for your business starts after the deposit.
+If you are starting from nothing, the [business website price](/founding-offer/) covers the website. Google Business Profile setup is £195 on its own. Before any deposit, look at the [portfolio](/portfolio/): [wholelottavinyl.com](https://www.wholelottavinyl.com), [safeplate.org.uk](https://safeplate.org.uk) and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). I am not attaching a ranking, a number of visits, or any result to them. A design for your business starts after the deposit.

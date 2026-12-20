@@ -5,6 +5,7 @@ description: A brochure website for a shop sets out hours, what you stock, photo
 date: 2026-11-13
 keyword: brochure website for a shop
 slug: brochure-website-for-a-shop
+answer: "A brochure website for a shop sets out hours, what you stock, photos, the address and a way to call, without a basket or live stock. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A brochure website for a shop is a page a customer reads before they travel. It is not a checkout. It says when you are open, what you stock, where the door is, and how to ask. I’m Chris Faulkes, a web designer in Mansfield. This is for an independent shop. I don’t run one, and I won’t invent a range or a review.
@@ -39,19 +40,19 @@ A shop website needs one next step on the home page: call, visit, or ask.
 
 ## The Google listing, linked both ways
 
-Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the brochure site, and put the website on the profile. The name, address, phone and hours should match. You stay the owner. Setup or a fix is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/).
+Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the brochure site, and put the website on the profile. The name, address, phone and hours should match. You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/).
 
 ## Read it on a phone
 
 Read the pages on your phone before you share the address. The hours, the address and the number should be readable without pinching, and the number should dial. Serve the site over HTTPS.
 
-If a site you already have fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/) and [mobile friendly website](/mobile-friendly-website/). One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT), a short audit and one agreed fix. A wider repair is usually £150–£400 after a free audit.
+If a site you already have fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/) and [mobile friendly website](/mobile-friendly-website/). One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): from £150, a short audit and one agreed fix. A wider repair is from £150 after a free audit.
 
 ## When you do not need a basket
 
 If people pay at the till, say “We don’t sell online.” That is more useful than a button that goes nowhere. A few payment links, for a deposit or a small set of products, can wait until you have your own Stripe account. You set Stripe up. I connect the links. The card machine stays with your current provider. A marketplace listing can stay too. It is not a stand-in for the hours and the address.
 
-A large catalogue, with sizes, stock levels and postage, is a different job, quoted from around £1,200. I’ll say so before you pay. Add it only if you will pack the orders, keep the stock figure honest when the same item sells in the shop that day, and handle returns. If not, keep the brochure.
+A large catalogue, with sizes, stock levels and postage, is a different job, from £1,950. I’ll say so before you pay. Add it only if you will pack the orders, keep the stock figure honest when the same item sells in the shop that day, and handle returns. If not, keep the brochure.
 
 ## Before you publish
 
@@ -65,8 +66,19 @@ A large catalogue, with sizes, stock levels and postage, is a different job, quo
 
 ## What it costs
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). It’s for the first 20 clients, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year.
+A new small-business website is the business website price on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year.
 
-That is the build: the pages, a title and description on each one, and a layout that works on a phone. It is not a promise of a Google position or of visits. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month (Essential £25, Growth £50 or Pro £75, or £250, £500 or £750 a year (pay 10 months, get 12)), or a full handover. The rest is on the [founding client offer](/founding-offer/).
+That is the build: the pages, a title and description on each one, and a layout that works on a phone. It is not a promise of a Google position or of visits. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month (Essential £45, Growth £85 or Pro £145, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or a full handover. The rest is on the [pricing](/pricing/) page.
 
 Send the shop name, the town, what you stock and the hours on the [contact form](/contact/). Say whether you want the brochure only, or a few payment links as well. A design for your shop starts after the deposit.
+
+## Quick answers
+
+**A brochure website for a shop?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

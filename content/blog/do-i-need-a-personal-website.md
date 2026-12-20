@@ -5,6 +5,7 @@ description: Do I need a personal website? When a page in your own name is worth
 date: 2026-11-03
 keyword: do I need a personal website
 slug: do-i-need-a-personal-website
+answer: "Do I need a personal website? When a page in your own name is worth having, when a social profile is enough, and what that short page should say. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 “Do I need a personal website?” is what people type when someone has their name and nowhere useful to send them. You need one when they look you up and the page they land on is not yours. LinkedIn, Instagram or a mention on someone else’s site can still help. None of them is an address you control. If nobody is looking you up, and you do not want them to, you can wait.
@@ -34,20 +35,31 @@ One page is often enough, and it is shorter than [what a small business website 
 
 Read it on a phone before you send the link. I can’t promise where it will appear on Google.
 
-A personal page is not a Google Business Profile. If you are not trading, you usually do not need one. If you are, the name and phone should match the site. Setup or a fix is £149 on its own, and it is included with a founding website. You stay the owner. Optional management is £99–£150 a month. The detail is on the [Google Business Profile](/google-business-profile/) page. I don’t promise a position on Maps, and I won’t write reviews.
+A personal page is not a Google Business Profile. If you are not trading, you usually do not need one. If you are, the name and phone should match the site. Setup or a fix is £195, and it is not included in the website price. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page. I don’t promise a position on Maps, and I won’t write reviews.
 
 ## If a page already exists and fails
 
 Old personal sites often fail a simple test. The words are inside a picture, the form does not arrive, the browser says the connection is not secure, or you have to pinch to read it.
 
-One concrete fault on a live East Midlands site can be the [£50 + VAT mini-fix](/website-mini-fix/). It covers Nottinghamshire, including Mansfield, plus Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is one fix, not a new website. If several things are wrong, a rescue after a free audit is usually £150–£400. If the old page will not stay usable, the honest job is a new site, and I will say which before you pay. There is a longer note if the site is [not mobile friendly](/blog/website-not-mobile-friendly/).
+One concrete fault on a live East Midlands site can be the [fix from £150](/website-mini-fix/). It covers Nottinghamshire, including Mansfield, plus Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is one fix, not a new website. If several things are wrong, a rescue after a free audit is from £150. If the old page will not stay usable, the honest job is a new site, and I will say which before you pay. There is a longer note if the site is [not mobile friendly](/blog/website-not-mobile-friendly/).
 
 ## What it costs if you go ahead
 
-The founding client offer is a small site for £200 + VAT one-off, which is £240 including VAT, or £50 a month including VAT for 12 months. That is £600 in total, and £41.67 + VAT a month. It is not interest, not finance and not a credit agreement. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+The business website price is a small site for £950 one-off, which is £950, or £95 a month for 12 months. That is £1,140 in total, and £95 a month. It is not interest, not finance and not a credit agreement. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.
 
-It is for the first 20 clients, because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review. The same figures are on [pricing](/pricing/) and the [founding client offer](/founding-offer/). The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once includes 3 free months of care, then optional website care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. A larger job, such as a shop with stock and shipping, is quoted from around £1,200, and I say so before you pay. None of this is a promise of a Google position or of enquiries.
+I don’t write reviews. The same figures are on [pricing](/pricing/) and the [business website price](/founding-offer/). The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. A larger job, such as a shop with stock and shipping, starts from £1,950, and I say so before you pay. None of this is a promise of a Google position or of enquiries.
 
 Look at the [portfolio](/portfolio/) before you enquire. It includes wholelottavinyl.com, safeplate.org.uk, mcdecoratingni.co.uk, vinylbuyback.co.uk and The Sticky Service. WLV Outlet is in progress. I am not attaching a result or a number of visits to any of them. A design for you starts after the deposit.
 
 Use the [contact form](/contact/#mockup-form), email chris@wholelottasites.co.uk or call 07517 214483. Say it is a personal site, and whether the domain should be your name.
+
+## Quick answers
+
+**Do you need a personal website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

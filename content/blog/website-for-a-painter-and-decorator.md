@@ -5,6 +5,7 @@ description: A website for a painter and decorator needs your services, the town
 date: 2026-12-05
 keyword: website for a painter and decorator
 slug: website-for-a-painter-and-decorator
+answer: "A website for a painter and decorator needs your services, the towns you cover, real before-and-after photos, a quote form and click-to-call. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A website for a painter and decorator has one job before you open a tin. Someone in Mansfield, Nottingham, Derby, Leicester, Lincoln or Chesterfield is on a phone, trying to see a neat finish, whether you cover their town, and how to call or ask for a quote. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. I’m not a decorator. The page should not pretend to be your firm.
@@ -53,13 +54,13 @@ The quote form should ask for a name, a phone number or email, the town or postc
 
 Put the number in real text on every page, large enough to tap. That is the click-to-call. A number inside a logo, or in a photo of the van, cannot be dialled. Keep it above the form, and state the hours you will answer, if you have set hours. The visible number and the link must be the same number. How to set that link is in [a click to call website button](/blog/click-to-call-website/).
 
-Link to Google reviews you already have, under the same business name as the website. I don’t write reviews, and I don’t paste them onto the site. If you have none yet, leave that block off. A founding-client website includes a review starter pack: a QR code, plus review-request text and email scripts. Digital only. Ask the customer after the job, and only if they are willing.
+Link to Google reviews you already have, under the same business name as the website. I don’t write reviews, and I don’t paste them onto the site. If you have none yet, leave that block off. Ask the customer after the job, and only if they are willing.
 
 ## Google Business Profile basics
 
 Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. The link should open your site on https, not a Facebook page and not an old address. Services on the listing should be jobs you actually take. Photos should be your own work, with the same permission as the gallery.
 
-You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup is free with a founding-client website. On its own, setup or a fix is £149. Optional monthly management is £99–£150. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 ## Read it on a phone, and keep it quick
 
@@ -88,13 +89,13 @@ If any answer is no, fix that line before you worry about a new colour.
 
 If this post and the live pages disagree, use [pricing](/pricing/). The figures below are the ones on that page, checked on 5 December 2026.
 
-The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review. The £50 a month pays for the website. It is not finance or credit. The £600 includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Firms that need lots of pages or extra features are quoted from around £1,200.
+The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t write the review. The £95 a month pays for the website. It is not finance or credit. Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Firms that need lots of pages or extra features start from £1,950.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client launches within 7 days of receiving the content. We tweak until you’re happy before launch. Google Business Profile setup is included. On its own it is £149. Cheap, and built to last: clear pages, fast pages, a mobile-first layout, HTTPS, and a form that reaches you. That is the build. It is not a ranking. I don’t promise a Google position or a number of leads.
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site launches within 7 days of receiving the content. We tweak until you’re happy before launch. Google Business Profile setup is £195, and it is not included in the website price. On its own it is £195. Cheap, and built to last: clear pages, fast pages, a mobile-first layout, HTTPS, and a form that reaches you. That is the build. It is not a ranking. I don’t promise a Google position or a number of leads.
 
-On the one-off price, care is free for 3 months, then optional at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Essential keeps hosting and the domain paid, with updates, backups and small changes such as a new photo, up to 30 minutes a month. No blog posts. Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done. See [what monthly website care actually includes](/blog/monthly-website-care/).
+Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Essential keeps hosting and the domain paid, with updates, backups and small changes such as a new photo, up to 30 minutes a month. No blog posts. Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done. See [what monthly website care actually includes](/blog/monthly-website-care/).
 
-One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at £50 + VAT (£60 inc VAT). That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the one fix first. It is not a new website. A wider rescue is usually £150–£400 after a free audit.
+One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at from £150. That area includes Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield. We agree the one fix first. It is not a new website. A wider rescue is from £150 after a free audit.
 
 Send the business name, the towns and the jobs through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483.
 
@@ -109,5 +110,5 @@ No. Name the towns you will travel to, such as Mansfield, Nottingham, Derby, Lei
 **Will this put the business at the top of Google?**
 No. I don’t promise a Google position or a number of leads.
 
-**What does the founding price include?**
-For the first 20 clients, £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). That includes the first year of hosting and a standard domain, free Google Business Profile setup, and, if you pay once, 3 months free care. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+**What does the website price include?**
+For clients, £950 one-off, or £95 a month for 12 months (£1,140 total). That includes the first year of hosting and a standard domain, Google Business Profile setup at £195, and, if you pay once, optional care. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.

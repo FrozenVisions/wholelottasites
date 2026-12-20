@@ -5,6 +5,7 @@ description: If your website is not mobile friendly, check it on a real phone, f
 date: 2026-10-30
 keyword: website not mobile friendly
 slug: website-not-mobile-friendly
+answer: "If your website is not mobile friendly, check it on a real phone, fix what you can edit, and choose one repair or a new site. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 If your website is not mobile friendly, a customer on a phone has to pinch, zoom or scroll sideways to read it, or cannot tap the number to call you. I’m Chris Faulkes, a web designer in Mansfield, in the East Midlands. The checks below find the fault. I can’t promise a number of enquiries, or a position on Google.
@@ -37,13 +38,13 @@ Keep one website. A second phone-only address means two copies of the hours and 
 
 ## Decide which job it is
 
-**One concrete fix, in the East Midlands.** The site is live, and the fault is one layout problem: the number cannot be tapped, one section overflows, or the menu does not open. That can be the [East Midlands £50 + VAT website mini-fix](/website-mini-fix/), a short audit and that one fix, for Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. Mansfield is in Nottinghamshire, so a site here qualifies. A business outside those counties does not.
+**One concrete fix, in the East Midlands.** The site is live, and the fault is one layout problem: the number cannot be tapped, one section overflows, or the menu does not open. That can be the [East Midlands website fix from £150](/website-mini-fix/), a short audit and that one fix, for Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. Mansfield is in Nottinghamshire, so a site here qualifies. A business outside those counties does not.
 
-**A wider repair that will hold.** Several things fail, and the pages are still worth keeping. Send the address for a [free fix audit](/contact/#fix-audit). A typical website fix is £150–£400 after that audit, and you see the issues before you agree. A second look, on its own, costs nothing.
+**A wider repair that will hold.** Several things fail, and the pages are still worth keeping. Send the address for a [free fix audit](/contact/#fix-audit). A typical website fix is from £150 after that audit, and you see the issues before you agree. A second look, on its own, costs nothing.
 
 **A site that will not stay usable.** The old builder breaks again after each small change. Replace it with a site laid out for a phone first. That is [make my website mobile friendly](/mobile-friendly-website/), and a [website redesign](/website-redesign/) when the words are out of date too. [A website built from scratch](/website-built-from-scratch/) starts from your words and your photos.
 
-If I already look after the site and one section overflows, that edit can sit on optional care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), once any build is paid for.
+If I already look after the site and one section overflows, that edit can sit on optional care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), once any build is paid for.
 
 ## Test it again
 
@@ -53,8 +54,19 @@ Give each page its own title. “Home” does not say what the business does. Ke
 
 ## What a replacement costs
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). It’s for the first 20 clients, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. On the one-off price, care is free for 3 months, then optional at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Bigger projects are quoted from around £1,200. The full offer is on the [founding client offer](/founding-offer/), and the Mansfield note is [how much a website costs in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
+A new small-business website is the business website price on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. That is not a promise of a Google position or of leads. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Bigger projects start from £1,950. The full offer is on the [business website price](/founding-offer/), and the Mansfield note is [how much a website costs in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
 
 ## What to send
 
 [How it works](/how-it-works/) is the route for a new site. For a site you already have, use the [free fix audit](/contact/#fix-audit) and send the address, which checks failed, and whether you can still log in. For a new build, use the [contact form](/contact/#mockup-form). The audit is free. A design starts after the deposit. Look at the [portfolio](/portfolio/) before then.
+
+## Quick answers
+
+**What to do if your website is not mobile friendly?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

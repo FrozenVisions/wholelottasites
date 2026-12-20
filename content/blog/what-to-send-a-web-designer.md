@@ -1,10 +1,11 @@
 ---
 title: What to send a web designer before they start
 seoTitle: What to send a web designer | WholeLottaSites
-description: A checklist of what to send a web designer before work starts: name, towns, your own photos, domain and hours.
+description: "A checklist of what to send a web designer before work starts: name, towns, your own photos, domain and hours."
 date: 2026-11-30
 keyword: what to send a web designer
 slug: what-to-send-a-web-designer
+answer: "A checklist of what to send a web designer before work starts: name, towns, your own photos, domain and hours. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to send a web designer is a short list, not a brand folder. I’m Chris Faulkes, a web designer in Mansfield. This is for an East Midlands small business or trade, such as a plumber, a decorator, a cafe or a shop, about to hire someone. You do not need a finished design.
@@ -31,7 +32,7 @@ What to send a web designer is a short list, not a brand folder. I’m Chris Fau
 
 9. **The domain login, or who registered it.** The address, such as yourbusiness.co.uk, and the company you bought it from, or the email on the account. You, or your company, should stay the registrant. I don’t need to own the domain to build the site. If a previous designer holds it, say so while they still reply. How to pick the name is in [choosing a domain name for a small business](/blog/domain-name-for-a-small-business/).
 
-10. **Google Business Profile access.** You stay the owner. I am added as a manager, and I won’t ask you to hand over the Google account. The same name, phone, hours and website link should appear in both places. Setup is included with a founding website, and it is £149 on its own. I don’t promise a place on Google or on Maps. The comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+10. **Google Business Profile access.** You stay the owner. I am added as a manager, and I won’t ask you to hand over the Google account. The same name, phone, hours and website link should appear in both places. Setup is £195, and it is not included in the website price. I don’t promise a place on Google or on Maps. The comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 11. **Reviews you already have.** A link to reviews on Google, Facebook or a trade directory is enough. I can link to them. I will not write a review, invent a star rating, or paste words from somewhere else as if a customer said them on your site.
 
@@ -51,9 +52,9 @@ You don’t pay inside the form. The next email is a deposit or payment link.
 
 [Start your site](/start/) also says: “You pay the deposit to start. There are no free mock-ups for unpaid leads. If you don’t like the homepage design, and we can’t get it right after reasonable revisions, you get the deposit back in full, before any further work. Once you approve the homepage design, that refund no longer applies.” The deposit is not printed as its own pound figure. Ask for the amount in the same message.
 
-The founding website on [pricing](/pricing/) and the [founding client offer](/founding-offer/) is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. It is for the first 20 clients. In return, an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write that review. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
+The business website on [pricing](/pricing/) and the [business website price](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. I don’t write reviews. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
-If the site is already live and only one thing is wrong, that is a different job. The East Midlands mini-fix, for a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, is £50 + VAT (£60 inc VAT): a short audit and one agreed fix, not a new site. If this post and those pages disagree, use the pages.
+If the site is already live and only one thing is wrong, that is a different job. The East Midlands mini-fix, for a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, is from £150: a short audit and one agreed fix, not a new site. If this post and those pages disagree, use the pages.
 
 I don’t promise a Google position, a number of visits, or a number of leads.
 

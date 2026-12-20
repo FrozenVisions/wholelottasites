@@ -1,10 +1,11 @@
 ---
-title: Web design in Sutton-in-Ashfield: what a small local business site needs (and what it costs)
+title: "Web design in Sutton-in-Ashfield: what a small local business site needs (and what it costs)"
 seoTitle: Web design in Sutton-in-Ashfield | WholeLottaSites
-description: Web design in Sutton-in-Ashfield for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs.
+description: "Web design in Sutton-in-Ashfield for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs."
 date: 2026-12-12
 keyword: web design Sutton-in-Ashfield
 slug: web-design-sutton-in-ashfield
+answer: "Web design in Sutton-in-Ashfield for a small local business: the pages, a phone you can tap, a form that works on a mobile, and what it costs. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 The phrase people type is web design Sutton-in-Ashfield. A small business or a trade there needs a short site: what you do, the places you cover, and a way to call or send a message from a phone. I’m Chris Faulkes, a web designer based in Mansfield, Nottinghamshire. Sutton-in-Ashfield is the next town, in the Ashfield district. I don’t have an office in Sutton-in-Ashfield. The aim is cheap but good, with solid foundations. I don’t promise a Google position, and I don’t promise leads.
@@ -34,7 +35,7 @@ Put the phone number in real text, large enough to tap, on every page. That is c
 
 The form has to work with a thumb: a name, a phone number or email, the town or postcode, and the job, sent to an inbox you open. Fill it in yourself on your phone. If the message lands in spam, or nowhere, fix that first.
 
-If the site is already live, start with the free [website checker](/website-checker/). One agreed fault on a live site is the [£50 + VAT mini-fix](/website-mini-fix/). It is one fix, not a new website.
+If the site is already live, start with the free [website checker](/website-checker/). One agreed fault on a live site is the [fix from £150](/website-mini-fix/). It is one fix, not a new website.
 
 ## Your Google Business Profile, beside the site
 
@@ -56,7 +57,7 @@ Read the first screen on your phone before you publish. The work, the towns and 
 
 Register the address to you, or to your company. A page on someone else’s site can disappear when their rules change. A domain you own is still yours.
 
-With a founding-client website, the first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. From year two you pay the domain renewal and hosting, or monthly care. I don’t need to own the domain to build the site. If someone else holds the login, say so while they still reply.
+With a business website, the first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. From year two you pay the domain renewal and hosting, or monthly care. I don’t need to own the domain to build the site. If someone else holds the login, say so while they still reply.
 
 ## What to send before the build
 
@@ -68,12 +69,23 @@ The longer checklist is [what to send a web designer](/blog/what-to-send-a-web-d
 
 If this post and the live pages disagree, use [pricing](/pricing/). The figures below were checked on 12 December 2026.
 
-The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. The £600 includes 12 months of Essential care. Those first 20 get this price in return for an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review.
+The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly payments. I don’t write the review.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain. From year two you pay the domain renewal and hosting, or monthly care: Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). The £250, £500 and £750 amounts are yearly care. They are not the price of building the site.
+The first year of hosting is included, and so is the first year of a standard low-cost domain. From year two you pay the domain renewal and hosting, or monthly care: Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). The £450, £850 and £1,450 amounts are yearly care. They are not the price of building the site.
 
-I don’t promise a Google position or a number of leads. The same founding price, for Mansfield next door, is in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). A single fix on an existing live site is the [£50 + VAT mini-fix](/website-mini-fix/).
+I don’t promise a Google position or a number of leads. The same website price, for Mansfield next door, is in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/). A single fix on an existing live site is the [fix from £150](/website-mini-fix/).
 
 ## Start here
 
 Send a short note through [start your site](/start/), or use the [contact page](/contact/). You can also email chris@wholelottasites.co.uk or call 07517 214483.
+
+## Quick answers
+
+**Web design in Sutton-in-Ashfield: what a small local business site needs (and what it costs)?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

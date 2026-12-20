@@ -1,10 +1,11 @@
 ---
-title: Wix or a custom website: what a Mansfield business gives up
+title: "Wix or a custom website: what a Mansfield business gives up"
 seoTitle: Wix or a custom website in Mansfield | WholeLottaSites
-description: Wix or a custom website in Mansfield: what you keep, what you give up, and when a DIY builder is the sensible choice.
+description: "Wix or a custom website in Mansfield: what you keep, what you give up, and when a DIY builder is the sensible choice."
 date: 2026-11-23
 keyword: Wix or a custom website in Mansfield
 slug: wix-or-custom-website-mansfield
+answer: "Wix or a custom website in Mansfield: what you keep, what you give up, and when a DIY builder is the sensible choice. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 Wix or a custom website in Mansfield is a choice about who builds the pages, where the site lives, and what you can still take with you later. The same choice faces a trade or a shop in Nottingham, Derby, Leicester, Lincoln or Chesterfield. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire.
@@ -40,7 +41,7 @@ These are the trade-offs of a hosted builder. Read them before you decide.
 
 **The bill.** Connecting your own web address means upgrading to a Wix plan. Check wix.com for the current price, and for what happens if that plan ends. A custom site here is a one-off build, or 12 monthly payments for the build, and then the site is yours. From year two you pay the domain renewal and hosting, or optional monthly care. That is a different bill. The figures are below, and on [pricing](/pricing/).
 
-**Who fixes it.** On Wix, you fix it in the editor, or someone you let into the account does. If you ask me to look at a live Wix site, I audit first. One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at £50 + VAT (£60 inc VAT). Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield are in that area. A wider rescue is usually £150–£400 after a free audit. If a patch will not hold, I’ll say so before you pay. See [how to update an old website](/blog/update-my-old-website/) and [website redesign](/website-redesign/).
+**Who fixes it.** On Wix, you fix it in the editor, or someone you let into the account does. If you ask me to look at a live Wix site, I audit first. One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/) at from £150. Mansfield, Nottingham, Derby, Leicester, Lincoln and Chesterfield are in that area. A wider rescue is from £150 after a free audit. If a patch will not hold, I’ll say so before you pay. See [how to update an old website](/blog/update-my-old-website/) and [website redesign](/website-redesign/).
 
 ## What you give up with a custom site
 
@@ -49,7 +50,7 @@ A custom site has trade-offs too. Know them before you leave a builder you are h
 - A wording change waits on an edit, unless you take the site on yourself or you have care for small text, photo and price changes.
 - You supply the words and the photos. I won’t invent a service, a town, a registration or a review.
 - You pay for the build. A Wix plan is a bill you pay to Wix.
-- You wait for the pages, then you approve them. A founding client launches within 7 days of receiving the content. We tweak until you’re happy before launch.
+- You wait for the pages, then you approve them. A new site launches within 7 days of receiving the content. We tweak until you’re happy before launch.
 
 You spend the time on the business. I spend it on the site. If you enjoy the editor, and you will keep the hours and prices current, stay with Wix.
 
@@ -71,15 +72,15 @@ Copy the words and photos out before you change anything. Check the domain regis
 
 Point the domain at a new site only when that site is ready to open. Until then, leave the Wix address up so customers still land somewhere.
 
-I build the replacement around the work you do, and the towns you actually cover. The shape of those pages, by type of business, is on [websites for small businesses](/websites-for/). The build itself is [a website built from scratch](/website-built-from-scratch/). The founding price is a modest site. A large shop, a booking product or a web app is quoted from around £1,200, and I say which job it is before you pay.
+I build the replacement around the work you do, and the towns you actually cover. The shape of those pages, by type of business, is on [websites for small businesses](/websites-for/). The build itself is [a website built from scratch](/website-built-from-scratch/). The website price is a modest site. A large shop, a booking product or a web app starts from £1,950, and I say which job it is before you pay.
 
 ## What the custom site costs
 
-If this post and the live pages disagree, use [pricing](/pricing/) and the [founding client offer](/founding-offer/). The same figures, written out for Mansfield, are in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
+If this post and the live pages disagree, use [pricing](/pricing/) and the [business website price](/founding-offer/). The same figures, written out for Mansfield, are in [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
 
-The founding client offer, for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. I don’t write the review. The £50 a month pays for the website. It is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t write the review. The £95 a month pays for the website. It is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. On the one-off price, care is free for 3 months, then optional from £25 a month. Google Business Profile setup is included with a founding website. On its own, setup or a fix is £149. You stay the owner. Optional management is £99–£150 a month. I don’t promise a Google position or a number of leads. Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads.
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional from £45 a month. Google Business Profile setup is £195, and it is not included in the website price. On its own, setup or a fix is £195. You stay the owner. Optional management is £125 a month. I don’t promise a Google position or a number of leads. Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads.
 
 Before a deposit, the sample is a site already on the [portfolio](/portfolio/). You pay the deposit to start. There are no free mock-ups for unpaid leads. If you don’t like the homepage design, and we can’t get it right after reasonable revisions, you get the deposit back in full, before any further work. Once you approve the homepage design, that refund no longer applies. See [how it works](/how-it-works/).
 
@@ -99,7 +100,7 @@ Wix’s help says the site has to run on Wix’s servers, and that you can’t h
 Yes. Name the work, the towns you cover, and a phone number in real text. A half-finished template still has that work left to do.
 
 **What does the custom site cost?**
-For the first 20 clients, £200 + VAT one-off (£240 inc VAT), or £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The first year of hosting and a standard domain are included. From year two you pay the domain renewal and hosting, or monthly care.
+For clients, £950 one-off, or £95 a month for 12 months (£1,140 total). The first year of hosting and a standard domain are included. From year two you pay the domain renewal and hosting, or monthly care.
 
 **Will a custom site appear above a Wix site on Google?**
 I don’t promise a Google position or a number of leads. The build is clear pages, a phone-first layout, HTTPS, and a domain in your name.

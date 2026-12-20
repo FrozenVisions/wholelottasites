@@ -5,6 +5,7 @@ description: A personal trainer website needs services, real qualifications, whe
 date: 2026-11-12
 keyword: personal trainer website
 slug: personal-trainer-website
+answer: "A personal trainer website needs services, real qualifications, where you train, a way to book, and prices only if you choose to publish them. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A personal trainer website is the page a new client opens on their phone before they message you. They want the sessions you actually run, whether you can take them on, and a way to ask. I’m Chris Faulkes, a web designer in Mansfield. This is for a self-employed trainer or coach. I don’t write the programmes.
@@ -67,13 +68,13 @@ Answer what people ask before they book, in text, and only with rules you will k
 
 Read the pages on a phone before you share the address. The services, the price or the way to ask, and the button should be readable without pinching. The number should dial. Serve the site over HTTPS, and keep photos to a size that still looks clear. Skip a video that plays on its own. Quick enough to use is the aim. I can’t promise a speed score, or a ranking.
 
-If a site you already have fails on a phone, read [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/). One concrete fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT), a short audit and one fix we agree before I start. A wider repair is usually £150–£400 after a free audit.
+If a site you already have fails on a phone, read [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/). One concrete fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): from £150, a short audit and one fix we agree before I start. A wider repair is from £150 after a free audit.
 
 ## Your Google Business Profile
 
 If clients meet you at a public address, use the same name, address, phone and hours on the website and on your Google Business Profile. Link the website from the profile, and the profile from the website. Point any appointment link at the same booking or enquiry page.
 
-If you have no premises you want on a map, don’t invent a shop front. The website can still name the towns. You stay the owner of the listing. Setup or a fix is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month. I can’t promise where the listing appears. The longer note is [Google Business Profile setup](/google-business-profile/).
+If you have no premises you want on a map, don’t invent a shop front. The website can still name the towns. You stay the owner of the listing. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears. The longer note is [Google Business Profile setup](/google-business-profile/).
 
 ## A checklist before you publish
 
@@ -89,8 +90,19 @@ If you have no premises you want on a map, don’t invent a shop front. The webs
 
 ## What it costs
 
-A new small-business website is the founding client offer on the [pricing](/pricing/) page: £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). It’s for the first 20 clients. I’m building up reviews, so those first 20 get this price, in return for an honest Google review and permission to show the site in the portfolio once it’s live. The monthly price is not finance or credit. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year. See [affordable website monthly payments](/blog/affordable-website-monthly-payments/).
+A new small-business website is the business website price on the [pricing](/pricing/) page: £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. The monthly total is higher because the price is spread over the year. See [affordable website monthly payments](/blog/affordable-website-monthly-payments/).
 
-You are paying for the personal trainer website above: the pages, a title and description on each one, and a layout that works on a phone. That is the build. It is not a promise of a Google position or of enquiries. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional: 3 months free, then from £25 a month (Essential £25, Growth £50 or Pro £75, or £250, £500 or £750 a year (pay 10 months, get 12)), or a full handover. The other bonuses are on the [founding client offer](/founding-offer/).
+You are paying for the personal trainer website above: the pages, a title and description on each one, and a layout that works on a phone. That is the build. It is not a promise of a Google position or of enquiries. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once, care stays optional, from £45 a month (Essential £45, Growth £85 or Pro £145, or £450, £850 or £1,450 a year (pay 10 months, get 12)), or a full handover. The figures are on the [pricing](/pricing/) page.
 
 Send your name, the towns you cover, and whether people book one to one or in a small group, through the [contact form](/contact/#mockup-form). A design for your business starts after the deposit.
+
+## Quick answers
+
+**A website for a personal trainer?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

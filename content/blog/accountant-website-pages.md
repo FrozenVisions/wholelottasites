@@ -1,10 +1,11 @@
 ---
 title: What to put on an accountant’s website
 seoTitle: What to put on an accountant’s website | WholeLottaSites
-description: What to put on an accountant website: who you act for, the services in plain words, how a first meeting works, and a way to get in touch.
+description: "What to put on an accountant website: who you act for, the services in plain words, how a first meeting works, and a way to get in touch."
 date: 2026-12-04
 keyword: what to put on an accountant website
 slug: accountant-website-pages
+answer: "What to put on an accountant website: who you act for, the services in plain words, how a first meeting works, and a way to get in touch. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 What to put on an accountant website is a short list. A sole trader, a landlord or a company director is often on a phone, comparing two or three practices after a recommendation or a search. They need to know who you act for, whether you do their kind of work, and how to start. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. I’m not an accountant. The site will not give tax advice, and it will not pretend to be your practice.
@@ -65,7 +66,7 @@ If your professional body or your supervisor asks you to publish a particular li
 
 A case study is a real engagement you are allowed to describe, in your words. If you cannot name the client, describe the kind of work and leave the name, the logo and any figure off. I will not invent a client, a saving, a quote or a logo. Link to your Google reviews. Don’t paste them onto the site, and don’t ask me to write them.
 
-Use the same practice name on the site, your email and Google. If the practice is a limited company and you want the company number on the page, send the real one. If you work from home and do not want the street published, say so. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month.
+Use the same practice name on the site, your email and Google. If the practice is a limited company and you want the company number on the page, send the real one. If you work from home and do not want the street published, say so. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195, and it is not included in the website price. Optional management is £125 a month.
 
 ## Accountant website pages
 
@@ -77,7 +78,7 @@ Five pages cover what an accountant website needs for most small practices.
 4. **About.** The qualifications you hold, and nothing you have to bluff.
 5. **Contact.** A form, an email you read, and a phone number if you want calls.
 
-A separate fees page is worth adding only when every price on it is one you charge. A blog can wait until you will write it, or until care includes posts. A client login, a document portal, a large library or several languages is quoted from around £1,200. That is not the small-practice site.
+A separate fees page is worth adding only when every price on it is one you charge. A blog can wait until you will write it, or until care includes posts. A client login, a document portal, a large library or several languages starts from £1,950. That is not the small-practice site.
 
 Read the first screen on a phone before you publish. The page should be readable without pinching, over HTTPS. If the current site fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/).
 
@@ -98,13 +99,13 @@ If any answer is no, fix that line before you worry about a new colour or a stoc
 
 Before a design starts, write who you act for, the services, how the first meeting works, and whether you publish fees. The longer list is [what to send a web designer](/blog/what-to-send-a-web-designer/). Sample sites are on the [portfolio](/portfolio/). [How it works](/how-it-works/) runs from those samples to a deposit, then the build. The [pricing](/pricing/) page does not publish a separate deposit figure. The rule is in [how much deposit for a website](/blog/how-much-deposit-for-a-website/). I can meet in Mansfield or elsewhere in Nottinghamshire, or work by phone. That is on [web design in Mansfield](/web-design-mansfield/).
 
-A new small-business website is the [founding client offer](/founding-offer/). On [pricing](/pricing/), checked on 4 December 2026, the first 20 clients pay £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. In return, an honest Google review, which I don’t write, and permission to show the live site. The £600 includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. On the one-off price, care is free for 3 months, then optional at those same prices. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A founding client launches within 7 days of receiving the content. I don’t promise a Google position or a number of enquiries.
+A new small-business website is the [business website price](/founding-offer/). On [pricing](/pricing/), checked on 4 December 2026, clients pay £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly payments. After the 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Care is optional at those same prices. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site launches within 7 days of receiving the content. I don’t promise a Google position or a number of enquiries.
 
-The same care figures are on [what monthly website care actually includes](/blog/monthly-website-care/). Growth is £50 a month and includes 4 SEO blog posts a month. Pro is £75 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done.
+The same care figures are on [what monthly website care actually includes](/blog/monthly-website-care/). Growth is £85 a month and includes 4 SEO blog posts a month. Pro is £145 a month and includes 8. The posts help the site grow on Google over time. They are not a promise of rankings, traffic or leads. On any care plan, changes are made within 3 working days, with a short plain-English note on what was done.
 
 Cheap, and built to last: clear pages, a mobile-first layout, fast pages, HTTPS, and a form that reaches you. That is the build. It is not a ranking.
 
-If you already have a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire and only one thing is broken, that can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT). A wider rescue is usually £150–£400 after a free audit. A small-practice rebuild is the same founding price as a new site.
+If you already have a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire and only one thing is broken, that can be the [website mini-fix](/website-mini-fix/): from £150. A wider rescue is from £150 after a free audit. A small-practice rebuild is the same website price as a new site.
 
 Send who you act for through the [contact form](/contact/#mockup-form).
 
@@ -120,4 +121,4 @@ No. Publish a fee only when it is the one you charge. If it depends on the recor
 No. A case study has to be a real engagement you are allowed to describe. If you cannot name the client, the name and any figure stay off the page.
 
 **Is a client login included?**
-No. A document portal or a client login is quoted separately, from around £1,200. The founding-price site is the five pages above.
+No. A document portal or a client login is quoted separately, from £1,950. The website is the five pages above.

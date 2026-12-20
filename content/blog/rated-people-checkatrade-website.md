@@ -1,10 +1,11 @@
 ---
-title: Rated People is now Checkatrade: does a trade in Mansfield need a website?
+title: "Rated People is now Checkatrade: does a trade in Mansfield need a website?"
 seoTitle: Does a trade in Mansfield need a website? | WholeLottaSites
 description: Does a trade in Mansfield need a website when Rated People leads go to Checkatrade? What your own site still does, and what I could not confirm.
 date: 2026-11-20
 keyword: does a trade in Mansfield need a website
 slug: rated-people-checkatrade-website
+answer: "Does a trade in Mansfield need a website when Rated People leads go to Checkatrade? What your own site still does, and what I could not confirm. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A homeowner in Mansfield still has to decide who to ring. Does a trade in Mansfield need a website for that decision, now that Rated People routes new leads to Checkatrade tradespeople? Yes, if you want a page that stays yours: the jobs you do, the towns you cover, and a number someone can tap. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. This note is about that website. It is not a guide to buying a directory membership.
@@ -48,15 +49,15 @@ Link to reviews you already have. Leave a star rating off the page, and copy a d
 
 ## If the current site is the weak part
 
-One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [£50 + VAT website mini-fix](/website-mini-fix/), £60 including VAT. Mansfield is in that area. We agree the fix first: a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on Google. Several faults are usually £150–£400 after a free audit. If the old site will not stay usable, the job is a new one, and I say which before you pay. The local price note is [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
+One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website fix from £150](/website-mini-fix/), from £150. Mansfield is in that area. We agree the fix first: a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on Google. Several faults are from £150 after a free audit. If the old site will not stay usable, the job is a new one, and I say which before you pay. The local price note is [how much does a website cost in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/).
 
 ## What a new site costs
 
-The figures are the ones on [pricing](/pricing/). The [founding client offer](/founding-offer/), for the first 20 clients, is £200 + VAT one-off (£240 including VAT), or £50 a month including VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price pays for the website. It is not finance or credit. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review, and I don’t promise a Google position or a number of calls.
+The figures are the ones on [pricing](/pricing/). The [business website](/founding-offer/) is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price pays for the website. It is not finance or credit. I don’t write reviews, and I don’t promise a Google position or a number of calls.
 
-The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Local keywords for the trade and the towns are part of the build. They are not a ranking promise. A founding client launches within 7 days of receiving the content.
+The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Local keywords for the trade and the towns are part of the build. They are not a ranking promise. A new site launches within 7 days of receiving the content.
 
-Pay monthly includes 12 months of Essential care, normally £25 a month, while those payments run. After 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. Paying once, care is free for 3 months, then optional from £25 a month. Google Business Profile setup is included. On its own it is £149, and optional management of the listing is £99–£150 a month. Larger builds are quoted from around £1,200. I can meet in Mansfield: [web design in Mansfield](/web-design-mansfield/).
+Care is optional, and it is not included in the monthly payments. After 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Paying once, care is optional, from £45 a month. Google Business Profile setup is £195, and it is not included in the website price. On its own it is £195, and optional management of the listing is £125 a month. Larger builds start from £1,950. I can meet in Mansfield: [web design in Mansfield](/web-design-mansfield/).
 
 ## What I could not confirm
 
@@ -64,7 +65,7 @@ www.checkatrade.com did not load, so this post leaves out Checkatrade’s own me
 
 ## A practical takeaway
 
-Read the terms you are offered before the diary depends on a directory. Put the jobs, the towns and a tappable number on a domain you own, and use that address on the van, the invoice and your Google listing, with the same name and phone in each place. One broken thing on a live Mansfield site can be the £50 + VAT fix. A site that no longer says who you are is a new build, priced before another patch.
+Read the terms you are offered before the diary depends on a directory. Put the jobs, the towns and a tappable number on a domain you own, and use that address on the van, the invoice and your Google listing, with the same name and phone in each place. One broken thing on a live Mansfield site can be the from £150 fix. A site that no longer says who you are is a new build, priced before another patch.
 
 ## Quick answers
 
@@ -82,4 +83,4 @@ No. I don’t promise a Google position or a number of leads. The page is there 
 
 ## If you want the site built
 
-Send the business name, the towns you cover and the jobs you take through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483. The price is on the [founding client offer](/founding-offer/). Before a deposit, look at the [portfolio](/portfolio/). One live site for a decorating firm is [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). I am not attaching a ranking, a visit count or a number of jobs to it. A design for your business starts after the deposit.
+Send the business name, the towns you cover and the jobs you take through the [contact form](/contact/), or email chris@wholelottasites.co.uk, or call 07517 214483. The price is on the [business website price](/founding-offer/). Before a deposit, look at the [portfolio](/portfolio/). One live site for a decorating firm is [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). I am not attaching a ranking, a visit count or a number of jobs to it. A design for your business starts after the deposit.

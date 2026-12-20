@@ -1,10 +1,11 @@
 ---
 title: Finding a web designer in Nottinghamshire
 seoTitle: Web Designer Nottinghamshire | WholeLottaSites
-description: How to find a web designer in Nottinghamshire: what to check, what a small site costs, and when a local Mansfield designer is enough.
+description: "How to find a web designer in Nottinghamshire: what to check, what a small site costs, and when a local Mansfield designer is enough."
 date: 2026-11-04
 keyword: web designer Nottinghamshire
 slug: web-designer-nottinghamshire
+answer: "How to find a web designer in Nottinghamshire: what to check, what a small site costs, and when a local Mansfield designer is enough. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 People type “web designer Nottinghamshire” when they want a person nearby, a clear price, and a site they can send customers to. I’m Chris Faulkes, a web designer in Mansfield. This is how I would choose if I were hiring. If you want to meet in the county, that page is [web designer in Mansfield](/web-design-mansfield/).
@@ -38,22 +39,33 @@ Before a deposit, look at sites that already exist. You pay the deposit to start
 
 ## What a small site costs
 
-The founding client offer is £200 + VAT one-off, which is £240 including VAT, or £50 a month including VAT for 12 months. That is £600 in total, and £41.67 + VAT a month. The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave.
+The business website price is £950 one-off, which is £950, or £95 a month for 12 months. That is £1,140 in total, and £95 a month. The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.
 
-It is for the first 20 clients, because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review, and I don’t publish a counter of how many places are left.
+It is, because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review, and I don’t publish a counter of how many places are left.
 
-You get a small site built from scratch, readable on a phone. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Paying once includes 3 free months of care, then optional website care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Pay monthly includes 12 months of Essential care, normally £25 a month, for as long as those payments run. After the 12 months the site is yours. You can keep care at Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12), or leave. A larger job, such as a shop with stock and shipping, is quoted from around £1,200. None of this is a promise of a Google position or of enquiries.
+You get a small site built from scratch, readable on a phone. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. A larger job, such as a shop with stock and shipping, starts from £1,950. None of this is a promise of a Google position or of enquiries.
 
-The same figures are on [pricing](/pricing/) and the [founding client offer](/founding-offer/). See also [how much a website costs in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/) and [pay monthly websites in Nottingham](/blog/pay-monthly-websites-in-nottingham/).
+The same figures are on [pricing](/pricing/) and the [business website price](/founding-offer/). See also [how much a website costs in Mansfield](/blog/how-much-does-a-website-cost-in-mansfield/) and [pay monthly websites in Nottingham](/blog/pay-monthly-websites-in-nottingham/).
 
 ## A mini-fix, a rescue, or a new site
 
-One concrete fault on a live site can be the [£50 + VAT mini-fix](/website-mini-fix/), which is £60 including VAT. It covers Nottinghamshire, including Mansfield, plus Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is one agreed fix: a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on a Google Business Profile. It is not a redesign.
+One concrete fault on a live site can be the [fix from £150](/website-mini-fix/), which is from £150. It covers Nottinghamshire, including Mansfield, plus Derbyshire, Leicestershire, Lincolnshire and Northamptonshire. It is one agreed fix: a broken form, a mobile layout, speed, an SSL or redirect mess, or a missing website link on a Google Business Profile. It is not a redesign.
 
-If several things are wrong, a rescue after a free audit is usually £150–£400. If the old site will not stay usable, the honest job is a new site at the founding price. I will say which it is before you pay.
+If several things are wrong, a rescue after a free audit is from £150. If the old site will not stay usable, the honest job is a new site at the website price. I will say which it is before you pay.
 
-Google Business Profile setup or a fix is £149 on its own, and it is included with a founding website. You stay the owner. Optional management is £99–£150 a month. The detail is on the [Google Business Profile](/google-business-profile/) page.
+Google Business Profile setup or a fix is £195 on its own, and it is included with a business website. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page.
 
 What belongs on the pages is in [what a small business website needs](/blog/what-a-small-business-website-needs/). For trades in Derby or Leicester, see [do trades in Derby and Leicester need a website](/blog/do-trades-in-derby-and-leicester-need-a-website/). The wider list is [websites for small businesses](/websites-for/).
 
 Use the [contact form](/contact/#mockup-form), email chris@wholelottasites.co.uk or call 07517 214483. Say what the business does, whether a site already exists, and which towns you cover. Look at the portfolio first. A design for your business starts after the deposit.
+
+## Quick answers
+
+**Finding a web designer in Nottinghamshire?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

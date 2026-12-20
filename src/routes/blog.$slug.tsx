@@ -51,6 +51,10 @@ function BlogPostPage() {
           {" · "}
           <time dateTime={post.date}>{formatPostDate(post.date)}</time>
         </p>
+        <p className="mt-6 max-w-3xl rounded-lg border-l-4 border-primary bg-card p-5 text-lg text-foreground">
+          <span className="font-semibold">Short answer. </span>
+          {post.answer}
+        </p>
         <div className="mt-8">
           <Markdown source={post.body} />
         </div>

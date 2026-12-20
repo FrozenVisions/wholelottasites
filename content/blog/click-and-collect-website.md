@@ -5,6 +5,7 @@ description: A click and collect website says what a shop will put aside, when i
 date: 2026-12-02
 keyword: click and collect website
 slug: click-and-collect-website
+answer: "A click and collect website says what a shop will put aside, when it is ready, which door to use, and how the customer pays. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A click and collect website is the page a customer reads before they ask a shop to put something aside. It says what you will hold, how they ask, when it is ready, and which door they use. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. This is for an independent shop that wants people to collect in person. I won’t invent a range, a stock figure or a review.
@@ -33,17 +34,17 @@ Use the name they gave you, and say how you will tell them it is ready: a call, 
 
 Click and collect for a small shop is often one page and a form, not a warehouse. People still pay at the till, or they pay for one or two products through a link. If you don’t post parcels, say “We don’t post orders.” That is more useful than a checkout button that goes nowhere.
 
-A large catalogue, with sizes, a live stock count and postage, is a different job, quoted from around £1,200. I’ll say so before you pay. Add it only if you will keep the stock figure honest when the same item sells in the shop that day, pack anything you do post, and handle returns. A marketplace listing can stay. It does not replace the hours, the door, or the name on the bag.
+A large catalogue, with sizes, a live stock count and postage, is a different job, from £1,950. I’ll say so before you pay. Add it only if you will keep the stock figure honest when the same item sells in the shop that day, pack anything you do post, and handle returns. A marketplace listing can stay. It does not replace the hours, the door, or the name on the bag.
 
 ## Read the click and collect page on a phone
 
 Read the page on your own phone before you share the address. The hours, the address and the number should be readable without pinching, and the number should dial. A number inside a logo will not. Serve the site over HTTPS.
 
-If a site you already have fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/) and [a mobile friendly website](/mobile-friendly-website/). One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT), a short audit and one agreed fix. Mansfield and Nottingham are included. A wider repair is usually £150–£400 after a [free audit](/contact/#fix-audit).
+If a site you already have fails that, see [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/) and [a mobile friendly website](/mobile-friendly-website/). One fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire can be the [website mini-fix](/website-mini-fix/): from £150, a short audit and one agreed fix. Mansfield and Nottingham are included. A wider repair is from £150 after a [free audit](/contact/#fix-audit).
 
 ## Match the listing to the door
 
-Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the site, and put the website on the profile. The name, address, phone and opening hours should match. If collection hours are shorter than the hours the door is open, write that on the site, so nobody arrives when the counter has stopped putting bags aside. You stay the owner. Setup or a fix is £149 on its own, and it is included with a founding website. Optional management is £99–£150 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/) and [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the site, and put the website on the profile. The name, address, phone and opening hours should match. If collection hours are shorter than the hours the door is open, write that on the site, so nobody arrives when the counter has stopped putting bags aside. You stay the owner. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/) and [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 ## When you should not offer collection
 
@@ -66,13 +67,13 @@ If you sell food, use the allergen wording you already give at the counter. If y
 
 Send the shop name, the town, what you will put aside, what you will not, the collection hours, which door, and how people pay. The longer list is [what to send a web designer](/blog/what-to-send-a-web-designer/).
 
-[Start your site](/start/) says a short brief is enough. I read it, then send a deposit or payment link. There is no free mock-up before that. It goes to chris@wholelottasites.co.uk. [Pricing](/pricing/) says a founding client launches within 7 days of receiving the content. These rules are part of that content.
+[Start your site](/start/) says a short brief is enough. I read it, then send a deposit or payment link. There is no free mock-up before that. It goes to chris@wholelottasites.co.uk. [Pricing](/pricing/) says a new site launches within 7 days of receiving the content. These rules are part of that content.
 
-On [pricing](/pricing/), care includes small text changes: up to 30 minutes a month on Essential (£25 a month) and up to 1 hour a month on Growth (£50) and Pro (£75). Or pay for 10 months and get 12 on a care plan: Essential £250 a year, Growth £500 a year or Pro £750 a year. Changes are made within 3 working days, with a short plain-English note. Growth includes 4 blog posts a month and Pro includes 8. Posts can help a site grow on Google over time. That is not a promise of a ranking, visits or leads. Essential includes none.
+On [pricing](/pricing/), care includes small text changes: up to 30 minutes a month on Essential (£45 a month) and up to 1 hour a month on Growth (£85) and Pro (£145). Or pay for 10 months and get 12 on a care plan: Essential £450 a year, Growth £850 a year or Pro £1,450 a year. Changes are made within 3 working days, with a short plain-English note. Growth includes 4 blog posts a month and Pro includes 8. Posts can help a site grow on Google over time. That is not a promise of a ranking, visits or leads. Essential includes none.
 
-These figures are from that page and the [founding client offer](/founding-offer/). If they disagree with this post, use the pages.
+These figures are from that page and the [business website price](/founding-offer/). If they disagree with this post, use the pages.
 
-The founding offer, for the first 20 clients, is £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. In return, an honest Google review, which I don’t write, and permission to show the live site. The £600 includes 12 months of Essential care, normally £25 a month, while the payments run. The site is then yours. You can keep care at the prices above, or leave. Paying once, care is optional: 3 months free, then from £25 a month, or a full handover. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A larger build is quoted from around £1,200. I don’t promise a Google position, visits or leads.
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the website price. After the site is live you can take Essential £45, Growth £85 or Pro £145 a month, or leave it. You can also take a full handover. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A larger build starts from £1,950. I don’t promise a Google position, visits or leads.
 
 ## Quick answers
 
@@ -80,11 +81,11 @@ The founding offer, for the first 20 clients, is £200 + VAT one-off (£240 inc 
 What you will put aside, how to ask, when it is ready, which door to use, the hours, how to pay, and what happens if the customer does not collect.
 
 **Is a click and collect page the same as a full online shop?**
-No. Click and collect for a small shop is usually a page and a form, or a few Stripe payment links from your own account. A large catalogue with live stock and postage is quoted from around £1,200.
+No. Click and collect for a small shop is usually a page and a form, or a few Stripe payment links from your own account. A large catalogue with live stock and postage starts from £1,950.
 
 **Can the form show what is in stock?**
-The form asks the question, and you reply after you check. Live stock levels are not part of the £200 + VAT (£240 inc VAT) site.
+The form asks the question, and you reply after you check. Live stock levels are not part of the £950 site.
 
 ## Send the collection rules
 
-Use [Start your site](/start/), email chris@wholelottasites.co.uk, or call 07517 214483. Prices are on [pricing](/pricing/) and the [founding client offer](/founding-offer/). Sample sites you can open are on the [portfolio](/portfolio/): [wholelottavinyl.com](https://wholelottavinyl.com), [safeplate.org.uk](https://safeplate.org.uk) and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). Opening them is not a count of orders, visits or a place on Google.
+Use [Start your site](/start/), email chris@wholelottasites.co.uk, or call 07517 214483. Prices are on [pricing](/pricing/) and the [business website price](/founding-offer/). Sample sites you can open are on the [portfolio](/portfolio/): [wholelottavinyl.com](https://wholelottavinyl.com), [safeplate.org.uk](https://safeplate.org.uk) and [mcdecoratingni.co.uk](https://mcdecoratingni.co.uk). Opening them is not a count of orders, visits or a place on Google.

@@ -5,6 +5,7 @@ description: A click to call website uses a tel link a phone can dial. Where to 
 date: 2026-12-03
 keyword: click to call website
 slug: click-to-call-website
+answer: "A click to call website uses a tel link a phone can dial. Where to put the button, a sticky bar on mobile, and how to count calls without inventing them. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 A click to call website is one where the phone number is a link. On a mobile, a tap opens the call screen for that number. The person still confirms the call. It does not ring you in the background. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. This is for small East Midlands businesses and trades. I won’t invent a number of calls.
@@ -54,7 +55,7 @@ People can ring from the listing without opening the site, so that number has to
 
 [Google’s help](https://support.google.com/business/answer/16750496?hl=en-GB), read on 3 December 2026, says you add a phone number so customers can reach you directly. You may add a mobile or a landline, not a fax, and you can hide the number. Leave it shown if you want calls from the listing. On a post, [Google’s content policy](https://support.google.com/business/answer/7213077?hl=en-GB) says a Call now button can use the verified profile number, rather than an unverified number typed into the post. I can’t promise that button will show for a given search.
 
-Setup or a fix is £149 on its own, and setup is included with a founding website. You stay the owner. Optional management is £99–£150 a month. See [Google Business Profile setup](/google-business-profile/).
+Setup or a fix is £195 on its own, and setup is not included in the website price. You stay the owner. Optional management is £125 a month. See [Google Business Profile setup](/google-business-profile/).
 
 ## Check it on your phone
 
@@ -67,9 +68,9 @@ Setup or a fix is £149 on its own, and setup is included with a founding websit
 
 ## If the number will not dial
 
-On a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, a number that will not dial can be the one agreed job on the [website mini-fix](/website-mini-fix/): £50 + VAT (£60 inc VAT). Mansfield and Nottingham are included. A wider repair is usually £150–£400 after a [free audit](/contact/#fix-audit).
+On a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire, a number that will not dial can be the one agreed job on the [website mini-fix](/website-mini-fix/): from £150. Mansfield and Nottingham are included. A wider repair is from £150 after a [free audit](/contact/#fix-audit).
 
-A new small site is the [founding client offer](/founding-offer/). On [pricing](/pricing/), the first 20 clients pay £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The monthly price is not finance or credit. In return, an honest Google review, which I don’t write, and permission to show the live site. The £600 includes 12 months of Essential care, normally £25 a month. Paying once, care is optional after 3 free months: Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). The first year of hosting and a standard low-cost domain, registered in your name, are included. Premium domains cost extra. From year two you pay renewal and hosting, or care. I don’t promise a Google position.
+A new small site is the [business website price](/founding-offer/). On [pricing](/pricing/), clients pay £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit. Care is optional, and it is not included in the monthly payments. Paying once, care is optional: Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). The first year of hosting and a standard low-cost domain, registered in your name, are included. Premium domains cost extra. From year two you pay renewal and hosting, or care. I don’t promise a Google position.
 
 ## Quick answers
 
@@ -84,4 +85,4 @@ No. A tap is not a connected call. Calls that reached the handset are in the pho
 
 ## Send the number
 
-Use the [contact page](/contact/), email chris@wholelottasites.co.uk, or call 07517 214483. Prices are on [pricing](/pricing/) and the [founding client offer](/founding-offer/).
+Use the [contact page](/contact/), email chris@wholelottasites.co.uk, or call 07517 214483. Prices are on [pricing](/pricing/) and the [business website price](/founding-offer/).

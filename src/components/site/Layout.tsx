@@ -275,12 +275,11 @@ export function WhatsAppFloat() {
   return (
     <a
       href={CONTACT.whatsappHref}
-      className="fixed right-4 z-40 inline-flex items-center gap-2 rounded-full bg-copper px-4 py-3 text-sm font-semibold text-navy shadow-lg lg:hidden"
+      className="fixed right-4 z-40 inline-flex size-12 items-center justify-center rounded-full bg-copper text-navy shadow-lg lg:hidden"
       style={{ bottom: form ? "max(1rem, env(safe-area-inset-bottom))" : "calc(5.25rem + env(safe-area-inset-bottom))" }}
       aria-label={`WhatsApp ${CONTACT.name} on ${CONTACT.phoneDisplay}`}
     >
       <MessageCircle className="size-5" aria-hidden />
-      WhatsApp
     </a>
   );
 }

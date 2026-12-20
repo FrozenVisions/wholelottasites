@@ -1,10 +1,11 @@
 ---
 title: What an accountant website Nottingham needs for Making Tax Digital clients
 seoTitle: Accountant website Nottingham for Making Tax Digital | WholeLottaSites
-description: Accountant website Nottingham: what a small practice should say to Making Tax Digital clients about who it acts for, software, fees and where it meets.
+description: "Accountant website Nottingham: what a small practice should say to Making Tax Digital clients about who it acts for, software, fees and where it meets."
 date: 2026-12-17
 keyword: accountant website Nottingham
 slug: accountant-website-nottingham
+answer: "Accountant website Nottingham: what a small practice should say to Making Tax Digital clients about who it acts for, software, fees and where it meets. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 Sole traders and landlords around Nottingham are asking accountants about Making Tax Digital for Income Tax, and many search for a local practice before they phone. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire. I’m not an accountant. This is not tax advice. It is what I would put on the practice site so a person can tell whether to call.
@@ -62,3 +63,14 @@ Care is optional and is not in that price. Essential is £45 a month or £450 a 
 A fix starts from £150. A full rebuild starts from £650. Launch is within 7 days of your content arriving. You pay a deposit to start. There are no free mock-ups for unpaid leads. If the homepage is still not right after reasonable revisions, the deposit comes back in full before any further work. Approving the design ends that refund.
 
 Put the phone number in real text, large enough to tap, and use the same number in your email signature. Send who you act for, and whether Making Tax Digital for Income Tax is work you take, through the [contact form](/contact/#mockup-form). Or call 07517 214483.
+
+## Quick answers
+
+**What an accountant website Nottingham needs for Making Tax Digital clients?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

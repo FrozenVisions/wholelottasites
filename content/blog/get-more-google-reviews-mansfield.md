@@ -1,10 +1,11 @@
 ---
 title: How to get more Google reviews for a Mansfield business (without breaking Google’s rules)
 seoTitle: Get more Google reviews Mansfield | WholeLottaSites
-description: How to get more Google reviews for a Mansfield business: ask after the job with a link or QR code, reply to the reviews you get, and stay inside Google’s rules.
+description: "How to get more Google reviews for a Mansfield business: ask after the job with a link or QR code, reply to the reviews you get, and stay inside Google’s rules."
 date: 2026-12-16
 keyword: get more Google reviews Mansfield
 slug: get-more-google-reviews-mansfield
+answer: "How to get more Google reviews for a Mansfield business: ask after the job with a link or QR code, reply to the reviews you get, and stay inside Google’s rules. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 The phrase people type is get more Google reviews Mansfield. If you run a trade or a small business in Mansfield, or elsewhere in the East Midlands, you can ask a customer for a review. You cannot pay for one, and you cannot tell them which star to tap or what to write. I’m Chris Faulkes, a web designer in Mansfield, Nottinghamshire, and I run WholeLottaSites. What follows is from two Google pages I read on 16 December 2026: [Tips to get more reviews](https://support.google.com/business/answer/3474122) and [Prohibited and restricted content](https://support.google.com/contributionpolicy/answer/7400114). I don’t promise a ranking, more calls or more leads, and I don’t promise a number of reviews.
@@ -96,8 +97,19 @@ How the two should match is in [your Google Business Profile and your website](/
 
 ## The link, the QR code and the replies
 
-Setup or a fix of the Google Business Profile is £149, one-off. Optional monthly management is £99–£150. It covers posts, replies to reviews, a photo refresh and a short note on Insights. You stay the Google owner. I don’t promise a ranking.
+Setup or a fix of the Google Business Profile is £195, one-off. Optional monthly management is £125 a month. It covers posts, replies to reviews, a photo refresh and a short note on Insights. You stay the Google owner. I don’t promise a ranking.
 
-A founding-client website is £200 + VAT one-off (£240 inc VAT), or £50 a month inc VAT for 12 months. The founding offer includes a review starter pack: a QR code, plus review-request text and email scripts, and it is digital only. I checked those figures on the live [pricing](/pricing/) page on 16 December 2026. If this post and that page disagree, use the page.
+A business website is £950 one-off, or £95 a month for 12 months. I checked those figures on the live [pricing](/pricing/) page on 16 December 2026. If this post and that page disagree, use the page.
 
 To talk it through, use the [contact page](/contact/) or call 07517 214483.
+
+## Quick answers
+
+**How to get more Google reviews for a Mansfield business (without breaking Google’s rules)?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

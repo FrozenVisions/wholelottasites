@@ -1,10 +1,11 @@
 ---
-title: Freelance web designer Nottingham, or an agency: which suits a small business?
+title: "Freelance web designer Nottingham, or an agency: which suits a small business?"
 seoTitle: Freelance web designer Nottingham or an agency | WholeLottaSites
-description: Freelance web designer Nottingham or an agency: who you speak to, the notice period, illness and holidays, who owns the site, and what year two costs.
+description: "Freelance web designer Nottingham or an agency: who you speak to, the notice period, illness and holidays, who owns the site, and what year two costs."
 date: 2026-12-15
 keyword: freelance web designer Nottingham
 slug: freelance-web-designer-nottingham
+answer: "Freelance web designer Nottingham or an agency: who you speak to, the notice period, illness and holidays, who owns the site, and what year two costs. A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). I don’t promise a Google ranking."
 ---
 
 The phrase people type is freelance web designer Nottingham. A small business is usually choosing between one person and a company with a team. Compare who you speak to, the notice period, what happens if that person is ill or on holiday, who owns the domain and the pages, and what year two costs. I’m Chris Faulkes. I design websites from Mansfield, in Nottinghamshire, and I run WholeLottaSites on my own. The aim is cheap but good, with solid foundations. I don’t promise a Google position, traffic or leads. This post does not name or quote another business.
@@ -37,7 +38,7 @@ Ask a larger firm who covers the site that week, and whether they can change the
 
 The domain for a site I build is registered in your name. I’ll help you point it at the site. You should be able to log in at the registrar.
 
-You stay the owner of your Google Business Profile. WholeLottaSites is added as a manager only, and I don’t ask for the owner password. Setup on its own is £149. It is included with a founding-client website. That is not a promise of a Maps position.
+You stay the owner of your Google Business Profile. WholeLottaSites is added as a manager only, and I don’t ask for the owner password. Setup on its own is £195. It is not included in the website price. That is not a promise of a Maps position.
 
 Your text and photos stay yours. Stop the monthly payments early without paying the balance, and the site comes down: you get that text, those photos and the domain, not a live copy of the build. Pay the balance, or finish the 12 payments, and the site is yours. On the one-off price you can take a full handover. Ask a company whose name is on the registrar, whether you can log in, and whether the pages leave with you.
 
@@ -45,18 +46,18 @@ Your text and photos stay yours. Stop the monthly payments early without paying 
 
 Checked against the live [pricing](/pricing/) page on 15 December 2026. If this post and that page disagree, use the page.
 
-The founding client offer, for the first 20 clients, is a brochure site or a small shop, built from scratch. I don’t publish how many places are left. In return I ask for an honest Google review, which I don’t write, and permission to show the site once it is live.
+The business website price, is a brochure site or a small shop, built from scratch. In return I ask for an honest Google review, which I don’t write, and permission to show the site once it is live.
 
-- **Pay once.** £200 + VAT one-off (£240 inc VAT). Care stays optional: 3 months free, then from £25 a month, or a full handover.
-- **Pay monthly.** £50/month inc VAT for 12 months (£600 total, £41.67 + VAT a month). The £600 includes 12 months of Essential care, normally £25 a month. After that the site is yours. You can keep care or leave.
+- **Pay once.** £950 one-off. Care stays optional, from £45 a month, or a full handover.
+- **Pay monthly.** £95 a month for 12 months (£1,140 total). Care is optional, and it is not included in the monthly payments. After that the site is yours. You can keep care or leave.
 
-£600 including VAT is more than £240 including VAT. The difference is spreading the cost. It is not interest.
+£1,140 is more than £950. The difference is spreading the cost. It is not interest.
 
-Year one includes hosting and a standard low-cost domain in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or care. No hosting-only price is published. Optional care is Essential £25, Growth £50 or Pro £75 a month, or £250, £500 or £750 a year (pay 10 months, get 12). Those yearly amounts are care, not the build. They are stated without a separate VAT line. £50 a month for Growth is not the £50/month build.
+Year one includes hosting and a standard low-cost domain in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or care. No hosting-only price is published. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Those yearly amounts are care, not the build. They are stated without a separate VAT line. £85 a month for Growth is not the £95 a month website payment.
 
-Essential keeps hosting and the domain paid, with updates, backups and up to 30 minutes of small changes. Growth adds 4 blog posts a month and up to 1 hour of changes. Pro has 8 blog posts a month. Nothing is guaranteed. On Essential, year two’s hosting and domain sit inside £25 a month, or £250 for the year. Leave care, and you still pay renewal and hosting, with no separate published figure.
+Essential keeps hosting and the domain paid, with updates, backups and up to 30 minutes of small changes. Growth adds 4 blog posts a month and up to 1 hour of changes. Pro has 8 blog posts a month. Nothing is guaranteed. On Essential, year two’s hosting and domain sit inside £45 a month, or £450 for the year. Leave care, and you still pay renewal and hosting, with no separate published figure.
 
-[Pay monthly websites in Nottingham](/blog/pay-monthly-websites-in-nottingham/) sets out the 12 payments. One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [mini-fix at £50 + VAT](/website-mini-fix/). Nottingham is in that area. It is not a new website.
+[Pay monthly websites in Nottingham](/blog/pay-monthly-websites-in-nottingham/) sets out the 12 payments. One agreed fault on a live site in Nottinghamshire, Derbyshire, Leicestershire, Lincolnshire or Northamptonshire is the [fix from £150](/website-mini-fix/). Nottingham is in that area. It is not a new website.
 
 The build is phone-first, on HTTPS, with a title on each page, a contact form, and your services and towns in text. If the job is larger than a brochure site or a small shop, I will say so before you pay.
 
@@ -76,3 +77,14 @@ Before a deposit, open [wholelottavinyl.com](https://www.wholelottavinyl.com), [
 ## Ask for the price in writing
 
 If this post and the live page disagree, use [pricing](/pricing/). Use the [contact page](/contact/), email chris@wholelottasites.co.uk, or call 07517 214483.
+
+## Quick answers
+
+**Freelance web designer Nottingham, or an agency: which suits a small business?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). The monthly payments are for the website. They are not finance or credit. An online store starts from £1,950. A fix starts from £150. A full rebuild starts from £650. Google Business Profile setup is £195, and ongoing management is £125 a month. Optional care is Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is not included in the website price. The pages still need to say what the business does, where it works, and how to get in touch.
+
+**How much is a business website?**
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). An online store starts from £1,950. The figures are on the [pricing](/pricing/) page.
+
+**Do you promise a Google ranking?**
+No. I don’t promise a position on Google or Maps, and I won’t invent reviews or visit counts.

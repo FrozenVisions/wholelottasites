@@ -77,7 +77,7 @@ A short paragraph is enough: how you like to work, and the jobs you want. Don’
 
 A qualification or an insurance line belongs on the page only when you hold it. If you want insurance mentioned, give me the words. I won’t add a cover amount you didn’t supply.
 
-Use the same name on the site, your email and Google. If you work from home and do not want the street published, say so. A studio address you are happy to publish can go on the page and on the listing, with the same hours. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195 on its own, and it is included with a business website. Optional management is £125 a month.
+Use the same name on the site, your email and Google. If you work from home and do not want the street published, say so. A studio address you are happy to publish can go on the page and on the listing, with the same hours. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195, and it is not included in the website price. Optional management is £125 a month.
 
 A quote belongs on the page only when a real client wrote it and agreed you may use it, under the name they agreed. If you cannot name them, leave the quote off. Link to your Google reviews if you have a listing. Don’t paste a star rating onto the site, and don’t borrow a line from another photographer. No reviews yet means no testimonials block. I won’t write one.
 

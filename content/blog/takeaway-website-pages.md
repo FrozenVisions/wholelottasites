@@ -62,7 +62,7 @@ The menu and the order control have to work under a thumb. Use HTTPS. If the liv
 
 If these figures and the live pages ever differ, trust [pricing](/pricing/) and the [business website price](/founding-offer/).
 
-A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). Care is optional, and it is not included in the monthly payments. The site is then yours. You can stay on Essential at £25, Growth at £50 or Pro at £145 a month, or leave. The monthly price is not finance or credit. I don’t write reviews.
+A business website is £950 one-off, or £95 a month for 12 months (£1,140 total). Care is optional, and it is not included in the monthly payments. The site is then yours. You can stay on Essential £45, Growth £85 or Pro £145 a month, or leave. The monthly price is not finance or credit. I don’t write reviews.
 
 Pay once and care is optional, from £45 a month. Hosting and a standard domain, registered in your name, are included for the first year. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. A new site goes live within 7 days of the content arriving. No ranking, and no promise of orders.
 

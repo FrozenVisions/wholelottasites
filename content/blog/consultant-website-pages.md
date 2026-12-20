@@ -38,7 +38,7 @@ A qualification belongs on the page only when you hold it. Don’t add a badge f
 
 A case study is a real engagement you are allowed to describe, in your words. If you cannot name the client, describe the kind of work and leave the name, the logo and any figure off. I will not invent a client, a result, a quote or a logo. Link to your Google reviews. Don’t paste them onto the site.
 
-Use the same name on the site, your email and your [Google Business Profile](/google-business-profile/) if you have one. If you work from home and do not want the street published, say so. You stay the owner. I can’t promise where the listing appears. Setup or a fix of that profile is £195 on its own, and it is included with a business website.
+Use the same name on the site, your email and your [Google Business Profile](/google-business-profile/) if you have one. If you work from home and do not want the street published, say so. You stay the owner. I can’t promise where the listing appears. Setup or a fix of that profile is £195, and it is not included in the website price.
 
 ## Five pages
 

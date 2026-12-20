@@ -107,7 +107,7 @@ Tick a line when you have seen it, not because someone said it was done.
 
 A small-business rebuild is the business website price on [pricing](/pricing/) and the [business website price](/founding-offer/). If this post and those pages disagree, use the pages.
 
-A business website is £950 one-off, or £95 a month for 12 months. I don’t write reviews. If you would rather not leave one, this website price is not the right offer.
+A business website is £950 one-off, or £95 a month for 12 months. I don’t write reviews.
 
 £950 one-off. Or £95 a month for 12 months (£1,140 total). The monthly price is not finance or credit.
 

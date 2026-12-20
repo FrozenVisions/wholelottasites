@@ -74,7 +74,7 @@ If a site you already have fails on a phone, read [what to do if your website is
 
 If clients meet you at a public address, use the same name, address, phone and hours on the website and on your Google Business Profile. Link the website from the profile, and the profile from the website. Point any appointment link at the same booking or enquiry page.
 
-If you have no premises you want on a map, don’t invent a shop front. The website can still name the towns. You stay the owner of the listing. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears. The longer note is [Google Business Profile setup](/google-business-profile/).
+If you have no premises you want on a map, don’t invent a shop front. The website can still name the towns. You stay the owner of the listing. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears. The longer note is [Google Business Profile setup](/google-business-profile/).
 
 ## A checklist before you publish
 

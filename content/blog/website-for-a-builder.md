@@ -39,7 +39,7 @@ Link to Google reviews you already have, under the same business name as the web
 
 The quote form should ask for a name, a phone or email, the town or postcode, the type of work, a rough size, the timescale, and space for plans or photos. Customers can attach drawings or photos. Publish a price only when you will honour it. Most building work is priced after a look, and the page should say that.
 
-Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps.
+Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps.
 
 Read the page on a phone without pinching, on HTTPS. Mention insurance or a scheme only when it is true, and do not imply a team you do not have. I will not invent years in business, a job count, an award or a review.
 

@@ -40,7 +40,7 @@ A shop website needs one next step on the home page: call, visit, or ask.
 
 ## The Google listing, linked both ways
 
-Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the brochure site, and put the website on the profile. The name, address, phone and hours should match. You stay the owner. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/).
+Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the brochure site, and put the website on the profile. The name, address, phone and hours should match. You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/).
 
 ## Read it on a phone
 

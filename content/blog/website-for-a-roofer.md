@@ -42,7 +42,7 @@ Put the number in real text on every page, large enough to tap. That is the clic
 
 The quote form should ask for a name, a phone or email, the town or postcode, the type of work, the timescale, and photos of the roof, the gutter or the ceiling. Publish a price only when you will honour it.
 
-Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps. Mention insurance or an accreditation only when you hold it. Serve the page on HTTPS, and read it on a phone without pinching.
+Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps. Mention insurance or an accreditation only when you hold it. Serve the page on HTTPS, and read it on a phone without pinching.
 
 ## What it costs, and when it can go live
 

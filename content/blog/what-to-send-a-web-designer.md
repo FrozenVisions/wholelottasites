@@ -32,7 +32,7 @@ What to send a web designer is a short list, not a brand folder. I’m Chris Fau
 
 9. **The domain login, or who registered it.** The address, such as yourbusiness.co.uk, and the company you bought it from, or the email on the account. You, or your company, should stay the registrant. I don’t need to own the domain to build the site. If a previous designer holds it, say so while they still reply. How to pick the name is in [choosing a domain name for a small business](/blog/domain-name-for-a-small-business/).
 
-10. **Google Business Profile access.** You stay the owner. I am added as a manager, and I won’t ask you to hand over the Google account. The same name, phone, hours and website link should appear in both places. Setup is included with a business website, and it is £195 on its own. I don’t promise a place on Google or on Maps. The comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+10. **Google Business Profile access.** You stay the owner. I am added as a manager, and I won’t ask you to hand over the Google account. The same name, phone, hours and website link should appear in both places. Setup is £195, and it is not included in the website price. I don’t promise a place on Google or on Maps. The comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 11. **Reviews you already have.** A link to reviews on Google, Facebook or a trade directory is enough. I can link to them. I will not write a review, invent a star rating, or paste words from somewhere else as if a customer said them on your site.
 

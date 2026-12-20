@@ -74,7 +74,7 @@ The quote form should ask for a name, a phone number or email, the town or postc
 
 Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. The link should open your site on https, not a Facebook page and not an old address. Services on the listing should be jobs you actually take. Photos should be your own work, with the same permission as the gallery.
 
-You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 Link to Google reviews you already have, under the same business name as the website. I don’t write reviews, and I don’t paste them onto the site. If you have none yet, leave that block off.
 

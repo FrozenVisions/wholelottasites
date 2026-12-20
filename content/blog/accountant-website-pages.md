@@ -66,7 +66,7 @@ If your professional body or your supervisor asks you to publish a particular li
 
 A case study is a real engagement you are allowed to describe, in your words. If you cannot name the client, describe the kind of work and leave the name, the logo and any figure off. I will not invent a client, a saving, a quote or a logo. Link to your Google reviews. Don’t paste them onto the site, and don’t ask me to write them.
 
-Use the same practice name on the site, your email and Google. If the practice is a limited company and you want the company number on the page, send the real one. If you work from home and do not want the street published, say so. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195 on its own, and it is included with a business website. Optional management is £125 a month.
+Use the same practice name on the site, your email and Google. If the practice is a limited company and you want the company number on the page, send the real one. If you work from home and do not want the street published, say so. You stay the owner of the Google listing. I can’t promise where it appears. Setup or a fix of that profile is £195, and it is not included in the website price. Optional management is £125 a month.
 
 ## Accountant website pages
 

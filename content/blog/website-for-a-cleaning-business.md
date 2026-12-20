@@ -37,7 +37,7 @@ Give the main towns a short page, or a clear section. Skip a town you will not v
 
 ## Google reviews, a tappable number, and the quote form
 
-Use the same name, phone number and area on your Google Business Profile as on the website, and add the website address to the listing. You stay the owner. Setup is free with a business website. See [Google Business Profile](/google-business-profile/). Link the profile when you have Google reviews. I don’t write reviews.
+Use the same name, phone number and area on your Google Business Profile as on the website, and add the website address to the listing. You stay the owner. Setup is £195, and it is not included in the website price. See [Google Business Profile](/google-business-profile/). Link the profile when you have Google reviews. I don’t write reviews.
 
 Put the number in real text on every page, large enough to tap. That is the click-to-call. A number inside a logo cannot be dialled. Keep it above the form.
 

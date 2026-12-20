@@ -55,7 +55,7 @@ Put the number in real text on every page, large enough to tap. That is the clic
 
 The quote form should ask for a name, a phone or email, the town or postcode, whether it is a regular visit or a one-off project, and space for photos of the garden. Customers can attach those photos so you can see the job before you visit.
 
-Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. How the two should match is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/). You stay the owner. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps.
+Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. How the two should match is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/). You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or Maps.
 
 Read the page on a phone without pinching. Garden photos are the heavy part, so they need to be cropped and compressed, or the page is slow to open. Serve the site on HTTPS. If the only fault on a live site is speed, a form that does not arrive, or a layout that has to be pinched, start with [what to do if your website is not mobile friendly](/blog/website-not-mobile-friendly/).
 

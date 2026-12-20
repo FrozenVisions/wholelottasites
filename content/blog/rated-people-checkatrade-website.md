@@ -57,7 +57,7 @@ The figures are the ones on [pricing](/pricing/). The [business website](/foundi
 
 The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Local keywords for the trade and the towns are part of the build. They are not a ranking promise. A new site launches within 7 days of receiving the content.
 
-Pay monthly includes 12 months of Essential care, normally £45 a month, while those payments run. After 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Paying once, care is optional, from £45 a month from £45 a month. Google Business Profile setup is £195, and it is not included in the website price. On its own it is £195, and optional management of the listing is £125 a month. Larger builds start from £1,950. I can meet in Mansfield: [web design in Mansfield](/web-design-mansfield/).
+Care is optional, and it is not included in the monthly payments. After 12 months the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. Paying once, care is optional, from £45 a month. Google Business Profile setup is £195, and it is not included in the website price. On its own it is £195, and optional management of the listing is £125 a month. Larger builds start from £1,950. I can meet in Mansfield: [web design in Mansfield](/web-design-mansfield/).
 
 ## What I could not confirm
 

@@ -35,7 +35,7 @@ One page is often enough, and it is shorter than [what a small business website 
 
 Read it on a phone before you send the link. I can’t promise where it will appear on Google.
 
-A personal page is not a Google Business Profile. If you are not trading, you usually do not need one. If you are, the name and phone should match the site. Setup or a fix is £195 on its own, and it is included with a business website. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page. I don’t promise a position on Maps, and I won’t write reviews.
+A personal page is not a Google Business Profile. If you are not trading, you usually do not need one. If you are, the name and phone should match the site. Setup or a fix is £195, and it is not included in the website price. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page. I don’t promise a position on Maps, and I won’t write reviews.
 
 ## If a page already exists and fails
 

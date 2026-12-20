@@ -41,7 +41,7 @@ Before a deposit, look at sites that already exist. You pay the deposit to start
 
 The business website price is £950 one-off, which is £950, or £95 a month for 12 months. That is £1,140 in total, and £95 a month. The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.
 
-It is, because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t write the review, and I don’t publish a counter of how many places are left.
+I don’t write reviews, and I don’t publish a counter of how many places are left.
 
 You get a small site built from scratch, readable on a phone. The first year of hosting is included, and so is the first year of a standard low-cost domain, registered in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care. Care is optional at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12). Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave. A larger job, such as a shop with stock and shipping, starts from £1,950. None of this is a promise of a Google position or of enquiries.
 
@@ -53,7 +53,7 @@ One concrete fault on a live site can be the [fix from £150](/website-mini-fix/
 
 If several things are wrong, a rescue after a free audit is from £150. If the old site will not stay usable, the honest job is a new site at the website price. I will say which it is before you pay.
 
-Google Business Profile setup or a fix is £195 on its own, and it is included with a business website. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page.
+Google Business Profile setup or a fix is £195, and it is not included in the website price. You stay the owner. Optional management is £125 a month. The detail is on the [Google Business Profile](/google-business-profile/) page.
 
 What belongs on the pages is in [what a small business website needs](/blog/what-a-small-business-website-needs/). For trades in Derby or Leicester, see [do trades in Derby and Leicester need a website](/blog/do-trades-in-derby-and-leicester-need-a-website/). The wider list is [websites for small businesses](/websites-for/).
 

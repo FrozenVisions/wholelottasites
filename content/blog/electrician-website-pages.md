@@ -41,7 +41,7 @@ Say who turns up. A daylight photo of you and the van is enough. Show finished w
 
 If you are in a scheme such as NICEIC or NAPIT, or another you actually belong to, put the name and number in text and link the public register. Do the same for insurance you hold. I will not add a badge you have not earned. Say whether you self-certify domestic work or notify building control, matching where you work. I will not write the regulations for you.
 
-Link your Google reviews. Do not paste borrowed ratings or invented quotes. You stay the owner of the listing. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears.
+Link your Google reviews. Do not paste borrowed ratings or invented quotes. You stay the owner of the listing. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears.
 
 ## Five pages, and a form for quieter jobs
 

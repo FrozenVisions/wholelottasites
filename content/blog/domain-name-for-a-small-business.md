@@ -40,7 +40,7 @@ I help point it at the new site. The account stays yours. For a .uk name the reg
 
 Forward info@yourbusiness.co.uk to an inbox you already read. A separate mailbox is a different product. On a business website, that forwarding is included. It is not a hosted mailbox.
 
-Use the same name, phone number and web address on the site and on your [Google Business Profile](/google-business-profile/). Setup or a fix is £195 on its own, and included with a business website. You stay the owner. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write the reviews.
+Use the same name, phone number and web address on the site and on your [Google Business Profile](/google-business-profile/). Setup or a fix is £195, and it is not included in the website price. You stay the owner. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write the reviews.
 
 ## A name you have already printed
 
@@ -50,7 +50,7 @@ One fault on a live site in Nottinghamshire (including Mansfield), Derbyshire, L
 
 ## What the first year costs
 
-The business website price is. I’m building up reviews, so that price is in return for an honest Google review and permission to show the site once it is live. I don’t write the review.
+The business website price is £950 one-off, or £95 a month for 12 months. I don’t write reviews.
 
 £950 one-off is £950. Or pay £95 a month for 12 months: £1,140 in total, £95 a month. The monthly total is higher because the payments are spread out. It is not interest, not finance and not a credit agreement. Care is optional, and it is not included in the monthly website payments. After 12 payments, the site is yours. You can keep care at Essential £45, Growth £85 or Pro £145 a month, or £450, £850 or £1,450 a year (pay 10 months, get 12), or leave.
 

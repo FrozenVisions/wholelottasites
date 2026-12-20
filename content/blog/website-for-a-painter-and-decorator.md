@@ -60,7 +60,7 @@ Link to Google reviews you already have, under the same business name as the web
 
 Use the same name, phone number and area on your [Google Business Profile](/google-business-profile/) as on the website, and add the website address to the listing. The link should open your site on https, not a Facebook page and not an old address. Services on the listing should be jobs you actually take. Photos should be your own work, with the same permission as the gallery.
 
-You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup is free with a business website. On its own, setup or a fix is £195. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+You stay the owner. If I set the profile up, I am added as a manager. I will not ask for the Google password. Setup or a fix is £195, and it is not included in the website price. Optional monthly management is £125 a month. That is not a promise of a place on Google or on Maps. The longer comparison is in [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 ## Read it on a phone, and keep it quick
 

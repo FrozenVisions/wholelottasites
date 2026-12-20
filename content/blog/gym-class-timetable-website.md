@@ -41,7 +41,7 @@ Put one next step on the home page, beside the timetable and on contact: book a 
 
 State what a trial includes, any induction, what to bring, and whether the floor needs a booking, in the words you already use. I won’t invent a notice period, a freeze rule or an age limit. Publish a membership price only when it is the one you charge.
 
-Put the address in text, with the entrance, parking and any step. Use the same name, address, phone and hours on your Google Business Profile, and link the site and the profile, including any appointment link. I don’t copy reviews across, and I don’t promise a place on Google or on Maps. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is included with a business website, or £195 on its own. You stay the owner. Optional monthly management is £125 a month.
+Put the address in text, with the entrance, parking and any step. Use the same name, address, phone and hours on your Google Business Profile, and link the site and the profile, including any appointment link. I don’t copy reviews across, and I don’t promise a place on Google or on Maps. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is £195, and it is not included in the website price. You stay the owner. Optional monthly management is £125 a month.
 
 ## What to send, and the price
 

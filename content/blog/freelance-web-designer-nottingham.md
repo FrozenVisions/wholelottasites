@@ -46,7 +46,7 @@ Your text and photos stay yours. Stop the monthly payments early without paying 
 
 Checked against the live [pricing](/pricing/) page on 15 December 2026. If this post and that page disagree, use the page.
 
-The business website price, is a brochure site or a small shop, built from scratch. In return I ask for an honest Google review, which I don’t write, and permission to show the site once it is live.
+The business website price is a brochure site or a small shop, built from scratch. I don’t write reviews.
 
 - **Pay once.** £950 one-off. Care stays optional, from £45 a month, or a full handover.
 - **Pay monthly.** £95 a month for 12 months (£1,140 total). Care is optional, and it is not included in the monthly payments. After that the site is yours. You can keep care or leave.

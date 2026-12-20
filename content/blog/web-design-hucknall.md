@@ -41,7 +41,7 @@ A live site can start with the free [website checker](/website-checker/). One ag
 
 Use the same name, phone and area on your [Google Business Profile](/google-business-profile/) as on the site. Match the address and the hours, including market-only days if that is all you trade. Bulwell is in Nottingham. Linby and Papplewick are in Gedling. Leave off anywhere you will not go.
 
-Link the listing to the site on https, not to a Facebook page. You stay the owner. If I help, I am added as a manager, and I won’t ask for the Google password. A match is not a place on Google. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is free with a business website, and £195 on its own.
+Link the listing to the site on https, not to a Facebook page. You stay the owner. If I help, I am added as a manager, and I won’t ask for the Google password. A match is not a place on Google. See [your Google Business Profile and your website](/blog/google-business-profile-and-website/). Setup is £195, and it is not included in the website price.
 
 ## Real photos, and reviews you already have
 

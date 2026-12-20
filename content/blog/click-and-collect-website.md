@@ -44,7 +44,7 @@ If a site you already have fails that, see [what to do if your website is not mo
 
 ## Match the listing to the door
 
-Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the site, and put the website on the profile. The name, address, phone and opening hours should match. If collection hours are shorter than the hours the door is open, write that on the site, so nobody arrives when the counter has stopped putting bags aside. You stay the owner. Setup or a fix is £195 on its own, and it is included with a business website. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/) and [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
+Your Google Business Profile is the panel with the hours, the pin and the photos. Link to it from the site, and put the website on the profile. The name, address, phone and opening hours should match. If collection hours are shorter than the hours the door is open, write that on the site, so nobody arrives when the counter has stopped putting bags aside. You stay the owner. Setup or a fix is £195, and it is not included in the website price. Optional management is £125 a month. I can’t promise where the listing appears, and I won’t write reviews. More is on [Google Business Profile setup](/google-business-profile/) and [your Google Business Profile and your website](/blog/google-business-profile-and-website/).
 
 ## When you should not offer collection
 

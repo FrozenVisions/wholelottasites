@@ -38,7 +38,7 @@ If several things are wrong, a rescue after a free audit is from £150. If the o
 
 The business website price is a full small-business website for £950, £950, or £95 a month for 12 months, £1,140 in total. Local keywords for the trade and the towns are part of the build. So are a mobile-first layout, the first year of hosting, and the first year of a standard low-cost domain in your name. Premium domains cost extra. From year two you pay the domain renewal and hosting, or monthly care.
 
-The price is because I am building up reviews. In return I ask for an honest Google review and permission to show the site once it is live. I don’t promise rankings or a number of calls. A clear site removes reasons for people to give up. It does not manufacture enquiries.
+I don’t write reviews, and I don’t promise rankings or a number of calls. A clear site removes reasons for people to give up. It does not manufacture enquiries.
 
 The details, the steps and the questions are on the [business website price](/founding-offer/). If you are in Derby, Leicester, or on the roads between them and Mansfield, say which towns you cover when you get in touch. Email chris@wholelottasites.co.uk or call 07517 214483. Look at the [portfolio](/portfolio/) first. A design for your business starts after the deposit, not before.
 

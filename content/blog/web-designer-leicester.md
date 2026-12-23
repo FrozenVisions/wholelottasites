@@ -1,5 +1,5 @@
 ---
-title: "Finding a web designer in Leicester: how to choose a web designer Leicester firms can check"
+title: Finding a web designer in Leicester
 seoTitle: Web designer Leicester | WholeLottaSites
 description: "Finding a web designer Leicester firms can work with: what to check, what a small site costs, and why a Mansfield designer has no office in the city."
 date: 2026-12-23
